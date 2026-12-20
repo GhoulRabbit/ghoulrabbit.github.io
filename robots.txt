@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ghoulrabbit.github.io/sitemap.xml

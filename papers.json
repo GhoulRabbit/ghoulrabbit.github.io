@@ -1,5 +1,23 @@
 [
   {
+    "id": "98",
+    "title": "An area law for free fermions under strong local monitoring",
+    "zh": "强局域监测下自由费米子的面积律",
+    "subject": "physics",
+    "author": "Nie, Zirun",
+    "version": "v2.0",
+    "date": "2026-12-22",
+    "revision": "2026-12-21",
+    "summary": "A strong-monitoring area law for free fermions with arbitrary initial states. Exponential entropy moments, all positive Rényi orders on chains and lattices, and logarithmic purification time. Includes Lean 4 proofs of the quantitative implications.",
+    "url": "https://ghoulrabbit.github.io/monitored-fermion-area-law/",
+    "pdf": "https://ghoulrabbit.github.io/monitored-fermion-area-law/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/monitored-fermion-area-law",
+    "commit": "7f4e23452dcaae22c792e24b7dcfcae29c598f21",
+    "source": "https://github.com/GhoulRabbit/monitored-fermion-area-law/tree/7f4e23452dcaae22c792e24b7dcfcae29c598f21",
+    "lean": "https://github.com/GhoulRabbit/monitored-fermion-area-law/blob/7f4e23452dcaae22c792e24b7dcfcae29c598f21/lean/README.md",
+    "sha256": "790205eb689f38e09975679282d55bb33a58659f7681bdad4fff33480ee0238d"
+  },
+  {
     "id": "75",
     "title": "Sharp hypercontractivity for erasure on three qubits",
     "zh": "三量子比特擦除的最优超收缩性",
@@ -52,24 +70,6 @@
     "source": "https://github.com/GhoulRabbit/odd-distance-two-variance/tree/3fb963f8989c88dc50c871616d708da365d1de43",
     "lean": null,
     "sha256": "f6fa924776c3df2be7b89451c6c917217db4cbc314a63cb5bed9805f6483b22f"
-  },
-  {
-    "id": "98",
-    "title": "An area law for free fermions under strong local monitoring",
-    "zh": "强局域监测下自由费米子的面积律",
-    "subject": "physics",
-    "author": "Nie, Zirun",
-    "version": "v1.0",
-    "date": "2026-12-19",
-    "revision": "2026-12-19",
-    "summary": "A uniform bound on trajectory entanglement in one dimension under diffusive or Poisson monitoring, including white-noise hopping. Exponential decay of conditional coherence and purification from mixed Gaussian initial data.",
-    "url": "https://ghoulrabbit.github.io/monitored-fermion-area-law/",
-    "pdf": "https://ghoulrabbit.github.io/monitored-fermion-area-law/paper.pdf",
-    "repository": "https://github.com/GhoulRabbit/monitored-fermion-area-law",
-    "commit": "f832fa0694ba70b0b525ad4d62647a1dd901f904",
-    "source": "https://github.com/GhoulRabbit/monitored-fermion-area-law/tree/f832fa0694ba70b0b525ad4d62647a1dd901f904",
-    "lean": null,
-    "sha256": "dfa852566ff4c635b52348fc1cf5904306f08a811ff5df3300870e7c2d89c54a"
   },
   {
     "id": "97",

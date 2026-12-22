@@ -152,13 +152,13 @@
     "version": "v2.0",
     "date": "2026-12-19",
     "revision": "2026-12-22",
-    "summary": "Designolle–Farkas k-fold unbiased measurements at arbitrary rank. A finite moment test, the signed joint measurability region, a semidefinite lift, the full face structure and Lean 4 proofs of the measurement theorems.",
+    "summary": "Designolle–Farkas k-fold unbiased measurements at arbitrary rank. A finite moment test, the signed joint measurability region, a semidefinite lift, the full face structure and Lean 4 proofs of Theorems 1.1–1.3.",
     "url": "https://ghoulrabbit.github.io/unbiased-measurement-spectra/",
     "pdf": "https://ghoulrabbit.github.io/unbiased-measurement-spectra/paper.pdf",
     "repository": "https://github.com/GhoulRabbit/unbiased-measurement-spectra",
-    "commit": "a3615ee1af3c995ed978948a5d5fc6d2a5e64dd4",
-    "source": "https://github.com/GhoulRabbit/unbiased-measurement-spectra/tree/a3615ee1af3c995ed978948a5d5fc6d2a5e64dd4",
-    "lean": "https://github.com/GhoulRabbit/unbiased-measurement-spectra/blob/a3615ee1af3c995ed978948a5d5fc6d2a5e64dd4/lean/README.md",
+    "commit": "6e020cc25bbd16579bfb73ab5db38163a3681c91",
+    "source": "https://github.com/GhoulRabbit/unbiased-measurement-spectra/tree/6e020cc25bbd16579bfb73ab5db38163a3681c91",
+    "lean": "https://github.com/GhoulRabbit/unbiased-measurement-spectra/blob/6e020cc25bbd16579bfb73ab5db38163a3681c91/lean/README.md",
     "sha256": "6abc5558cf246eb7cddc2f4586c060733ef2dad8458a7ca1fe4263b06bb5a873"
   },
   {

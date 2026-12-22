@@ -1,5 +1,23 @@
 [
   {
+    "id": "100",
+    "title": "Sharp electron-number jumps for dissociating proton systems",
+    "zh": "固定质子体系解离时电子数跳跃的锐界",
+    "subject": "physics",
+    "author": "Nie, Zirun",
+    "version": "v2.1",
+    "date": "2026-12-23",
+    "revision": "2026-12-22",
+    "summary": "Electron-number convexity at dissociation. Eight protons suffice and seven do not. We determine the optimal spacing of one proton pair for simultaneous violations at 4 and 12 electrons. We prove a sharp √M asymptotic jump bound for both signs and improve the integer coordinate scale in Goel’s construction to O(N log³ N).",
+    "url": "https://ghoulrabbit.github.io/dissociation-electron-jumps/",
+    "pdf": "https://ghoulrabbit.github.io/dissociation-electron-jumps/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/dissociation-electron-jumps",
+    "commit": "f3fb970e6f01e81f038c635c18150669978c14e1",
+    "source": "https://github.com/GhoulRabbit/dissociation-electron-jumps/tree/f3fb970e6f01e81f038c635c18150669978c14e1",
+    "lean": "https://github.com/GhoulRabbit/dissociation-electron-jumps/blob/f3fb970e6f01e81f038c635c18150669978c14e1/lean/README.md",
+    "sha256": "57a5a45eca80a21cc1f5a95b92b4370cfcbe9df4aea187dc9e8580ba1dc92420"
+  },
+  {
     "id": "97",
     "title": "Thermal maximizers and strong multiplicativity for bosonic Gaussian channels",
     "zh": "玻色高斯信道的热态极值与强乘法性",
@@ -16,24 +34,6 @@
     "source": "https://github.com/GhoulRabbit/bosonic-schatten-norms/tree/4337bb0a381a1924a943c960801e7382e1c7d9d1",
     "lean": "https://github.com/GhoulRabbit/bosonic-schatten-norms/blob/4337bb0a381a1924a943c960801e7382e1c7d9d1/lean/README.md",
     "sha256": "8f263680cc1dd35282e0326a25f81fa218543743e95f3b61c2b1feefaae63325"
-  },
-  {
-    "id": "100",
-    "title": "Sharp electron-number jumps for dissociating proton systems",
-    "zh": "固定质子体系解离时电子数跳跃的锐界",
-    "subject": "physics",
-    "author": "Nie, Zirun",
-    "version": "v2.0",
-    "date": "2026-12-22",
-    "revision": "2026-12-22",
-    "summary": "Electron-number convexity at dissociation. Eight protons are necessary and sufficient for a jump. The sharp width is asymptotic to √M for both signs. Goel’s 4N-proton construction scale improves to O(N log³ N) integer coordinates. Includes Lean 4 and exact interval checks.",
-    "url": "https://ghoulrabbit.github.io/dissociation-electron-jumps/",
-    "pdf": "https://ghoulrabbit.github.io/dissociation-electron-jumps/paper.pdf",
-    "repository": "https://github.com/GhoulRabbit/dissociation-electron-jumps",
-    "commit": "0cb25c6bf6354754f5937bde9f289a6989e377c2",
-    "source": "https://github.com/GhoulRabbit/dissociation-electron-jumps/tree/0cb25c6bf6354754f5937bde9f289a6989e377c2",
-    "lean": "https://github.com/GhoulRabbit/dissociation-electron-jumps/blob/0cb25c6bf6354754f5937bde9f289a6989e377c2/lean/README.md",
-    "sha256": "3f628da34fa84e89f93fcb23c905e547124f78676015e1f535f7b8a9375c9900"
   },
   {
     "id": "98",

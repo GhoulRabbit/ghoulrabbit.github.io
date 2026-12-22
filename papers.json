@@ -36,6 +36,24 @@
     "sha256": "8f263680cc1dd35282e0326a25f81fa218543743e95f3b61c2b1feefaae63325"
   },
   {
+    "id": "87",
+    "title": "Disjoint Pauli spectra with vanishing peaks",
+    "zh": "峰值趋于零的互不相交泡利谱",
+    "subject": "quantum",
+    "author": "Nie, Zirun",
+    "version": "v2.1",
+    "date": "2026-12-23",
+    "revision": "2026-12-22",
+    "summary": "Disjoint Pauli spectra with squared peaks O(2^(−m/2)) for every m ≥ 12, refuting Ye’s Conjecture 1. On flat fifth-power graphs we prove a fourth-moment minimum of 12 − 20/N. For odd n ≥ 3, attaining it raises the minimum squared peak from 4/N to 16/N. Lean proofs of both theorems.",
+    "url": "https://ghoulrabbit.github.io/disjoint-pauli-spectra/",
+    "pdf": "https://ghoulrabbit.github.io/disjoint-pauli-spectra/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/disjoint-pauli-spectra",
+    "commit": "95e0bce1807fcb8b970407cb80dc8324a882fd78",
+    "source": "https://github.com/GhoulRabbit/disjoint-pauli-spectra/tree/95e0bce1807fcb8b970407cb80dc8324a882fd78",
+    "lean": "https://github.com/GhoulRabbit/disjoint-pauli-spectra/blob/95e0bce1807fcb8b970407cb80dc8324a882fd78/lean/README.md",
+    "sha256": "80d03209445693af7f0fb0fc9bd4ebca93a516336536bb474080b38fa04d4a0e"
+  },
+  {
     "id": "98",
     "title": "An area law for free fermions under strong local monitoring",
     "zh": "强局域监测下自由费米子的面积律",
@@ -448,24 +466,6 @@
     "source": "https://github.com/GhoulRabbit/treasury-strips-turnover/tree/14b3c26a74f50982477e4d7e3b96658ac03d156a",
     "lean": null,
     "sha256": "26c4e15b198b38a40e3f754fd0e1c4ce37733b6c7bd1b4b00bd58a72268580af"
-  },
-  {
-    "id": "87",
-    "title": "Disjoint Pauli spectra with vanishing peaks",
-    "zh": "峰值趋于零的互不相交泡利谱",
-    "subject": "quantum",
-    "author": "Nie, Zirun",
-    "version": "v2.0",
-    "date": "2026-12-17",
-    "revision": "2026-12-22",
-    "summary": "Counterexamples to Ye’s unified Λ-disjointness conjecture. Sharp Pauli fourth moment 12 − 20/N on fifth-power graphs, the complete set of minimizers, and the exact price in peak size. Lean proofs of the counterexample and minimum.",
-    "url": "https://ghoulrabbit.github.io/disjoint-pauli-spectra/",
-    "pdf": "https://ghoulrabbit.github.io/disjoint-pauli-spectra/paper.pdf",
-    "repository": "https://github.com/GhoulRabbit/disjoint-pauli-spectra",
-    "commit": "98bf96f6991c10edf61060fd9cd0ca266828f84f",
-    "source": "https://github.com/GhoulRabbit/disjoint-pauli-spectra/tree/98bf96f6991c10edf61060fd9cd0ca266828f84f",
-    "lean": "https://github.com/GhoulRabbit/disjoint-pauli-spectra/blob/98bf96f6991c10edf61060fd9cd0ca266828f84f/lean/README.md",
-    "sha256": "0b057d964f4177bd2444baf8dab09890aba24ea2290f47f3bb1f63a06414e354"
   },
   {
     "id": "86",

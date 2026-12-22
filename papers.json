@@ -1,5 +1,23 @@
 [
   {
+    "id": "97",
+    "title": "Thermal maximizers and strong multiplicativity for bosonic Gaussian channels",
+    "zh": "玻色高斯信道的热态极值与强乘法性",
+    "subject": "physics",
+    "author": "Nie, Zirun",
+    "version": "v2.0",
+    "date": "2026-12-23",
+    "revision": "2026-12-22",
+    "summary": "Gaussian optimization of Schatten p to q norms and strong multiplicativity for finite-mode bosonic Gaussian channels at all orders. Minimum output entropy with any finite-dimensional partner and a covariance criterion for weighted Hölder inequalities.",
+    "url": "https://ghoulrabbit.github.io/bosonic-schatten-norms/",
+    "pdf": "https://ghoulrabbit.github.io/bosonic-schatten-norms/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/bosonic-schatten-norms",
+    "commit": "4337bb0a381a1924a943c960801e7382e1c7d9d1",
+    "source": "https://github.com/GhoulRabbit/bosonic-schatten-norms/tree/4337bb0a381a1924a943c960801e7382e1c7d9d1",
+    "lean": "https://github.com/GhoulRabbit/bosonic-schatten-norms/blob/4337bb0a381a1924a943c960801e7382e1c7d9d1/lean/README.md",
+    "sha256": "8f263680cc1dd35282e0326a25f81fa218543743e95f3b61c2b1feefaae63325"
+  },
+  {
     "id": "100",
     "title": "Sharp electron-number jumps for dissociating proton systems",
     "zh": "固定质子体系解离时电子数跳跃的锐界",
@@ -124,24 +142,6 @@
     "source": "https://github.com/GhoulRabbit/odd-distance-two-variance/tree/ea7c500041ca66d560976deda5265ed5c2cc18b7",
     "lean": null,
     "sha256": "9f4c08b464af6429b35ed66c2f1cd50af60ea939eaee5ff309ecb917d1b22bb1"
-  },
-  {
-    "id": "97",
-    "title": "Thermal maximizers and strong multiplicativity for bosonic Gaussian channels",
-    "zh": "玻色高斯信道的热态极值与强乘法性",
-    "subject": "physics",
-    "author": "Nie, Zirun",
-    "version": "v1.0",
-    "date": "2026-12-19",
-    "revision": "2026-12-22",
-    "summary": "Sharp Schatten norms of thermal attenuators and amplifiers. Conjecture V.4 across exponent two, including arbitrary completely positive partners, and the sharp one-mode composition bound for all interior exponents.",
-    "url": "https://ghoulrabbit.github.io/bosonic-schatten-norms/",
-    "pdf": "https://ghoulrabbit.github.io/bosonic-schatten-norms/paper.pdf",
-    "repository": "https://github.com/GhoulRabbit/bosonic-schatten-norms",
-    "commit": "acc26309629c0538785504bc6f3a01a4f0661717",
-    "source": "https://github.com/GhoulRabbit/bosonic-schatten-norms/tree/acc26309629c0538785504bc6f3a01a4f0661717",
-    "lean": null,
-    "sha256": "9149235b10af926d2b3bba11fa0241110c5179a6d8be9b49b8615f269870f1c6"
   },
   {
     "id": "96",

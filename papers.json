@@ -54,6 +54,24 @@
     "sha256": "fa6cd127b6549012dd855af7a3d0979cf6e25f5265fe24432d7f04850d15968f"
   },
   {
+    "id": "F8",
+    "title": "Recovering the interest premium on First Republic's emergency loans",
+    "zh": "第一共和银行紧急贷款的利息溢价",
+    "subject": "finance",
+    "author": "Nie, Zirun",
+    "version": "v2.0",
+    "date": "2026-12-22",
+    "revision": "2026-12-22",
+    "summary": "First Republic BTFP and discount-window interest under FDIC receivership. Four rate and start-date pairs, a $915.76–916.09 million aggregate increment and two allocations with identical daily totals.",
+    "url": "https://ghoulrabbit.github.io/first-republic-interest-premium/",
+    "pdf": "https://ghoulrabbit.github.io/first-republic-interest-premium/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/first-republic-interest-premium",
+    "commit": "75c02e1be41f112462c1b2bf65198d6a44ab03e4",
+    "source": "https://github.com/GhoulRabbit/first-republic-interest-premium/tree/75c02e1be41f112462c1b2bf65198d6a44ab03e4",
+    "lean": null,
+    "sha256": "1b4d6f04c26f89d543e2cb2bf79c0aef0f920552b876c7407a3b69d3ca6afb5c"
+  },
+  {
     "id": "75",
     "title": "Sharp hypercontractivity for erasure on three qubits",
     "zh": "三量子比特擦除的最优超收缩性",
@@ -790,24 +808,6 @@
     "source": "https://github.com/GhoulRabbit/pension-credit-cash-requirements/tree/914e19d1fc28e03ee7c673238edbc07f14feda9f",
     "lean": null,
     "sha256": "0cfef4b5d2a5c2db713d61869faf67a2573ae791607d7e85e82a94c9686b5ef1"
-  },
-  {
-    "id": "F8",
-    "title": "Recovering the interest premium on First Republic's emergency loans",
-    "zh": "第一共和银行紧急贷款的利息溢价",
-    "subject": "finance",
-    "author": "Nie, Zirun",
-    "version": "v1.0",
-    "date": "2026-12-16",
-    "revision": "2026-12-18",
-    "summary": "What do weekly Federal Reserve balances, 26 reports to Congress and loan records reveal about interest charged in receivership? Includes exact payment witnesses and separating inequalities.",
-    "url": "https://ghoulrabbit.github.io/first-republic-interest-premium/",
-    "pdf": "https://ghoulrabbit.github.io/first-republic-interest-premium/paper.pdf",
-    "repository": "https://github.com/GhoulRabbit/first-republic-interest-premium",
-    "commit": "fb2cc41e2dc70fff6f464d6155df03ed595e3390",
-    "source": "https://github.com/GhoulRabbit/first-republic-interest-premium/tree/fb2cc41e2dc70fff6f464d6155df03ed595e3390",
-    "lean": null,
-    "sha256": "eb973337dbe44da2e21ea14003aac27b46e0983486c01ee8fe32fa46cce58231"
   },
   {
     "id": "F7",

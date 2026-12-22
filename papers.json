@@ -54,6 +54,24 @@
     "sha256": "fa6cd127b6549012dd855af7a3d0979cf6e25f5265fe24432d7f04850d15968f"
   },
   {
+    "id": "F11",
+    "title": "What concentration figures reveal about bank divestitures",
+    "zh": "从市场集中度反推银行剥离交易",
+    "subject": "finance",
+    "author": "Nie, Zirun",
+    "version": "v2.0",
+    "date": "2026-12-22",
+    "revision": "2026-12-22",
+    "summary": "Can the HHI identify who bought divested bank branches? Exact alternatives with a different lead, sharp bounds for split sales, power sums, branch-level tests and FDIC deposits.",
+    "url": "https://ghoulrabbit.github.io/bank-divestiture-deposits/",
+    "pdf": "https://ghoulrabbit.github.io/bank-divestiture-deposits/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/bank-divestiture-deposits",
+    "commit": "307aa77ca4ea51d7c6fb66820217c464958b9d75",
+    "source": "https://github.com/GhoulRabbit/bank-divestiture-deposits/tree/307aa77ca4ea51d7c6fb66820217c464958b9d75",
+    "lean": null,
+    "sha256": "61bb7b1327f0713dd70b05e62d8d8811aab1a9b1c293f57b761bfc3f469b634e"
+  },
+  {
     "id": "F8",
     "title": "Recovering the interest premium on First Republic's emergency loans",
     "zh": "第一共和银行紧急贷款的利息溢价",
@@ -592,24 +610,6 @@
     "source": "https://github.com/GhoulRabbit/btfp-reset-bounds/tree/a56939c2840903529deb9413fe9fb6ae54c648ac",
     "lean": null,
     "sha256": "d39fee47a5e918e42a711bd3892fc32a9d55bc401a9617db49d07a70f0f27991"
-  },
-  {
-    "id": "F11",
-    "title": "What concentration figures reveal about bank divestitures",
-    "zh": "从市场集中度反推银行剥离交易",
-    "subject": "finance",
-    "author": "Nie, Zirun",
-    "version": "v1.0",
-    "date": "2026-12-17",
-    "revision": "2026-12-18",
-    "summary": "Which bank could have bought the divested deposits? Sharp bounds from rounded market shares and HHI changes, cross-market buyer identification, and a branch-level audit of 33 US bank merger markets with reproducible FDIC data.",
-    "url": "https://ghoulrabbit.github.io/bank-divestiture-deposits/",
-    "pdf": "https://ghoulrabbit.github.io/bank-divestiture-deposits/paper.pdf",
-    "repository": "https://github.com/GhoulRabbit/bank-divestiture-deposits",
-    "commit": "fda1229bd836232c8118a440649d32d18ade3221",
-    "source": "https://github.com/GhoulRabbit/bank-divestiture-deposits/tree/fda1229bd836232c8118a440649d32d18ade3221",
-    "lean": null,
-    "sha256": "854a2cf592e2f78720f96908d3ca4672770951890ca0b4f90b5db634f4f7bd5b"
   },
   {
     "id": "F10",

@@ -36,6 +36,24 @@
     "sha256": "790205eb689f38e09975679282d55bb33a58659f7681bdad4fff33480ee0238d"
   },
   {
+    "id": "F12",
+    "title": "A scale break in a public proxy voting panel",
+    "zh": "代理投票数据中借出股数的尺度变化",
+    "subject": "finance",
+    "author": "Nie, Zirun",
+    "version": "v2.0",
+    "date": "2026-12-22",
+    "revision": "2026-12-22",
+    "summary": "Can reported shares on loan exceed estimated holdings? A Form N-PX and N-PORT audit of two index funds, with vote-block bounds and exact sensitivity of loan-fraction rankings.",
+    "url": "https://ghoulrabbit.github.io/loaned-votes-scale/",
+    "pdf": "https://ghoulrabbit.github.io/loaned-votes-scale/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/loaned-votes-scale",
+    "commit": "036be171b7b42d83d850ac43b5c09ca92f97ef4e",
+    "source": "https://github.com/GhoulRabbit/loaned-votes-scale/tree/036be171b7b42d83d850ac43b5c09ca92f97ef4e",
+    "lean": null,
+    "sha256": "fa6cd127b6549012dd855af7a3d0979cf6e25f5265fe24432d7f04850d15968f"
+  },
+  {
     "id": "75",
     "title": "Sharp hypercontractivity for erasure on three qubits",
     "zh": "三量子比特擦除的最优超收缩性",
@@ -556,24 +574,6 @@
     "source": "https://github.com/GhoulRabbit/btfp-reset-bounds/tree/a56939c2840903529deb9413fe9fb6ae54c648ac",
     "lean": null,
     "sha256": "d39fee47a5e918e42a711bd3892fc32a9d55bc401a9617db49d07a70f0f27991"
-  },
-  {
-    "id": "F12",
-    "title": "A scale break in a public proxy voting panel",
-    "zh": "代理投票数据中借出股数的尺度变化",
-    "subject": "finance",
-    "author": "Nie, Zirun",
-    "version": "v1.0",
-    "date": "2026-12-17",
-    "revision": "2026-12-18",
-    "summary": "An audit of a public Form N-PX panel using index peers and Form N-PORT holdings. Integer scale changes, a ranking reversal and sharp limits on corrections with contaminated observations.",
-    "url": "https://ghoulrabbit.github.io/loaned-votes-scale/",
-    "pdf": "https://ghoulrabbit.github.io/loaned-votes-scale/paper.pdf",
-    "repository": "https://github.com/GhoulRabbit/loaned-votes-scale",
-    "commit": "3a51d4d5d15d7a4341517f624f883990d8040f4e",
-    "source": "https://github.com/GhoulRabbit/loaned-votes-scale/tree/3a51d4d5d15d7a4341517f624f883990d8040f4e",
-    "lean": null,
-    "sha256": "f08a9ef4d84b199d67a88a880693fa93283523c0349553ea2be410e17ccd2066"
   },
   {
     "id": "F11",

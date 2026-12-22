@@ -1,5 +1,23 @@
 [
   {
+    "id": "100",
+    "title": "Sharp electron-number jumps for dissociating proton systems",
+    "zh": "固定质子体系解离时电子数跳跃的锐界",
+    "subject": "physics",
+    "author": "Nie, Zirun",
+    "version": "v2.0",
+    "date": "2026-12-22",
+    "revision": "2026-12-22",
+    "summary": "Electron-number convexity at dissociation. Eight protons are necessary and sufficient for a jump. The sharp width is asymptotic to √M for both signs. Goel’s 4N-proton construction scale improves to O(N log³ N) integer coordinates. Includes Lean 4 and exact interval checks.",
+    "url": "https://ghoulrabbit.github.io/dissociation-electron-jumps/",
+    "pdf": "https://ghoulrabbit.github.io/dissociation-electron-jumps/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/dissociation-electron-jumps",
+    "commit": "88c2eea3feef7171c0f29544766d1bd1dca1a352",
+    "source": "https://github.com/GhoulRabbit/dissociation-electron-jumps/tree/88c2eea3feef7171c0f29544766d1bd1dca1a352",
+    "lean": "https://github.com/GhoulRabbit/dissociation-electron-jumps/blob/88c2eea3feef7171c0f29544766d1bd1dca1a352/lean/README.md",
+    "sha256": "c417d9b4ceb60b6d43c2f9c9fed04a80af2964af8a1e3657b2518a382796f1ad"
+  },
+  {
     "id": "98",
     "title": "An area law for free fermions under strong local monitoring",
     "zh": "强局域监测下自由费米子的面积律",
@@ -34,24 +52,6 @@
     "source": "https://github.com/GhoulRabbit/three-qubit-erasure/tree/3751760b3b6b690de71d0428adc20b1ce956f0f9",
     "lean": "https://github.com/GhoulRabbit/three-qubit-erasure/blob/3751760b3b6b690de71d0428adc20b1ce956f0f9/lean/README.md",
     "sha256": "925cf63d032b4a509dc2338fb5a06db11517ccd49253f165896359058ceabcad"
-  },
-  {
-    "id": "100",
-    "title": "Sharp electron-number jumps for dissociating proton systems",
-    "zh": "固定质子体系解离时电子数跳跃的锐界",
-    "subject": "physics",
-    "author": "Nie, Zirun",
-    "version": "v1.0",
-    "date": "2026-12-19",
-    "revision": "2026-12-19",
-    "summary": "Sharp square-root law for the largest grand-canonical electron-number jump among widely separated protons. The same planar configurations attain the leading constant for both signs of the molecular charge.",
-    "url": "https://ghoulrabbit.github.io/dissociation-electron-jumps/",
-    "pdf": "https://ghoulrabbit.github.io/dissociation-electron-jumps/paper.pdf",
-    "repository": "https://github.com/GhoulRabbit/dissociation-electron-jumps",
-    "commit": "9d53e6be9fd61b736a5d63050b147d1f76803393",
-    "source": "https://github.com/GhoulRabbit/dissociation-electron-jumps/tree/9d53e6be9fd61b736a5d63050b147d1f76803393",
-    "lean": null,
-    "sha256": "db559dd9ad858ea360c88388522e300ffaa4f4024db5d9b0ee48c745a0116ea6"
   },
   {
     "id": "99",

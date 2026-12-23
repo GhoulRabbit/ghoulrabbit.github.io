@@ -61,14 +61,14 @@
     "author": "Nie, Zirun",
     "version": "v2.0",
     "date": "2026-12-22",
-    "revision": "2026-12-22",
+    "revision": "2026-12-23",
     "summary": "A strong-monitoring area law for free fermions with arbitrary initial states. Exponential entropy moments, all positive Rényi orders on chains and lattices, and logarithmic purification time. Includes Lean 4 proofs of the quantitative implications.",
     "url": "https://ghoulrabbit.github.io/monitored-fermion-area-law/",
     "pdf": "https://ghoulrabbit.github.io/monitored-fermion-area-law/paper.pdf",
     "repository": "https://github.com/GhoulRabbit/monitored-fermion-area-law",
-    "commit": "d93171e6bf0db6c54502e33bf4860d891d409ee5",
-    "source": "https://github.com/GhoulRabbit/monitored-fermion-area-law/tree/d93171e6bf0db6c54502e33bf4860d891d409ee5",
-    "lean": "https://github.com/GhoulRabbit/monitored-fermion-area-law/blob/d93171e6bf0db6c54502e33bf4860d891d409ee5/lean/README.md",
+    "commit": "081ede973228002c413353757a616388df20a49c",
+    "source": "https://github.com/GhoulRabbit/monitored-fermion-area-law/tree/081ede973228002c413353757a616388df20a49c",
+    "lean": "https://github.com/GhoulRabbit/monitored-fermion-area-law/blob/081ede973228002c413353757a616388df20a49c/lean/README.md",
     "sha256": "ec6e1ea0ae95954b4092bd985eb1cb32612c1ee0710d297c771731440ad8c59a"
   },
   {

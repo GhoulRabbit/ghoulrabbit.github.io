@@ -1,5 +1,23 @@
 [
   {
+    "id": "101",
+    "title": "Unitarizability of pseudo-unitary Haagerup-Izumi categories of odd order",
+    "zh": "奇数阶伪酉 Haagerup–Izumi 范畴的可酉化性",
+    "subject": "groups",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-25",
+    "revision": "2026-12-25",
+    "summary": "Every pseudo-unitary Haagerup-Izumi category for a finite abelian group of odd order is unitarizable. The rank-twelve modular datum of Liu and Ding admits no modular realization.",
+    "url": "https://ghoulrabbit.github.io/haagerup-izumi-unitarity/",
+    "pdf": "https://ghoulrabbit.github.io/haagerup-izumi-unitarity/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/haagerup-izumi-unitarity",
+    "commit": "d8ae178360bc10e5e3443e1a05d9310e2087480d",
+    "source": "https://github.com/GhoulRabbit/haagerup-izumi-unitarity/tree/d8ae178360bc10e5e3443e1a05d9310e2087480d",
+    "lean": null,
+    "sha256": "2ac3535f5f9407ce66fd70473c51b746a7b8a4833e12366d4a3fa649b3ba53ed"
+  },
+  {
     "id": "100",
     "title": "Sharp electron-number jumps for dissociating proton systems",
     "zh": "固定质子体系解离时电子数跳跃的锐界",

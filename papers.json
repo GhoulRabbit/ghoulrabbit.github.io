@@ -1,5 +1,23 @@
 [
   {
+    "id": "103",
+    "title": "Quadratic capacity for permutation-independent linear reads",
+    "zh": "任意配对下线性读取的二次容量",
+    "subject": "geometry",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-25",
+    "revision": "2026-12-25",
+    "summary": "We answer Tyagi’s first open problem. Per-binding linear reads identify Θ(pq) associations for fixed keys and values of widths p and q under every permutation. In equal widths this exceeds Hebbian capacity by a factor of order √d.",
+    "url": "https://ghoulrabbit.github.io/permutation-linear-capacity/",
+    "pdf": "https://ghoulrabbit.github.io/permutation-linear-capacity/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/permutation-linear-capacity",
+    "commit": "5c537d4187bc188a94da2a6a220ae97d4922844a",
+    "source": "https://github.com/GhoulRabbit/permutation-linear-capacity/tree/5c537d4187bc188a94da2a6a220ae97d4922844a",
+    "lean": null,
+    "sha256": "5e417a7011a9063dd32ad6950fd0403166903efbe5511c27bdf677bb8744c7cf"
+  },
+  {
     "id": "102",
     "title": "A parity gap and rigidity for the squashed entanglement of antisymmetric states",
     "zh": "反对称态压缩纠缠的奇偶间隙与刚性",

@@ -1,5 +1,23 @@
 [
   {
+    "id": "105",
+    "title": "Asymmetric saturation of Hebbian memory at unequal widths",
+    "zh": "赫布记忆在不等宽度下的非对称饱和阈值",
+    "subject": "geometry",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-25",
+    "revision": "2026-12-25",
+    "summary": "We solve the fixed-width part of Tyagi’s Problem 3. Identification capacity is eventually exactly B+1, but the last width allowing an extra association is much larger for narrow values than for narrow keys.",
+    "url": "https://ghoulrabbit.github.io/hebbian-unequal-widths/",
+    "pdf": "https://ghoulrabbit.github.io/hebbian-unequal-widths/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/hebbian-unequal-widths",
+    "commit": "e1cfb7be3c525791fbbba51dbd9304a4de5e0ac5",
+    "source": "https://github.com/GhoulRabbit/hebbian-unequal-widths/tree/e1cfb7be3c525791fbbba51dbd9304a4de5e0ac5",
+    "lean": null,
+    "sha256": "05b4911da5d1b33fb91b3d0714e87f737f6719aa01bae5284d79155654aa096b"
+  },
+  {
     "id": "104",
     "title": "Four regimes for the raw margin of Hebbian linear attention",
     "zh": "赫布线性注意力的原始分差与四段容量规律",

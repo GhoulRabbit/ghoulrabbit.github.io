@@ -1,5 +1,23 @@
 [
   {
+    "id": "102",
+    "title": "A parity gap and rigidity for the squashed entanglement of antisymmetric states",
+    "zh": "反对称态压缩纠缠的奇偶间隙与刚性",
+    "subject": "quantum",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-25",
+    "revision": "2026-12-25",
+    "summary": "The antisymmetric state has equal squashed and PPT-distillable entanglement exactly in even dimension. We give a uniform inverse-polynomial gap in odd dimension and classify near-optimal extensions in even dimension.",
+    "url": "https://ghoulrabbit.github.io/antisymmetric-squashed-entanglement/",
+    "pdf": "https://ghoulrabbit.github.io/antisymmetric-squashed-entanglement/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/antisymmetric-squashed-entanglement",
+    "commit": "cc2f30be13e43b945d44150c9c2e6cc46d8f43a7",
+    "source": "https://github.com/GhoulRabbit/antisymmetric-squashed-entanglement/tree/cc2f30be13e43b945d44150c9c2e6cc46d8f43a7",
+    "lean": null,
+    "sha256": "5aa1dabe8e46c6ec3421c7b36a592b1151e16bc927ed1157320907d8f2ea4e94"
+  },
+  {
     "id": "101",
     "title": "Unitarizability of pseudo-unitary Haagerup-Izumi categories of odd order",
     "zh": "奇数阶伪酉 Haagerup–Izumi 范畴的可酉化性",

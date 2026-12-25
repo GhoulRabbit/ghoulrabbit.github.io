@@ -1,5 +1,23 @@
 [
   {
+    "id": "104",
+    "title": "Four regimes for the raw margin of Hebbian linear attention",
+    "zh": "赫布线性注意力的原始分差与四段容量规律",
+    "subject": "geometry",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-25",
+    "revision": "2026-12-25",
+    "summary": "We answer the raw-margin part of Tyagi’s Problem 5. The capacity coefficient decays quadratically in 1−γ. When the score gap varies with dimension there are four regimes. Negative correlations give a polynomial gain at the middle transition.",
+    "url": "https://ghoulrabbit.github.io/hebbian-raw-margin/",
+    "pdf": "https://ghoulrabbit.github.io/hebbian-raw-margin/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/hebbian-raw-margin",
+    "commit": "e17922570d1c31c467c66811b04881c92c51d390",
+    "source": "https://github.com/GhoulRabbit/hebbian-raw-margin/tree/e17922570d1c31c467c66811b04881c92c51d390",
+    "lean": null,
+    "sha256": "12f23a06d954a3213b8b76db21794ba4f72b4151c87a21afc3e5d2725955607a"
+  },
+  {
     "id": "103",
     "title": "Quadratic capacity for permutation-independent linear reads",
     "zh": "任意配对下线性读取的二次容量",

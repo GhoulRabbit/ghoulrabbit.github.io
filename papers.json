@@ -1,5 +1,23 @@
 [
   {
+    "id": "150",
+    "title": "Rational codegree Turán densities of single hypergraphs",
+    "zh": "单个禁图的有理共度图兰密度",
+    "subject": "geometry",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-27",
+    "revision": "2026-12-26",
+    "summary": "We prove Conjecture 1.2 of Gao, Pikhurko, Rong and Sun for all uniformities k ≥ 5. Every rational in [0,1) is the codegree Turán density of a single forbidden k-graph.",
+    "url": "https://ghoulrabbit.github.io/rational-single-codegree-turan/",
+    "pdf": "https://ghoulrabbit.github.io/rational-single-codegree-turan/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/rational-single-codegree-turan",
+    "commit": "6d3945079e7d1c02debcd8e4f4d554f669f1422b",
+    "source": "https://github.com/GhoulRabbit/rational-single-codegree-turan/tree/6d3945079e7d1c02debcd8e4f4d554f669f1422b",
+    "lean": null,
+    "sha256": "f15ac2fd241c7758afb454c836bba3f0ee4752a11962d8e2dc0979fa86c4dda6"
+  },
+  {
     "id": "149",
     "title": "Small input dimensions for superactivation of zero-error capacities",
     "zh": "零错误容量超激活的最小输入维数与量子码",

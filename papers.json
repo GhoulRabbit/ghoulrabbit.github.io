@@ -1,5 +1,23 @@
 [
   {
+    "id": "149",
+    "title": "Small input dimensions for superactivation of zero-error capacities",
+    "zh": "零错误容量超激活的最小输入维数与量子码",
+    "subject": "quantum",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-27",
+    "revision": "2026-12-26",
+    "summary": "We reduce the input dimension in asymptotic classical zero-error superactivation from sixteen to the minimum of four. For the extreme form transmitting a qubit we reduce forty-eight to six.",
+    "url": "https://ghoulrabbit.github.io/small-zero-error-superactivation/",
+    "pdf": "https://ghoulrabbit.github.io/small-zero-error-superactivation/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/small-zero-error-superactivation",
+    "commit": "ba6ff6e901ef9cdfe31807f4af6c1a77a34b0485",
+    "source": "https://github.com/GhoulRabbit/small-zero-error-superactivation/tree/ba6ff6e901ef9cdfe31807f4af6c1a77a34b0485",
+    "lean": null,
+    "sha256": "f37cbc7f444876c5335712b6c92024cb1cf0378bb204ca1eba04dc99c6665841"
+  },
+  {
     "id": "148",
     "title": "The sharp lower bound for nodal length on surfaces",
     "zh": "曲面上节线长度的最优下界",

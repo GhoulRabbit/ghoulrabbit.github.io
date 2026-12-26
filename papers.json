@@ -59,17 +59,17 @@
     "zh": "Chiti、Kohler–Jobin 与狄利克雷解算子的最优稳定性",
     "subject": "analysis",
     "author": "Nie, Zirun",
-    "version": "v1.0",
+    "version": "v2.0",
     "date": "2026-12-26",
     "revision": "2026-12-26",
-    "summary": "We answer the two resolvent questions of Allen, Kriventsov and Neumayer jointly on the Lebesgue and Sobolev scales and give the optimal stability powers for the Chiti and Kohler–Jobin inequalities.",
+    "summary": "We determine the sharp resolvent stability ranges for fixed volume and fixed torsional rigidity, all deficit powers at fixed torsion below half a derivative, and the optimal Chiti powers.",
     "url": "https://ghoulrabbit.github.io/sharp-resolvent-chiti-kohler-jobin/",
     "pdf": "https://ghoulrabbit.github.io/sharp-resolvent-chiti-kohler-jobin/paper.pdf",
     "repository": "https://github.com/GhoulRabbit/sharp-resolvent-chiti-kohler-jobin",
-    "commit": "d757436d64403cacf486a34a50dc0aca9b6b29c0",
-    "source": "https://github.com/GhoulRabbit/sharp-resolvent-chiti-kohler-jobin/tree/d757436d64403cacf486a34a50dc0aca9b6b29c0",
+    "commit": "bfbdb87c15020a7f9bf52b08edc0e0b49af240c7",
+    "source": "https://github.com/GhoulRabbit/sharp-resolvent-chiti-kohler-jobin/tree/bfbdb87c15020a7f9bf52b08edc0e0b49af240c7",
     "lean": null,
-    "sha256": "00e7b21c800fa0e19a7915a59b8d38357c462c78b73b88c2c798983ca8af337b"
+    "sha256": "0b1da3ecc039a5cf90b407fd2d893b50a9b33b4ec6a50e2ae9136ed830338768"
   },
   {
     "id": "131",

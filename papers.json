@@ -1,5 +1,23 @@
 [
   {
+    "id": "142",
+    "title": "The linear threshold in the Erdős–Gyárfás problem",
+    "zh": "埃尔德什–哲尔法什问题的线性阈值",
+    "subject": "geometry",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-27",
+    "revision": "2026-12-26",
+    "summary": "The limiting coefficient at the linear threshold in the Erdős–Gyárfás problem exists for every clique order and label size. In particular the coefficients of f(n,6,12) and f(n,7,17) are 5/6 and 121/133.",
+    "url": "https://ghoulrabbit.github.io/linear-threshold-erdos-gyarfas/",
+    "pdf": "https://ghoulrabbit.github.io/linear-threshold-erdos-gyarfas/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/linear-threshold-erdos-gyarfas",
+    "commit": "5cdc07f08e4b6365cf73a92b8b5dc5d7c8612cfe",
+    "source": "https://github.com/GhoulRabbit/linear-threshold-erdos-gyarfas/tree/5cdc07f08e4b6365cf73a92b8b5dc5d7c8612cfe",
+    "lean": null,
+    "sha256": "185aefb8cf135b380406b219a16995b72540f47603432a9afdf777978f57efd4"
+  },
+  {
     "id": "141",
     "title": "Sharp bounds for the two-scale cap covering conjecture",
     "zh": "双尺度经济帽覆盖猜想的精确界",

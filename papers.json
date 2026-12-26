@@ -1,5 +1,23 @@
 [
   {
+    "id": "136",
+    "title": "Sharp bounds for half-space averages and common-cap kernels",
+    "zh": "半空间平均与共同帽积分核的精确有界范围",
+    "subject": "analysis",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-27",
+    "revision": "2026-12-26",
+    "summary": "For every finite log-concave density in dimension d ≥ 2, the half-space maximal operator is bounded uniformly exactly for q > 2−2/d. We obtain the sharp interval for the common-cap kernel and its single-scale versions.",
+    "url": "https://ghoulrabbit.github.io/half-space-averages-common-cap-kernels/",
+    "pdf": "https://ghoulrabbit.github.io/half-space-averages-common-cap-kernels/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/half-space-averages-common-cap-kernels",
+    "commit": "501dfc0348fcfd7cb45e9588c014e54475ebc86f",
+    "source": "https://github.com/GhoulRabbit/half-space-averages-common-cap-kernels/tree/501dfc0348fcfd7cb45e9588c014e54475ebc86f",
+    "lean": null,
+    "sha256": "71c421f42470588e297e3f5a9daca9bef99079c1630bc999da8f2ad8452fd3a0"
+  },
+  {
     "id": "135",
     "title": "Entrance laws and extreme intervals in rank-dependent fragmentation",
     "zh": "依秩分割的入口律与极端区间的共同聚点",

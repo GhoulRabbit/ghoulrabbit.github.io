@@ -1,5 +1,23 @@
 [
   {
+    "id": "138",
+    "title": "Optimal powers in Gaussian approximation for random polytopes",
+    "zh": "随机多胞形高斯逼近的最优幂次",
+    "subject": "analysis",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-27",
+    "revision": "2026-12-26",
+    "summary": "For random convex hulls the optimal uniform Gaussian approximation exponent in the wet-part scale is 1/2 in dimensions 2–4 and 1/(d−2) above. Upper and lower bounds agree up to logarithmic factors.",
+    "url": "https://ghoulrabbit.github.io/gaussian-approximation-random-polytopes/",
+    "pdf": "https://ghoulrabbit.github.io/gaussian-approximation-random-polytopes/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/gaussian-approximation-random-polytopes",
+    "commit": "fbf3b4309a8b589c7ed20705ba3fb5d43a56e518",
+    "source": "https://github.com/GhoulRabbit/gaussian-approximation-random-polytopes/tree/fbf3b4309a8b589c7ed20705ba3fb5d43a56e518",
+    "lean": null,
+    "sha256": "adc08be86516468eb4a432bdc237ef949d9f612b3fdcec05d559ff059158718d"
+  },
+  {
     "id": "137",
     "title": "Sharp lengths of direct sums of matrix algebras and separating invariants",
     "zh": "矩阵代数直和的精确长度与分离不变量",

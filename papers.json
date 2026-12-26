@@ -1319,17 +1319,17 @@
     "zh": "杨振宁特征值猜想在所有奇偶组合下的显式门槛",
     "subject": "physics",
     "author": "Nie, Zirun",
-    "version": "v3.0",
+    "version": "v4.0",
     "date": "2026-12-17",
     "revision": "2026-12-26",
-    "summary": "Yang's conjecture on the largest eigenvalue of fermionic reduced density matrices (B26). All cuts for even N and M with N ≤ 16 or M ≤ 26. Explicit thresholds in all parities, stability and equality cases.",
+    "summary": "Yang's conjecture on the largest eigenvalue of fermionic reduced density matrices (B26). All cuts for even N and M with N ≤ 18 or M ≤ 28. Explicit thresholds in all parities, stability and equality cases.",
     "url": "https://ghoulrabbit.github.io/yang-pairing-fixed-order/",
     "pdf": "https://ghoulrabbit.github.io/yang-pairing-fixed-order/paper.pdf",
     "repository": "https://github.com/GhoulRabbit/yang-pairing-fixed-order",
-    "commit": "1bc288f165ab8c0540ce03c70972b28e08e699b9",
-    "source": "https://github.com/GhoulRabbit/yang-pairing-fixed-order/tree/1bc288f165ab8c0540ce03c70972b28e08e699b9",
-    "lean": "https://github.com/GhoulRabbit/yang-pairing-fixed-order/blob/1bc288f165ab8c0540ce03c70972b28e08e699b9/lean/README.md",
-    "sha256": "ac0fdbe1c0641820070c1517eb27c42d51fab4811840c27f89d5a7582eb321e4"
+    "commit": "f2dea308c821cd6bdd5b33845594fbe0e4c0eeb5",
+    "source": "https://github.com/GhoulRabbit/yang-pairing-fixed-order/tree/f2dea308c821cd6bdd5b33845594fbe0e4c0eeb5",
+    "lean": "https://github.com/GhoulRabbit/yang-pairing-fixed-order/blob/f2dea308c821cd6bdd5b33845594fbe0e4c0eeb5/lean/README.md",
+    "sha256": "18188f706e484664ce7cf2306bb34dcf3b6674b5c4712831375145ca5f08e001"
   },
   {
     "id": "84",

@@ -522,24 +522,6 @@
     "sha256": "80d03209445693af7f0fb0fc9bd4ebca93a516336536bb474080b38fa04d4a0e"
   },
   {
-    "id": "98",
-    "title": "An area law for free fermions under strong local monitoring",
-    "zh": "强局域监测下自由费米子的面积律",
-    "subject": "physics",
-    "author": "Nie, Zirun",
-    "version": "v2.0",
-    "date": "2026-12-22",
-    "revision": "2026-12-24",
-    "summary": "A strong-monitoring area law for free fermions with arbitrary initial states. Exponential entropy moments, all positive Rényi orders on chains and lattices, and logarithmic purification time. Includes Lean 4 proofs of the quantitative implications.",
-    "url": "https://ghoulrabbit.github.io/monitored-fermion-area-law/",
-    "pdf": "https://ghoulrabbit.github.io/monitored-fermion-area-law/paper.pdf",
-    "repository": "https://github.com/GhoulRabbit/monitored-fermion-area-law",
-    "commit": "81ad0d48fbcdd27093aebadaa4e60b0cf5db6839",
-    "source": "https://github.com/GhoulRabbit/monitored-fermion-area-law/tree/81ad0d48fbcdd27093aebadaa4e60b0cf5db6839",
-    "lean": "https://github.com/GhoulRabbit/monitored-fermion-area-law/blob/81ad0d48fbcdd27093aebadaa4e60b0cf5db6839/lean/README.md",
-    "sha256": "ec6e1ea0ae95954b4092bd985eb1cb32612c1ee0710d297c771731440ad8c59a"
-  },
-  {
     "id": "F12",
     "title": "A scale break in a public proxy voting panel",
     "zh": "代理投票数据中借出股数的尺度变化",
@@ -628,6 +610,24 @@
     "source": "https://github.com/GhoulRabbit/odd-distance-two-variance/tree/ea7c500041ca66d560976deda5265ed5c2cc18b7",
     "lean": null,
     "sha256": "9f4c08b464af6429b35ed66c2f1cd50af60ea939eaee5ff309ecb917d1b22bb1"
+  },
+  {
+    "id": "98",
+    "title": "An area law for free fermions under strong local monitoring",
+    "zh": "强局域监测下自由费米子的面积律",
+    "subject": "physics",
+    "author": "Nie, Zirun",
+    "version": "v3.0",
+    "date": "2026-12-19",
+    "revision": "2026-12-26",
+    "summary": "Free fermions obey an area law at strong monitoring. On a chain a ≥ 28h + 600ν suffices, with positive noise tolerance whenever a > 8h. Lean verifies the mean bound at stronger rates for a stochastic matrix limit.",
+    "url": "https://ghoulrabbit.github.io/monitored-fermion-area-law/",
+    "pdf": "https://ghoulrabbit.github.io/monitored-fermion-area-law/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/monitored-fermion-area-law",
+    "commit": "739b461e0710e2fa6c2f6ed662175f2e70869eb6",
+    "source": "https://github.com/GhoulRabbit/monitored-fermion-area-law/tree/739b461e0710e2fa6c2f6ed662175f2e70869eb6",
+    "lean": "https://github.com/GhoulRabbit/monitored-fermion-area-law/blob/739b461e0710e2fa6c2f6ed662175f2e70869eb6/README.md",
+    "sha256": "05ab7f929ffb1f147ca4cc58eeec5e2502d1d9a8dd241bbe016852f2ed792b2f"
   },
   {
     "id": "96",

@@ -1,5 +1,23 @@
 [
   {
+    "id": "131",
+    "title": "The sharp quantum Wielandt inequality and its equality cases over arbitrary fields",
+    "zh": "任意域上量子 Wielandt 不等式的最优界与等号分类",
+    "subject": "quantum",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-26",
+    "revision": "2026-12-26",
+    "summary": "The sharp quantum Wielandt index is n²−n+1 over every field. In size n≥3 there are exactly two extremal similarity classes. Excluding rank-one matrices lowers the maximum to n²−n.",
+    "url": "https://ghoulrabbit.github.io/quantum-wielandt-extremal-spaces/",
+    "pdf": "https://ghoulrabbit.github.io/quantum-wielandt-extremal-spaces/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/quantum-wielandt-extremal-spaces",
+    "commit": "00ceec1fb6525e93117850e98b8a71b78454a64b",
+    "source": "https://github.com/GhoulRabbit/quantum-wielandt-extremal-spaces/tree/00ceec1fb6525e93117850e98b8a71b78454a64b",
+    "lean": null,
+    "sha256": "42345f2e559bb61d4362384e6c532e7a735480f03a294cb8603c24088de79112"
+  },
+  {
     "id": "130",
     "title": "Fluctuations and extreme spacings in interval fragmentation with choice",
     "zh": "选择性区间分割的涨落与极端间距",

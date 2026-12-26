@@ -1,5 +1,23 @@
 [
   {
+    "id": "132",
+    "title": "Sharp stability for Chiti, Kohler–Jobin and resolvent inequalities",
+    "zh": "Chiti、Kohler–Jobin 与狄利克雷解算子的最优稳定性",
+    "subject": "analysis",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-26",
+    "revision": "2026-12-26",
+    "summary": "We answer the two resolvent questions of Allen, Kriventsov and Neumayer jointly on the Lebesgue and Sobolev scales and give the optimal stability powers for the Chiti and Kohler–Jobin inequalities.",
+    "url": "https://ghoulrabbit.github.io/sharp-resolvent-chiti-kohler-jobin/",
+    "pdf": "https://ghoulrabbit.github.io/sharp-resolvent-chiti-kohler-jobin/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/sharp-resolvent-chiti-kohler-jobin",
+    "commit": "d757436d64403cacf486a34a50dc0aca9b6b29c0",
+    "source": "https://github.com/GhoulRabbit/sharp-resolvent-chiti-kohler-jobin/tree/d757436d64403cacf486a34a50dc0aca9b6b29c0",
+    "lean": null,
+    "sha256": "00e7b21c800fa0e19a7915a59b8d38357c462c78b73b88c2c798983ca8af337b"
+  },
+  {
     "id": "131",
     "title": "The sharp quantum Wielandt inequality and its equality cases over arbitrary fields",
     "zh": "任意域上量子 Wielandt 不等式的最优界与等号分类",

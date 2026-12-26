@@ -1,5 +1,23 @@
 [
   {
+    "id": "144",
+    "title": "The moving-trap conjecture for two-species annihilation",
+    "zh": "两种粒子湮灭的移动陷阱猜想",
+    "subject": "analysis",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-27",
+    "revision": "2026-12-26",
+    "summary": "For two-species annihilation at unequal initial densities, the moving-trap conjecture of Drewitz, Gärtner, Ramírez and Sun holds in dimensions d ≥ 2 and fails on the line at every positive unequal pair of Poisson intensities.",
+    "url": "https://ghoulrabbit.github.io/annihilation-moving-trap-conjecture/",
+    "pdf": "https://ghoulrabbit.github.io/annihilation-moving-trap-conjecture/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/annihilation-moving-trap-conjecture",
+    "commit": "2301ee3b48b558589fc1a66b8457761f7546ba62",
+    "source": "https://github.com/GhoulRabbit/annihilation-moving-trap-conjecture/tree/2301ee3b48b558589fc1a66b8457761f7546ba62",
+    "lean": null,
+    "sha256": "8b27cb13fcf8aa51c30fe17ce5e8856593a588dcae9d3a7eb8ad9179a92a3885"
+  },
+  {
     "id": "143",
     "title": "Neumann eigenvalue maximization by unions of disks",
     "zh": "圆盘并集的诺伊曼特征值极值问题",

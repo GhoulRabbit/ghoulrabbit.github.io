@@ -1,5 +1,23 @@
 [
   {
+    "id": "127",
+    "title": "Jacobian syzygies of projective closures of contractible plane curves",
+    "zh": "可缩平面曲线射影闭包的雅可比关系",
+    "subject": "geometry",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-26",
+    "revision": "2026-12-26",
+    "summary": "We determine freeness, exponents and minimal Jacobian syzygy presentations for the projective closures of all irreducible contractible complex affine plane curves.",
+    "url": "https://ghoulrabbit.github.io/contractible-plane-curve-syzygies/",
+    "pdf": "https://ghoulrabbit.github.io/contractible-plane-curve-syzygies/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/contractible-plane-curve-syzygies",
+    "commit": "4c1880b39ff0ea0b6ef3b84f1ef1e69873886704",
+    "source": "https://github.com/GhoulRabbit/contractible-plane-curve-syzygies/tree/4c1880b39ff0ea0b6ef3b84f1ef1e69873886704",
+    "lean": null,
+    "sha256": "3517dd4584f24596c359bb135f451a5f3cd02895c5bfb6addfec52a9b36b9c0c"
+  },
+  {
     "id": "126",
     "title": "Quantum max-flow on binary unicyclic networks with shared tensors",
     "zh": "共享张量的二元单圈网络量子最大流",

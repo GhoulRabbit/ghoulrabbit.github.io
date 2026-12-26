@@ -1049,17 +1049,17 @@
     "zh": "强局域监测下自由费米子的面积律",
     "subject": "physics",
     "author": "Nie, Zirun",
-    "version": "v3.0",
+    "version": "v4.0",
     "date": "2026-12-19",
     "revision": "2026-12-26",
-    "summary": "Free fermions obey an area law at strong monitoring. On a chain a ≥ 28h + 600ν suffices, with positive noise tolerance whenever a > 8h. Lean verifies the mean bound at stronger rates for a stochastic matrix limit.",
+    "summary": "Free fermions obey an area law at strong monitoring. On a chain a ≥ 28h + 600ν suffices, with positive noise tolerance whenever a > 8h. Lean verifies all four main theorems at the stated rates.",
     "url": "https://ghoulrabbit.github.io/monitored-fermion-area-law/",
     "pdf": "https://ghoulrabbit.github.io/monitored-fermion-area-law/paper.pdf",
     "repository": "https://github.com/GhoulRabbit/monitored-fermion-area-law",
-    "commit": "739b461e0710e2fa6c2f6ed662175f2e70869eb6",
-    "source": "https://github.com/GhoulRabbit/monitored-fermion-area-law/tree/739b461e0710e2fa6c2f6ed662175f2e70869eb6",
-    "lean": "https://github.com/GhoulRabbit/monitored-fermion-area-law/blob/739b461e0710e2fa6c2f6ed662175f2e70869eb6/README.md",
-    "sha256": "05ab7f929ffb1f147ca4cc58eeec5e2502d1d9a8dd241bbe016852f2ed792b2f"
+    "commit": "e4999c75f0b73226d5b1d2a10d8a25aa1ec646c6",
+    "source": "https://github.com/GhoulRabbit/monitored-fermion-area-law/tree/e4999c75f0b73226d5b1d2a10d8a25aa1ec646c6",
+    "lean": "https://github.com/GhoulRabbit/monitored-fermion-area-law/blob/e4999c75f0b73226d5b1d2a10d8a25aa1ec646c6/README.md",
+    "sha256": "e587b84221f53af6cabaf72a3d92f8b4dc88315e0d305ddf365fd08810a55b6d"
   },
   {
     "id": "96",

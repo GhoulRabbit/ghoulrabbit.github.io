@@ -1,5 +1,23 @@
 [
   {
+    "id": "141",
+    "title": "Sharp bounds for the two-scale cap covering conjecture",
+    "zh": "双尺度经济帽覆盖猜想的精确界",
+    "subject": "analysis",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-27",
+    "revision": "2026-12-26",
+    "summary": "The two-scale cap covering conjecture of Bárány and Reitzner holds in dimensions two and three and fails in every higher dimension. We obtain the exact worst-case order, including the logarithmic factor.",
+    "url": "https://ghoulrabbit.github.io/two-scale-cap-covering-conjecture/",
+    "pdf": "https://ghoulrabbit.github.io/two-scale-cap-covering-conjecture/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/two-scale-cap-covering-conjecture",
+    "commit": "c8fe7377771d20513ead5b3790a84ad824833ea9",
+    "source": "https://github.com/GhoulRabbit/two-scale-cap-covering-conjecture/tree/c8fe7377771d20513ead5b3790a84ad824833ea9",
+    "lean": null,
+    "sha256": "f1964ccebca88ca91c17914c5b651d5bc37cafc0e37fabc933a1b13bd28bd70c"
+  },
+  {
     "id": "140",
     "title": "Uniform spectral stability for consecutive Payne–Pólya–Weinberger ratios",
     "zh": "相邻狄利克雷特征值比的统一谱稳定性",

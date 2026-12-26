@@ -1,5 +1,23 @@
 [
   {
+    "id": "145",
+    "title": "Extremal Steklov–Neumann partitions of the disk and multiplicity at small mass",
+    "zh": "圆盘的斯特克洛夫–诺伊曼极值分割与小质量重特征值",
+    "subject": "analysis",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-27",
+    "revision": "2026-12-26",
+    "summary": "In the disk conjecture of Kao, Osting, Tan and Viator, every even-index maximizer violates simplicity at small mass. Near full mass we prove the exact even maxima and the odd minima with sharp stability.",
+    "url": "https://ghoulrabbit.github.io/extremal-steklov-neumann-partitions/",
+    "pdf": "https://ghoulrabbit.github.io/extremal-steklov-neumann-partitions/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/extremal-steklov-neumann-partitions",
+    "commit": "d4a8dfdf80b312d4da6e100fab16a0cf704aecab",
+    "source": "https://github.com/GhoulRabbit/extremal-steklov-neumann-partitions/tree/d4a8dfdf80b312d4da6e100fab16a0cf704aecab",
+    "lean": null,
+    "sha256": "5b839c706e8e4aff3c320066545393fd60a8b8d7380f1b38bd93872252d64f4e"
+  },
+  {
     "id": "144",
     "title": "The moving-trap conjecture for two-species annihilation",
     "zh": "两种粒子湮灭的移动陷阱猜想",

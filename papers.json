@@ -1,5 +1,23 @@
 [
   {
+    "id": "124",
+    "title": "Maximal Tjurina line arrangements in the quadratic range",
+    "zh": "二次范围内的极大 Tjurina 直线构型",
+    "subject": "geometry",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-26",
+    "revision": "2026-12-26",
+    "summary": "For every defect k = d − r ≥ 2, we prove the line-arrangement part of the Dimca–Sticlaru conjecture in all degrees d ≥ Ck² for an absolute C. The arrangements can be defined over the rationals.",
+    "url": "https://ghoulrabbit.github.io/maximal-tjurina-arrangements/",
+    "pdf": "https://ghoulrabbit.github.io/maximal-tjurina-arrangements/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/maximal-tjurina-arrangements",
+    "commit": "788b821488ecc61424f1e561d787c1712501c272",
+    "source": "https://github.com/GhoulRabbit/maximal-tjurina-arrangements/tree/788b821488ecc61424f1e561d787c1712501c272",
+    "lean": null,
+    "sha256": "8cf3e816b632223a1a0cc271f69234ebf865c2210ffd49ef555d8a7267f2f602"
+  },
+  {
     "id": "123",
     "title": "Offspring along harmonic rays and the dimension of harmonic measure on Galton–Watson trees",
     "zh": "伽尔顿–沃森树上调和射线的子代数与调和测度维数",

@@ -1,5 +1,23 @@
 [
   {
+    "id": "139",
+    "title": "The Hilton–Milner problem for matchings without a small cover",
+    "zh": "小覆盖不存在时的匹配族与 Hilton–Milner 问题",
+    "subject": "geometry",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-27",
+    "revision": "2026-12-26",
+    "summary": "We prove the Frankl–Kupavskii conjecture on matchings with no small cover for every sufficiently large ground set, uniformly in k and s. We classify all extremizers and solve higher cover constraints at bounded n/k.",
+    "url": "https://ghoulrabbit.github.io/hilton-milner-matchings-no-small-cover/",
+    "pdf": "https://ghoulrabbit.github.io/hilton-milner-matchings-no-small-cover/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/hilton-milner-matchings-no-small-cover",
+    "commit": "d984437dd1746810a8d3aea24942a7717dbfcfd4",
+    "source": "https://github.com/GhoulRabbit/hilton-milner-matchings-no-small-cover/tree/d984437dd1746810a8d3aea24942a7717dbfcfd4",
+    "lean": null,
+    "sha256": "318159bee70f679b52d5109120853e963afb50f8a5f20b10e3a339799da81169"
+  },
+  {
     "id": "138",
     "title": "Optimal powers in Gaussian approximation for random polytopes",
     "zh": "随机多胞形高斯逼近的最优幂次",

@@ -1,5 +1,23 @@
 [
   {
+    "id": "133",
+    "title": "Perfect stability and profile likelihood for complete multipartite graphs",
+    "zh": "完全多部图诱导密度的完美稳定性与频数分布的极大似然",
+    "subject": "geometry",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-26",
+    "revision": "2026-12-26",
+    "summary": "We answer both inducibility questions of Győri, Kang, Lu and Zhang, characterize perfect stability for complete multipartite graphs and prove sharp finite stability for their counterexample.",
+    "url": "https://ghoulrabbit.github.io/multipartite-inducibility-perfect-stability/",
+    "pdf": "https://ghoulrabbit.github.io/multipartite-inducibility-perfect-stability/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/multipartite-inducibility-perfect-stability",
+    "commit": "0f09bb5b9a7147c45f019500ffd055243d52b4d8",
+    "source": "https://github.com/GhoulRabbit/multipartite-inducibility-perfect-stability/tree/0f09bb5b9a7147c45f019500ffd055243d52b4d8",
+    "lean": null,
+    "sha256": "fa54256775f17a8c41f303d2070d3b200450a0a5f048083439ba867c32d0f7d8"
+  },
+  {
     "id": "132",
     "title": "Sharp stability for Chiti, Kohler–Jobin and resolvent inequalities",
     "zh": "Chiti、Kohler–Jobin 与狄利克雷解算子的最优稳定性",

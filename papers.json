@@ -23,17 +23,17 @@
     "zh": "圆盘并集的诺伊曼特征值极值问题",
     "subject": "analysis",
     "author": "Nie, Zirun",
-    "version": "v1.0",
+    "version": "v1.1",
     "date": "2026-12-27",
     "revision": "2026-12-26",
     "summary": "At every index k ≥ 3 a smooth connected planar domain beats every union of disks of the same area for the k-th Neumann eigenvalue. An area-preserving deformation raises the full eigenspace at each higher disk level.",
     "url": "https://ghoulrabbit.github.io/neumann-eigenvalues-disk-unions/",
     "pdf": "https://ghoulrabbit.github.io/neumann-eigenvalues-disk-unions/paper.pdf",
     "repository": "https://github.com/GhoulRabbit/neumann-eigenvalues-disk-unions",
-    "commit": "3e9ed8aef905e89b29a7e61862fc574242fc1ec2",
-    "source": "https://github.com/GhoulRabbit/neumann-eigenvalues-disk-unions/tree/3e9ed8aef905e89b29a7e61862fc574242fc1ec2",
+    "commit": "acaacad822fdf933cc758f7a42c635371f120895",
+    "source": "https://github.com/GhoulRabbit/neumann-eigenvalues-disk-unions/tree/acaacad822fdf933cc758f7a42c635371f120895",
     "lean": null,
-    "sha256": "31374142ecf7eaa36cd2de088a5f25ba84581ec942eb8997bed555b03960982f"
+    "sha256": "f609bc6bacc1880e1d016dd8767bfcecbd3abdb4b40ee3fdd5e6e8d29ed1a8c1"
   },
   {
     "id": "142",

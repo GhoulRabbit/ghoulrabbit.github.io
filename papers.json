@@ -1,5 +1,23 @@
 [
   {
+    "id": "126",
+    "title": "Quantum max-flow on binary unicyclic networks with shared tensors",
+    "zh": "共享张量的二元单圈网络量子最大流",
+    "subject": "quantum",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-26",
+    "revision": "2026-12-26",
+    "summary": "We determine quantum max-flow for trivalent binary trees and unicyclic networks with arbitrary shared tensors, local index orders and boundary cuts. A local cofactor formula gives the inverse of the alternating flattening in optimal generic bond dimension four.",
+    "url": "https://ghoulrabbit.github.io/binary-unicyclic-max-flow/",
+    "pdf": "https://ghoulrabbit.github.io/binary-unicyclic-max-flow/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/binary-unicyclic-max-flow",
+    "commit": "6d49074c13c4993cdc741833bc2dfb11f432ca21",
+    "source": "https://github.com/GhoulRabbit/binary-unicyclic-max-flow/tree/6d49074c13c4993cdc741833bc2dfb11f432ca21",
+    "lean": null,
+    "sha256": "9ab59cb52085f67b0013d09145375d8114ad3a6748f53fb28f208c62d119229f"
+  },
+  {
     "id": "125",
     "title": "Boundary convexity and cohomology under a negative Ricci lower bound",
     "zh": "负 Ricci 曲率下界下的边界凸性与上同调",

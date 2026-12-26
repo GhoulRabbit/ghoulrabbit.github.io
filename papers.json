@@ -1,5 +1,23 @@
 [
   {
+    "id": "128",
+    "title": "Orthogonal arrays and the Erdős–Rothschild problem for monochromatic cliques",
+    "zh": "正交表与禁单色团的 Erdős–Rothschild 问题",
+    "subject": "geometry",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-26",
+    "revision": "2026-12-26",
+    "summary": "We prove Pikhurko and Staden’s Conjecture 6.1 for four and five colors and determine the exponent for every fixed number of colors at least four and all sufficiently large forbidden clique orders.",
+    "url": "https://ghoulrabbit.github.io/orthogonal-arrays-erdos-rothschild/",
+    "pdf": "https://ghoulrabbit.github.io/orthogonal-arrays-erdos-rothschild/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/orthogonal-arrays-erdos-rothschild",
+    "commit": "3bacafc44922556535eef91c417b2d275c3b50d8",
+    "source": "https://github.com/GhoulRabbit/orthogonal-arrays-erdos-rothschild/tree/3bacafc44922556535eef91c417b2d275c3b50d8",
+    "lean": null,
+    "sha256": "fb089e739ba8a4a07cb114296f8606f78b3553af566d014ec363d1026a3cb1bc"
+  },
+  {
     "id": "127",
     "title": "Jacobian syzygies of projective closures of contractible plane curves",
     "zh": "可缩平面曲线射影闭包的雅可比关系",

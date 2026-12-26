@@ -23,17 +23,17 @@
     "zh": "任意维凸域上诺伊曼特征值比的最优上界",
     "subject": "analysis",
     "author": "Nie, Zirun",
-    "version": "v1.0",
+    "version": "v2.0",
     "date": "2026-12-27",
     "revision": "2026-12-26",
-    "summary": "We prove Henrot’s conjecture for all indices and all dimensions, including the equality cases on convex domains. The bound extends to compact RCD(0,∞) spaces.",
+    "summary": "We prove Henrot’s conjecture in every dimension, characterize equality and extend the sharp ratio to compact RCD(0,∞) spaces. Near equality has dimension-independent stability uniform in the index.",
     "url": "https://ghoulrabbit.github.io/sharp-neumann-eigenvalue-ratios/",
     "pdf": "https://ghoulrabbit.github.io/sharp-neumann-eigenvalue-ratios/paper.pdf",
     "repository": "https://github.com/GhoulRabbit/sharp-neumann-eigenvalue-ratios",
-    "commit": "b931ce51eb4a898423f0bb104c06e37235b0c050",
-    "source": "https://github.com/GhoulRabbit/sharp-neumann-eigenvalue-ratios/tree/b931ce51eb4a898423f0bb104c06e37235b0c050",
+    "commit": "112a9f18e1e5d34f48bba8dacac043288a8291f9",
+    "source": "https://github.com/GhoulRabbit/sharp-neumann-eigenvalue-ratios/tree/112a9f18e1e5d34f48bba8dacac043288a8291f9",
     "lean": null,
-    "sha256": "70f12fcc7fa219ac2b08c5cb5bc23c4e319fa5b2f69a8d2707fa03dc5eb2783a"
+    "sha256": "36c73eea98ac5363e164606f21642e219971cd172c341d6fd0b00f9dfb2bec56"
   },
   {
     "id": "150",

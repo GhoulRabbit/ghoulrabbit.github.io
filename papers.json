@@ -1,5 +1,23 @@
 [
   {
+    "id": "125",
+    "title": "Boundary convexity and cohomology under a negative Ricci lower bound",
+    "zh": "负 Ricci 曲率下界下的边界凸性与上同调",
+    "subject": "geometry",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-26",
+    "revision": "2026-12-26",
+    "summary": "We answer Wang’s question at the sharp boundary threshold one under Ric ≥ −(n−1). The first real cohomology vanishes, all linear images of the fundamental group are finite, and in dimension three the manifold is a ball.",
+    "url": "https://ghoulrabbit.github.io/convex-boundary-cohomology/",
+    "pdf": "https://ghoulrabbit.github.io/convex-boundary-cohomology/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/convex-boundary-cohomology",
+    "commit": "875a1e4cec40f827a04a55ae975b136d6ddda155",
+    "source": "https://github.com/GhoulRabbit/convex-boundary-cohomology/tree/875a1e4cec40f827a04a55ae975b136d6ddda155",
+    "lean": null,
+    "sha256": "fada0899e6f8aaadb80d1fcc1ce4ce13f9b525d3ec1bab8335b2e9e9be71b67d"
+  },
+  {
     "id": "124",
     "title": "Maximal Tjurina line arrangements in the quadratic range",
     "zh": "二次范围内的极大 Tjurina 直线构型",

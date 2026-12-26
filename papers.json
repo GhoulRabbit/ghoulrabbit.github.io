@@ -1,5 +1,23 @@
 [
   {
+    "id": "137",
+    "title": "Sharp lengths of direct sums of matrix algebras and separating invariants",
+    "zh": "矩阵代数直和的精确长度与分离不变量",
+    "subject": "groups",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-27",
+    "revision": "2026-12-26",
+    "summary": "We prove Blagoveshchenskaya–Markova Conjecture 3.9 for k ≥ 2, giving (k+1)n−2 over fields with at least k elements. We also settle the even dihedral group algebra problem and give a 3n−2 bound for quiver separation.",
+    "url": "https://ghoulrabbit.github.io/sharp-lengths-matrix-direct-sums/",
+    "pdf": "https://ghoulrabbit.github.io/sharp-lengths-matrix-direct-sums/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/sharp-lengths-matrix-direct-sums",
+    "commit": "7fac3671fbd6142ee3be3ed7679bbf703fc13f5f",
+    "source": "https://github.com/GhoulRabbit/sharp-lengths-matrix-direct-sums/tree/7fac3671fbd6142ee3be3ed7679bbf703fc13f5f",
+    "lean": null,
+    "sha256": "27aa55895df20ad5e44ef8614ee4f7af2c6c11ac4998b87290108c69bcea796f"
+  },
+  {
     "id": "136",
     "title": "Sharp bounds for half-space averages and common-cap kernels",
     "zh": "半空间平均与共同帽积分核的精确有界范围",

@@ -19,21 +19,21 @@
   },
   {
     "id": "123",
-    "title": "Offspring along harmonic rays and the dimension of harmonic measure on Galton–Watson trees",
-    "zh": "伽尔顿–沃森树上调和射线的子代数与调和测度维数",
+    "title": "Offspring averages and harmonic dimension on Galton–Watson trees",
+    "zh": "伽尔顿–沃森树上的平均子代数与调和维数",
     "subject": "analysis",
     "author": "Nie, Zirun",
-    "version": "v1.0",
+    "version": "v2.0",
     "date": "2026-12-26",
     "revision": "2026-12-26",
-    "summary": "We prove Lin’s conjecture on offspring along the harmonic ray versus the biased walk, in strict likelihood-ratio order, and determine the critical dimension deficit for all finite-mean offspring laws with infinite third moment.",
+    "summary": "We prove Lin’s conjecture and both parts of Question 2. Mean offspring increases strictly along the harmonic ray on (0,m) and along the biased walk on [1,m). We also obtain the critical deficit for infinite third moment.",
     "url": "https://ghoulrabbit.github.io/harmonic-rays-offspring/",
     "pdf": "https://ghoulrabbit.github.io/harmonic-rays-offspring/paper.pdf",
     "repository": "https://github.com/GhoulRabbit/harmonic-rays-offspring",
-    "commit": "350364808d26acb3650e40326535887a21b24abe",
-    "source": "https://github.com/GhoulRabbit/harmonic-rays-offspring/tree/350364808d26acb3650e40326535887a21b24abe",
+    "commit": "08f93e1b9e36835624fa3c3f5595382be1960473",
+    "source": "https://github.com/GhoulRabbit/harmonic-rays-offspring/tree/08f93e1b9e36835624fa3c3f5595382be1960473",
     "lean": null,
-    "sha256": "bbfb1155cbff141cd29f3e2f6a2ac515a463e099d5190e0d948e0b053990513d"
+    "sha256": "14bbcd9a3f9494b15c10431f9fc4f1f168edcf3dc04e2ab66fb9bcd8b94763b5"
   },
   {
     "id": "122",

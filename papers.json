@@ -1,5 +1,23 @@
 [
   {
+    "id": "140",
+    "title": "Uniform spectral stability for consecutive Payne–Pólya–Weinberger ratios",
+    "zh": "相邻狄利克雷特征值比的统一谱稳定性",
+    "subject": "analysis",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-27",
+    "revision": "2026-12-26",
+    "summary": "Near equality in the consecutive Payne–Pólya–Weinberger bound forces two entire spectral clusters with sharp linear error independent of the index in dimensions 2–14. Every higher ball level also has a quantitative spectral window.",
+    "url": "https://ghoulrabbit.github.io/uniform-stability-consecutive-dirichlet-ratios/",
+    "pdf": "https://ghoulrabbit.github.io/uniform-stability-consecutive-dirichlet-ratios/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/uniform-stability-consecutive-dirichlet-ratios",
+    "commit": "2d87ba62d91cea6f55e725e50cb9e45cc63d8fbc",
+    "source": "https://github.com/GhoulRabbit/uniform-stability-consecutive-dirichlet-ratios/tree/2d87ba62d91cea6f55e725e50cb9e45cc63d8fbc",
+    "lean": null,
+    "sha256": "ff778d3727ac3b5a0c50c0cd70d79e7e8f2f172bdb7a5f98b8ed648e625fd0a1"
+  },
+  {
     "id": "139",
     "title": "The Hilton–Milner problem for matchings without a small cover",
     "zh": "小覆盖不存在时的匹配族与 Hilton–Milner 问题",

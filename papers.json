@@ -73,21 +73,21 @@
   },
   {
     "id": "122",
-    "title": "General-position rigidity and clique completion in dimension four",
-    "zh": "四维一般位置刚性与团补边",
+    "title": "Rigidity closure and clique completion in all dimensions",
+    "zh": "任意维数下的刚性闭包与团补边",
     "subject": "geometry",
     "author": "Nie, Zirun",
-    "version": "v2.0",
+    "version": "v3.0",
     "date": "2026-12-26",
     "revision": "2026-12-26",
-    "summary": "The Dubin–Peled conjecture holds in dimension four. At the minimum edge count, a constant weak sign on each general-position chamber suffices. Generic rigidity closure equals clique completion on every edge subset.",
+    "summary": "On every subset of a minimally weakly saturated graph, rigidity closure equals clique completion in all dimensions. We prove the Dubin–Peled converse in dimension four and for n ≤ d+7 or a K₄,₄-free complement.",
     "url": "https://ghoulrabbit.github.io/rigidity-clique-completion/",
     "pdf": "https://ghoulrabbit.github.io/rigidity-clique-completion/paper.pdf",
     "repository": "https://github.com/GhoulRabbit/rigidity-clique-completion",
-    "commit": "28eb7c8ceed95b387fcf96c379593befe597aa8d",
-    "source": "https://github.com/GhoulRabbit/rigidity-clique-completion/tree/28eb7c8ceed95b387fcf96c379593befe597aa8d",
+    "commit": "369f6cbc8ca78fa86fd65e002643e42a2711bd61",
+    "source": "https://github.com/GhoulRabbit/rigidity-clique-completion/tree/369f6cbc8ca78fa86fd65e002643e42a2711bd61",
     "lean": null,
-    "sha256": "765c22090b3718bb51ab06fcd2f09759bf2fac7ccaca5e336dce4c82d76cb8ab"
+    "sha256": "cdd15a83e1cb5619b0d38d57813eee499c8f308f0a84f2143b59baa14b52fb2d"
   },
   {
     "id": "121",

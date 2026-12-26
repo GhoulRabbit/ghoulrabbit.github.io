@@ -41,17 +41,17 @@
     "zh": "两种粒子湮灭的移动陷阱猜想",
     "subject": "analysis",
     "author": "Nie, Zirun",
-    "version": "v1.0",
+    "version": "v2.0",
     "date": "2026-12-27",
     "revision": "2026-12-26",
-    "summary": "For two-species annihilation at unequal initial densities, the moving-trap conjecture of Drewitz, Gärtner, Ramírez and Sun holds in dimensions d ≥ 2 and fails on the line at every positive unequal pair of Poisson intensities.",
+    "summary": "For two-species annihilation the moving-trap conjecture holds in dimensions d ≥ 2 and fails on the line. We find the exact small-bias coefficient via a two-phase heat equation.",
     "url": "https://ghoulrabbit.github.io/annihilation-moving-trap-conjecture/",
     "pdf": "https://ghoulrabbit.github.io/annihilation-moving-trap-conjecture/paper.pdf",
     "repository": "https://github.com/GhoulRabbit/annihilation-moving-trap-conjecture",
-    "commit": "2301ee3b48b558589fc1a66b8457761f7546ba62",
-    "source": "https://github.com/GhoulRabbit/annihilation-moving-trap-conjecture/tree/2301ee3b48b558589fc1a66b8457761f7546ba62",
+    "commit": "6897a7fe3c42e86178b8bf41414fc7559190b402",
+    "source": "https://github.com/GhoulRabbit/annihilation-moving-trap-conjecture/tree/6897a7fe3c42e86178b8bf41414fc7559190b402",
     "lean": null,
-    "sha256": "8b27cb13fcf8aa51c30fe17ce5e8856593a588dcae9d3a7eb8ad9179a92a3885"
+    "sha256": "ac0b8291783d46572b2ac4bfa0be175efc4a4ab42d6570063962cdefdd97dcaa"
   },
   {
     "id": "143",

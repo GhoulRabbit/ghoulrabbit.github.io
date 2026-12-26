@@ -1,5 +1,23 @@
 [
   {
+    "id": "135",
+    "title": "Entrance laws and extreme intervals in rank-dependent fragmentation",
+    "zh": "依秩分割的入口律与极端区间的共同聚点",
+    "subject": "analysis",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-26",
+    "revision": "2026-12-26",
+    "summary": "We prove a unique entrance law and sharp upper tails for the longest min-k intervals. All extreme intervals converge in position to the same random point, independent of the limiting lengths.",
+    "url": "https://ghoulrabbit.github.io/rank-fragmentation-entrance-laws/",
+    "pdf": "https://ghoulrabbit.github.io/rank-fragmentation-entrance-laws/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/rank-fragmentation-entrance-laws",
+    "commit": "e5c1d3dde2847246586e013bce7271dbbfdb374a",
+    "source": "https://github.com/GhoulRabbit/rank-fragmentation-entrance-laws/tree/e5c1d3dde2847246586e013bce7271dbbfdb374a",
+    "lean": null,
+    "sha256": "028446304385a6cbc39b2dd0edb1e7a1b9b31a57bbba1425958f7892d7cb41f7"
+  },
+  {
     "id": "134",
     "title": "Offspring comparisons for the speed of biased random walk on Galton–Watson trees",
     "zh": "Galton–Watson 树上偏置游走的速度与子代分布",

@@ -5,17 +5,17 @@
     "zh": "零错误容量超激活的最小输入维数与量子码",
     "subject": "quantum",
     "author": "Nie, Zirun",
-    "version": "v1.0",
+    "version": "v2.0",
     "date": "2026-12-27",
     "revision": "2026-12-26",
-    "summary": "We reduce the input dimension in asymptotic classical zero-error superactivation from sixteen to the minimum of four. For the extreme form transmitting a qubit we reduce forty-eight to six.",
+    "summary": "We determine the minimum common input dimension in asymptotic zero-error superactivation with a single joint use. It is four for a classical bit and five for a qubit, each with Choi rank three.",
     "url": "https://ghoulrabbit.github.io/small-zero-error-superactivation/",
     "pdf": "https://ghoulrabbit.github.io/small-zero-error-superactivation/paper.pdf",
     "repository": "https://github.com/GhoulRabbit/small-zero-error-superactivation",
-    "commit": "ba6ff6e901ef9cdfe31807f4af6c1a77a34b0485",
-    "source": "https://github.com/GhoulRabbit/small-zero-error-superactivation/tree/ba6ff6e901ef9cdfe31807f4af6c1a77a34b0485",
+    "commit": "17f694a45d6362ae35c8b5750ad4e4429cbcbea6",
+    "source": "https://github.com/GhoulRabbit/small-zero-error-superactivation/tree/17f694a45d6362ae35c8b5750ad4e4429cbcbea6",
     "lean": null,
-    "sha256": "f37cbc7f444876c5335712b6c92024cb1cf0378bb204ca1eba04dc99c6665841"
+    "sha256": "d2970efd5fa5a22d86d26abc5f832c71e94a95b0d01427ff203a3ba5af3e8447"
   },
   {
     "id": "148",

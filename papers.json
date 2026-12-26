@@ -41,17 +41,17 @@
     "zh": "两种粒子湮灭的移动陷阱猜想",
     "subject": "analysis",
     "author": "Nie, Zirun",
-    "version": "v2.0",
+    "version": "v3.0",
     "date": "2026-12-27",
     "revision": "2026-12-26",
-    "summary": "For two-species annihilation the moving-trap conjecture holds in dimensions d ≥ 2 and fails on the line. We find the exact small-bias coefficient via a two-phase heat equation.",
+    "summary": "The moving-trap conjecture for two-species annihilation holds in dimensions d ≥ 2 and fails on the line. For instantaneous reaction we determine the exact decay exponent at every fixed bias.",
     "url": "https://ghoulrabbit.github.io/annihilation-moving-trap-conjecture/",
     "pdf": "https://ghoulrabbit.github.io/annihilation-moving-trap-conjecture/paper.pdf",
     "repository": "https://github.com/GhoulRabbit/annihilation-moving-trap-conjecture",
-    "commit": "6897a7fe3c42e86178b8bf41414fc7559190b402",
-    "source": "https://github.com/GhoulRabbit/annihilation-moving-trap-conjecture/tree/6897a7fe3c42e86178b8bf41414fc7559190b402",
+    "commit": "7d75e1414b631340eb3336c7441fcff85eb78e3d",
+    "source": "https://github.com/GhoulRabbit/annihilation-moving-trap-conjecture/tree/7d75e1414b631340eb3336c7441fcff85eb78e3d",
     "lean": null,
-    "sha256": "ac0b8291783d46572b2ac4bfa0be175efc4a4ab42d6570063962cdefdd97dcaa"
+    "sha256": "c18b5405d4bfbb083afaf9653598bc6d90d5ebf76cbdc0393e8cf19e35673c99"
   },
   {
     "id": "143",

@@ -1,5 +1,23 @@
 [
   {
+    "id": "146",
+    "title": "Products and squares of transitive matrix spaces",
+    "zh": "传递矩阵空间的乘积与平方",
+    "subject": "groups",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-27",
+    "revision": "2026-12-26",
+    "summary": "We find the sharp transitivity of products and squares of transitive matrix spaces. An order-four example disproves Proposition 4.10 and Corollary 4.11 of Davidson, Marcoux and Radjavi.",
+    "url": "https://ghoulrabbit.github.io/transitive-matrix-products/",
+    "pdf": "https://ghoulrabbit.github.io/transitive-matrix-products/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/transitive-matrix-products",
+    "commit": "a96ef92940607e64651e66719319d63008cdc745",
+    "source": "https://github.com/GhoulRabbit/transitive-matrix-products/tree/a96ef92940607e64651e66719319d63008cdc745",
+    "lean": null,
+    "sha256": "ba698674031114bea140e3bf974ac101cb12d062ef1e9442533f2f4f39d70786"
+  },
+  {
     "id": "145",
     "title": "Extremal Steklov–Neumann partitions of the disk and multiplicity at small mass",
     "zh": "圆盘的斯特克洛夫–诺伊曼极值分割与小质量重特征值",

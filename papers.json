@@ -1,5 +1,23 @@
 [
   {
+    "id": "134",
+    "title": "Offspring comparisons for the speed of biased random walk on Galton–Watson trees",
+    "zh": "Galton–Watson 树上偏置游走的速度与子代分布",
+    "subject": "analysis",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-26",
+    "revision": "2026-12-26",
+    "summary": "We answer the offspring comparison question of Ben Arous, Fribergh and Sidoravicius for all biases on leafless Galton–Watson trees and find the sharp threshold for probability generating function order.",
+    "url": "https://ghoulrabbit.github.io/galton-watson-speed-offspring-comparisons/",
+    "pdf": "https://ghoulrabbit.github.io/galton-watson-speed-offspring-comparisons/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/galton-watson-speed-offspring-comparisons",
+    "commit": "2a2df912686006bee8c3b0793e7e5bee0ef219a5",
+    "source": "https://github.com/GhoulRabbit/galton-watson-speed-offspring-comparisons/tree/2a2df912686006bee8c3b0793e7e5bee0ef219a5",
+    "lean": null,
+    "sha256": "1cce246e9dd4cd7b8f633d0b1745269ea5f00c5a680fbec3c49a05fa8d2f27e5"
+  },
+  {
     "id": "133",
     "title": "Perfect stability and profile likelihood for complete multipartite graphs",
     "zh": "完全多部图诱导密度的完美稳定性与频数分布的极大似然",

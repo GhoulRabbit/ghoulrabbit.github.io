@@ -1,5 +1,23 @@
 [
   {
+    "id": "164",
+    "title": "Symmetry types of Kronecker multiplicity spaces under a hook product bound",
+    "zh": "最大钩长乘积界下克罗内克重数空间的对称类型",
+    "subject": "groups",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-27",
+    "revision": "2026-12-27",
+    "summary": "In the full hook range for ordinary Kronecker positivity, the symmetric and exterior squares each carry half the multiplicity up to an exponentially small relative error. The exponent two in the bound is sharp.",
+    "url": "https://ghoulrabbit.github.io/hook-product-splitting/",
+    "pdf": "https://ghoulrabbit.github.io/hook-product-splitting/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/hook-product-splitting",
+    "commit": "85828d3f46e6f86e528a457a5c7b8c9dcab63edb",
+    "source": "https://github.com/GhoulRabbit/hook-product-splitting/tree/85828d3f46e6f86e528a457a5c7b8c9dcab63edb",
+    "lean": null,
+    "sha256": "76132e38ab2933d61754e682040a640909060d9fc039fa29f40d709086ce0db7"
+  },
+  {
     "id": "163",
     "title": "Tensor squares of alternating groups and split staircase representations",
     "zh": "交错群的张量平方与分裂阶梯形表示",

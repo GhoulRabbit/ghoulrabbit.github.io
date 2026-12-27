@@ -1,5 +1,23 @@
 [
   {
+    "id": "159",
+    "title": "Regularized Gaussian entanglement of formation and thermal Cooper pairs",
+    "zh": "正则化高斯形成纠缠与热库珀对",
+    "subject": "quantum",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-27",
+    "revision": "2026-12-27",
+    "summary": "We answer Adesso’s question by proving a strict gap between Gaussian and physical regularized entanglement of formation for isotropic thermal Cooper pairs at every positive finite temperature and every Rényi order from one to infinity.",
+    "url": "https://ghoulrabbit.github.io/fermionic-gaussian-formation/",
+    "pdf": "https://ghoulrabbit.github.io/fermionic-gaussian-formation/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/fermionic-gaussian-formation",
+    "commit": "25e6bc71974fff9159a0b569034f395b64edafe9",
+    "source": "https://github.com/GhoulRabbit/fermionic-gaussian-formation/tree/25e6bc71974fff9159a0b569034f395b64edafe9",
+    "lean": null,
+    "sha256": "e1d5d70e76c4d32d3ce58aca9ab70991c3750b4ad1251393ba3a5a38170c3663"
+  },
+  {
     "id": "158",
     "title": "Minimum output Rényi entropies of fermionic product channels",
     "zh": "费米乘积信道的最小输出 Rényi 熵",

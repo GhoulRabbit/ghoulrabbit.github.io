@@ -23,17 +23,17 @@
     "zh": "普适高斯替换与量子 Brascamp–Lieb 不等式",
     "subject": "quantum",
     "author": "Nie, Zirun",
-    "version": "v1.0",
+    "version": "v1.1",
     "date": "2026-12-27",
     "revision": "2026-12-27",
     "summary": "A single Gaussian replacement lowers every Gaussian output entropy. We characterize the finite quantum Brascamp–Lieb inequalities for symplectic marginals without dimension balance.",
     "url": "https://ghoulrabbit.github.io/universal-gaussian-replacement/",
     "pdf": "https://ghoulrabbit.github.io/universal-gaussian-replacement/paper.pdf",
     "repository": "https://github.com/GhoulRabbit/universal-gaussian-replacement",
-    "commit": "0db96f2e1a97811955e1878f789cd1a638d2af08",
-    "source": "https://github.com/GhoulRabbit/universal-gaussian-replacement/tree/0db96f2e1a97811955e1878f789cd1a638d2af08",
+    "commit": "42304e18893a14dffb720243110b607f1e0a9238",
+    "source": "https://github.com/GhoulRabbit/universal-gaussian-replacement/tree/42304e18893a14dffb720243110b607f1e0a9238",
     "lean": null,
-    "sha256": "cdeaed93d498a5f26291e3db99d5a10e9fcbfb400805970f530c96d72aa82827"
+    "sha256": "83a98915b9b1654cbf8de3be3f8801cf881787445df9de045a3ec3fea80f8910"
   },
   {
     "id": "155",

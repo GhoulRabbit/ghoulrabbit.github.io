@@ -1298,20 +1298,20 @@
   {
     "id": "F20",
     "title": "Persistent funding at the Federal Reserve discount window",
-    "zh": "美联储贴现窗口中有多少资金被持续借用",
+    "zh": "美联储贴现窗口的连续融资与偿还路径",
     "subject": "finance",
     "author": "Nie, Zirun",
-    "version": "v1.0",
+    "version": "v2.0",
     "date": "2026-12-19",
-    "revision": "2026-12-22",
-    "summary": "How much primary credit is uninterrupted for 93 closes at the same Federal Reserve discount window borrowers? Accounting bounds allow partial prepayments and use H.4.1 levels and weekly means.",
+    "revision": "2026-12-27",
+    "summary": "Federal Reserve discount window borrowing across successive advances. Exact changes in persistent primary credit at every duration with partially observed repayments.",
     "url": "https://ghoulrabbit.github.io/persistent-primary-credit/",
     "pdf": "https://ghoulrabbit.github.io/persistent-primary-credit/paper.pdf",
     "repository": "https://github.com/GhoulRabbit/persistent-primary-credit",
-    "commit": "144b118bf089414f0dcac0702197da01ca96d25c",
-    "source": "https://github.com/GhoulRabbit/persistent-primary-credit/tree/144b118bf089414f0dcac0702197da01ca96d25c",
+    "commit": "12f856d5abcd19b608821852bca084bd7e5d10c8",
+    "source": "https://github.com/GhoulRabbit/persistent-primary-credit/tree/12f856d5abcd19b608821852bca084bd7e5d10c8",
     "lean": null,
-    "sha256": "d0343cfc2159ebe202561d2312aad00f609466683d60f0588973ee425f390fd4"
+    "sha256": "a83543cb35bc68362e2255e80e93030cc7fe0855c55756af27982dae363a9c02"
   },
   {
     "id": "F19",

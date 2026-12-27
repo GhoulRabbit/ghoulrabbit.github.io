@@ -1,5 +1,23 @@
 [
   {
+    "id": "154",
+    "title": "The completely bounded Hausdorff–Young constant",
+    "zh": "Hausdorff–Young 不等式的完全有界最优常数",
+    "subject": "analysis",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-27",
+    "revision": "2026-12-27",
+    "summary": "We answer Pisier’s question on the Fourier transform. The sharp completely bounded norm is one on every locally compact group. In Euclidean space every finite matrix level stays below one for 1 < p < 2.",
+    "url": "https://ghoulrabbit.github.io/completely-bounded-hausdorff-young/",
+    "pdf": "https://ghoulrabbit.github.io/completely-bounded-hausdorff-young/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/completely-bounded-hausdorff-young",
+    "commit": "2d3f72398394c02ce8507e741831121901475370",
+    "source": "https://github.com/GhoulRabbit/completely-bounded-hausdorff-young/tree/2d3f72398394c02ce8507e741831121901475370",
+    "lean": null,
+    "sha256": "d6bb07c7fd98e014472e2689bd4e69e5e65c4459ccd9c5c6679ec2fc82679f1e"
+  },
+  {
     "id": "153",
     "title": "Sharp Neumann Riesz means below order one half on arbitrary open sets",
     "zh": "一般开集上低于半阶的诺伊曼里斯平均最优下界",

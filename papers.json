@@ -5,17 +5,17 @@
     "zh": "算术张量几何方形检验的几何界与融合方法",
     "subject": "geometry",
     "author": "Nie, Zirun",
-    "version": "v1.0",
+    "version": "v1.1",
     "date": "2026-12-27",
     "revision": "2026-12-27",
     "summary": "For the ternary square test we raise the universal lower bound from 2.90912466 log 3 to 3.45701708 log 3. Involutive and Hecke braid families attain the full value in every dimension.",
     "url": "https://ghoulrabbit.github.io/arithmetic-tensor-square-test/",
     "pdf": "https://ghoulrabbit.github.io/arithmetic-tensor-square-test/paper.pdf",
     "repository": "https://github.com/GhoulRabbit/arithmetic-tensor-square-test",
-    "commit": "d1d9b06c8a40af8256a31fdd41bd6c1508908e51",
-    "source": "https://github.com/GhoulRabbit/arithmetic-tensor-square-test/tree/d1d9b06c8a40af8256a31fdd41bd6c1508908e51",
+    "commit": "07ec36ef52b787e13db3d41a683ac1d582adadb6",
+    "source": "https://github.com/GhoulRabbit/arithmetic-tensor-square-test/tree/07ec36ef52b787e13db3d41a683ac1d582adadb6",
     "lean": null,
-    "sha256": "4471e5a10a04f81c7edb661ca77a0c2de130738347881530b0973abb085c4144"
+    "sha256": "4cadf2f9e70e1e01eb201ffd54b2857cc2cfb5d9d3edaace1a5ef699eeeaa1cc"
   },
   {
     "id": "156",

@@ -1,5 +1,23 @@
 [
   {
+    "id": "153",
+    "title": "Sharp Neumann Riesz means below order one half on arbitrary open sets",
+    "zh": "一般开集上低于半阶的诺伊曼里斯平均最优下界",
+    "subject": "analysis",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-27",
+    "revision": "2026-12-27",
+    "summary": "We prove the sharp semiclassical lower bound for Neumann Riesz means on arbitrary finite-volume open sets below order one half. The remainder controls heat loss at every energy.",
+    "url": "https://ghoulrabbit.github.io/neumann-riesz-means-below-half/",
+    "pdf": "https://ghoulrabbit.github.io/neumann-riesz-means-below-half/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/neumann-riesz-means-below-half",
+    "commit": "60af477bb2265b513043adaa09f4400b68295895",
+    "source": "https://github.com/GhoulRabbit/neumann-riesz-means-below-half/tree/60af477bb2265b513043adaa09f4400b68295895",
+    "lean": null,
+    "sha256": "b3408fff3f96ddfa314d1b97f6bc2c0ea1cf4981f4a613c04e3989b5a22c919e"
+  },
+  {
     "id": "152",
     "title": "Sharp stability for the upper quantum Turán problem",
     "zh": "上量子图兰问题的极值分类与最优稳定性",

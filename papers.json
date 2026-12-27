@@ -41,17 +41,17 @@
     "zh": "给定冯诺依曼熵的位置与动量熵最优界",
     "subject": "quantum",
     "author": "Nie, Zirun",
-    "version": "v1.0",
+    "version": "v2.0",
     "date": "2026-12-27",
     "revision": "2026-12-27",
-    "summary": "Thermal states minimize the sum of position and momentum entropies at every fixed von Neumann entropy in every dimension. The proof gives all equality cases without a moment assumption.",
+    "summary": "Thermal states minimize position and momentum uncertainty at fixed entropy. For Gaussian measurements with strict detectors spanning phase space, a rank test characterizes attainment and trace-norm stability.",
     "url": "https://ghoulrabbit.github.io/position-momentum-entropy-curve/",
     "pdf": "https://ghoulrabbit.github.io/position-momentum-entropy-curve/paper.pdf",
     "repository": "https://github.com/GhoulRabbit/position-momentum-entropy-curve",
-    "commit": "6312d21508f97e7d374ce4eabdb3cf4c2f808fa9",
-    "source": "https://github.com/GhoulRabbit/position-momentum-entropy-curve/tree/6312d21508f97e7d374ce4eabdb3cf4c2f808fa9",
-    "lean": null,
-    "sha256": "d9b5e5dba62cb15e69757d4026dc491e96bec1228e4b28f98e2faab6d6f3c53a"
+    "commit": "93bbc345d47d4cf6b2ccc4581515584a3d35a667",
+    "source": "https://github.com/GhoulRabbit/position-momentum-entropy-curve/tree/93bbc345d47d4cf6b2ccc4581515584a3d35a667",
+    "lean": "https://github.com/GhoulRabbit/position-momentum-entropy-curve/blob/93bbc345d47d4cf6b2ccc4581515584a3d35a667/README.md",
+    "sha256": "028bf33ff2c8c46736e8dd717189418482592bf9d31379cb034b980aa2515685"
   },
   {
     "id": "154",

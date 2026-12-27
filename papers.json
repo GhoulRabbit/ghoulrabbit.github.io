@@ -1062,24 +1062,6 @@
     "sha256": "80d03209445693af7f0fb0fc9bd4ebca93a516336536bb474080b38fa04d4a0e"
   },
   {
-    "id": "F12",
-    "title": "A scale break in a public proxy voting panel",
-    "zh": "代理投票数据中借出股数的尺度变化",
-    "subject": "finance",
-    "author": "Nie, Zirun",
-    "version": "v2.0",
-    "date": "2026-12-22",
-    "revision": "2026-12-22",
-    "summary": "Can reported shares on loan exceed estimated holdings? A Form N-PX and N-PORT audit of two index funds, with vote-block bounds and exact sensitivity of loan-fraction rankings.",
-    "url": "https://ghoulrabbit.github.io/loaned-votes-scale/",
-    "pdf": "https://ghoulrabbit.github.io/loaned-votes-scale/paper.pdf",
-    "repository": "https://github.com/GhoulRabbit/loaned-votes-scale",
-    "commit": "0a6e7d8218343ce0b861eb3ba2f275fec2e29542",
-    "source": "https://github.com/GhoulRabbit/loaned-votes-scale/tree/0a6e7d8218343ce0b861eb3ba2f275fec2e29542",
-    "lean": null,
-    "sha256": "28074659b1c9680da6a272bf1eeaa67ad7d3f2e9e618372bcaf0ea416dbf2751"
-  },
-  {
     "id": "F11",
     "title": "What concentration figures reveal about bank divestitures",
     "zh": "从市场集中度反推银行剥离交易",
@@ -1636,6 +1618,24 @@
     "source": "https://github.com/GhoulRabbit/btfp-reset-bounds/tree/da57c613d361bc7baf4516359df643ca6760d905",
     "lean": null,
     "sha256": "cadf9cd3538700fc728a3895a5a0287739a089d187043eba8cafda6a599f2745"
+  },
+  {
+    "id": "F12",
+    "title": "A scale break in a public proxy voting panel",
+    "zh": "代理投票数据中借出股数的尺度变化",
+    "subject": "finance",
+    "author": "Nie, Zirun",
+    "version": "v3.0",
+    "date": "2026-12-17",
+    "revision": "2026-12-27",
+    "summary": "How sensitive are proxy voting loan fractions to units and voting record dates? Daily holdings for four iShares series, a ranking reversal at Moderna, and sharp bounds for SPDR and IVV using Form N-PX and Form N-PORT data.",
+    "url": "https://ghoulrabbit.github.io/loaned-votes-scale/",
+    "pdf": "https://ghoulrabbit.github.io/loaned-votes-scale/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/loaned-votes-scale",
+    "commit": "1f39bf893da5db80dbef7e7e2658ece6c0ede03e",
+    "source": "https://github.com/GhoulRabbit/loaned-votes-scale/tree/1f39bf893da5db80dbef7e7e2658ece6c0ede03e",
+    "lean": null,
+    "sha256": "443ff7bc08149cc25d8ce008375a978ff836aa79af46e0a7c3539b0edc84dd47"
   },
   {
     "id": "F10",

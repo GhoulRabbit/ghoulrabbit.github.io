@@ -1301,17 +1301,17 @@
     "zh": "美联储贴现窗口的连续融资与偿还路径",
     "subject": "finance",
     "author": "Nie, Zirun",
-    "version": "v2.0",
+    "version": "v2.1",
     "date": "2026-12-19",
     "revision": "2026-12-27",
-    "summary": "Federal Reserve discount window borrowing across successive advances. Exact changes in persistent primary credit at every duration with partially observed repayments.",
+    "summary": "Persistent Federal Reserve discount window borrowing at every horizon. Even after disclosing all but 1,058 specified borrower balances by date, 65,609 sign profiles can remain.",
     "url": "https://ghoulrabbit.github.io/persistent-primary-credit/",
     "pdf": "https://ghoulrabbit.github.io/persistent-primary-credit/paper.pdf",
     "repository": "https://github.com/GhoulRabbit/persistent-primary-credit",
-    "commit": "12f856d5abcd19b608821852bca084bd7e5d10c8",
-    "source": "https://github.com/GhoulRabbit/persistent-primary-credit/tree/12f856d5abcd19b608821852bca084bd7e5d10c8",
+    "commit": "98118c2ab208c3a9ab2129cf8364db9fb0a87f8e",
+    "source": "https://github.com/GhoulRabbit/persistent-primary-credit/tree/98118c2ab208c3a9ab2129cf8364db9fb0a87f8e",
     "lean": null,
-    "sha256": "a83543cb35bc68362e2255e80e93030cc7fe0855c55756af27982dae363a9c02"
+    "sha256": "80df329f4a7ff6810cd014218fb6eea0e9f53c2d15a3f6e76700574a2266efb4"
   },
   {
     "id": "F19",

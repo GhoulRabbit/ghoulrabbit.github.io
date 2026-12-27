@@ -1445,17 +1445,17 @@
     "zh": "秩二量子游走中平均态个数的完全实现",
     "subject": "physics",
     "author": "Nie, Zirun",
-    "version": "v2.0",
+    "version": "v3.0",
     "date": "2026-12-18",
     "revision": "2026-12-27",
-    "summary": "Every integer s ≥ 2 occurs as the number of average states at mixing rank two, on both bipartite and nonbipartite connected regular graphs with simple adjacency spectrum.",
+    "summary": "Every integer s ≥ 2 occurs as the number of average states at mixing rank two on connected regular graphs of polynomial order in s, both bipartite and nonbipartite, with simple adjacency spectrum.",
     "url": "https://ghoulrabbit.github.io/rank-two-quantum-walks/",
     "pdf": "https://ghoulrabbit.github.io/rank-two-quantum-walks/paper.pdf",
     "repository": "https://github.com/GhoulRabbit/rank-two-quantum-walks",
-    "commit": "837362ee37903393f748aeff99fce16836b31b5c",
-    "source": "https://github.com/GhoulRabbit/rank-two-quantum-walks/tree/837362ee37903393f748aeff99fce16836b31b5c",
-    "lean": "https://github.com/GhoulRabbit/rank-two-quantum-walks/blob/837362ee37903393f748aeff99fce16836b31b5c/README.md",
-    "sha256": "b720267c017b0aea857cbeae74e78de40f409db8b5f2d298fb1069ec77f248ef"
+    "commit": "9f985cf987a60c602dddc1b8651b1475e66f0210",
+    "source": "https://github.com/GhoulRabbit/rank-two-quantum-walks/tree/9f985cf987a60c602dddc1b8651b1475e66f0210",
+    "lean": "https://github.com/GhoulRabbit/rank-two-quantum-walks/blob/9f985cf987a60c602dddc1b8651b1475e66f0210/README.md",
+    "sha256": "d53a4eb8a498a1a90e6a1491b045a2a7fa9f6ae3fc1d25f5bf033ec0dfa6f7f8"
   },
   {
     "id": "F17",

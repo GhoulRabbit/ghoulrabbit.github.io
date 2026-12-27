@@ -59,17 +59,17 @@
     "zh": "单个禁图的有理共度图兰密度",
     "subject": "geometry",
     "author": "Nie, Zirun",
-    "version": "v1.0",
+    "version": "v2.0",
     "date": "2026-12-27",
-    "revision": "2026-12-26",
-    "summary": "We prove Conjecture 1.2 of Gao, Pikhurko, Rong and Sun for all uniformities k ≥ 5. Every rational in [0,1) is the codegree Turán density of a single forbidden k-graph.",
+    "revision": "2026-12-27",
+    "summary": "We prove Conjecture 1.2 of Gao, Pikhurko, Rong and Sun in full. For every k ≥ 3, every rational in [0,1) is the codegree Turán density of a single forbidden k-graph.",
     "url": "https://ghoulrabbit.github.io/rational-single-codegree-turan/",
     "pdf": "https://ghoulrabbit.github.io/rational-single-codegree-turan/paper.pdf",
     "repository": "https://github.com/GhoulRabbit/rational-single-codegree-turan",
-    "commit": "6d3945079e7d1c02debcd8e4f4d554f669f1422b",
-    "source": "https://github.com/GhoulRabbit/rational-single-codegree-turan/tree/6d3945079e7d1c02debcd8e4f4d554f669f1422b",
+    "commit": "80ee0ce43b6d1e385cb53527f71993d74ab97d05",
+    "source": "https://github.com/GhoulRabbit/rational-single-codegree-turan/tree/80ee0ce43b6d1e385cb53527f71993d74ab97d05",
     "lean": null,
-    "sha256": "f15ac2fd241c7758afb454c836bba3f0ee4752a11962d8e2dc0979fa86c4dda6"
+    "sha256": "4116860f851b91717cd69497c92d98a2a1eebe72d3c2c34d9af8a4ed023c1a0d"
   },
   {
     "id": "149",

@@ -95,17 +95,17 @@
     "zh": "单个四元禁图的共度图兰密度",
     "subject": "geometry",
     "author": "Nie, Zirun",
-    "version": "v1.0",
+    "version": "v2.0",
     "date": "2026-12-27",
-    "revision": "2026-12-26",
-    "summary": "We settle the four-uniform case of the denseness question of Mubayi and Zhao. The codegree Turán densities of single forbidden 4-graphs are dense in the unit interval.",
+    "revision": "2026-12-27",
+    "summary": "We prove Conjecture 1.2 of Gao, Pikhurko, Rong and Sun in uniformity four. Every rational number in [0,1) is the codegree Turán density of a single finite 4-graph.",
     "url": "https://ghoulrabbit.github.io/single-codegree-densities-four/",
     "pdf": "https://ghoulrabbit.github.io/single-codegree-densities-four/paper.pdf",
     "repository": "https://github.com/GhoulRabbit/single-codegree-densities-four",
-    "commit": "3c468c30cbb495ed6627047607a50929974d785a",
-    "source": "https://github.com/GhoulRabbit/single-codegree-densities-four/tree/3c468c30cbb495ed6627047607a50929974d785a",
+    "commit": "26caa68ebd93531a5c59ae6ea9b6f546b717a400",
+    "source": "https://github.com/GhoulRabbit/single-codegree-densities-four/tree/26caa68ebd93531a5c59ae6ea9b6f546b717a400",
     "lean": null,
-    "sha256": "0de89f5af022b8cc6e7e950f81fd4902d3beaaa6610024a023eee01b8462e590"
+    "sha256": "2efb4c6ab8958f5bbfe69f032baeab9dd01773504dfe72823a6f0a88a9fa2405"
   },
   {
     "id": "146",

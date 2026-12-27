@@ -1103,17 +1103,17 @@
     "zh": "玻色高斯信道的热态极值与强乘法性",
     "subject": "physics",
     "author": "Nie, Zirun",
-    "version": "v3.0",
+    "version": "v4.0",
     "date": "2026-12-19",
     "revision": "2026-12-27",
-    "summary": "Uniqueness of Gaussian maximizers up to displacement at interior orders p below q with invertible linear part and positive definite real noise, including quantum-limited attenuators and amplifiers. Strong multiplicativity of bosonic Gaussian channels at all Schatten orders.",
+    "summary": "All maximizers and exact attainment criteria for finite-mode bosonic Gaussian channels at strictly increasing Schatten orders. Singular noise, arbitrary gains, equal-order rigidity and sharp stability.",
     "url": "https://ghoulrabbit.github.io/bosonic-schatten-norms/",
     "pdf": "https://ghoulrabbit.github.io/bosonic-schatten-norms/paper.pdf",
     "repository": "https://github.com/GhoulRabbit/bosonic-schatten-norms",
-    "commit": "2b282a9c0cd162890edf816594f2d4beaafc58b5",
-    "source": "https://github.com/GhoulRabbit/bosonic-schatten-norms/tree/2b282a9c0cd162890edf816594f2d4beaafc58b5",
-    "lean": "https://github.com/GhoulRabbit/bosonic-schatten-norms/blob/2b282a9c0cd162890edf816594f2d4beaafc58b5/lean/README.md",
-    "sha256": "4bc6268f569d0a2bdeb68c00d201d17cfe74b2749770394eafcc58a27bcbb7e0"
+    "commit": "429cd82e2a8177f6417955c05974b8990b3845b2",
+    "source": "https://github.com/GhoulRabbit/bosonic-schatten-norms/tree/429cd82e2a8177f6417955c05974b8990b3845b2",
+    "lean": "https://github.com/GhoulRabbit/bosonic-schatten-norms/blob/429cd82e2a8177f6417955c05974b8990b3845b2/lean/README.md",
+    "sha256": "7210138749454af3eb3448f5517bd910f3cd33d013559886b3f2b5f434129410"
   },
   {
     "id": "96",

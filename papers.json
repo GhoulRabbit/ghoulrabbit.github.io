@@ -167,17 +167,17 @@
     "zh": "曲面上节线长度的最优下界",
     "subject": "analysis",
     "author": "Nie, Zirun",
-    "version": "v2.0",
+    "version": "v2.1",
     "date": "2026-12-27",
     "revision": "2026-12-27",
     "summary": "The sharp nodal length constant is 1/π. The remainder has sharp logarithmic and curvature bounds for positive and zero Euler characteristic, and a positive additive gap for negative Euler characteristic.",
     "url": "https://ghoulrabbit.github.io/sharp-nodal-length-lower-bound/",
     "pdf": "https://ghoulrabbit.github.io/sharp-nodal-length-lower-bound/paper.pdf",
     "repository": "https://github.com/GhoulRabbit/sharp-nodal-length-lower-bound",
-    "commit": "93760e9993d8e9575373d4c97d0f39ea8c8773d3",
-    "source": "https://github.com/GhoulRabbit/sharp-nodal-length-lower-bound/tree/93760e9993d8e9575373d4c97d0f39ea8c8773d3",
-    "lean": "https://github.com/GhoulRabbit/sharp-nodal-length-lower-bound/blob/93760e9993d8e9575373d4c97d0f39ea8c8773d3/README.md",
-    "sha256": "64b54a2f147e981b20f9ea6c8c6e084a580079f8d31282bf251483c93a0300f3"
+    "commit": "b6a11312397eca292f58a7a1f64c297887315f7d",
+    "source": "https://github.com/GhoulRabbit/sharp-nodal-length-lower-bound/tree/b6a11312397eca292f58a7a1f64c297887315f7d",
+    "lean": "https://github.com/GhoulRabbit/sharp-nodal-length-lower-bound/blob/b6a11312397eca292f58a7a1f64c297887315f7d/README.md",
+    "sha256": "14a0f5e32a86d295d4b39216984089ff35c516cfe2254a321cf31849fada10fa"
   },
   {
     "id": "147",

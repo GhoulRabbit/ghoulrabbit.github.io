@@ -365,17 +365,17 @@
     "zh": "埃尔德什–哲尔法什问题的线性阈值",
     "subject": "geometry",
     "author": "Nie, Zirun",
-    "version": "v1.0",
+    "version": "v2.0",
     "date": "2026-12-27",
-    "revision": "2026-12-26",
-    "summary": "The limiting coefficient at the linear threshold in the Erdős–Gyárfás problem exists for every clique order and label size. In particular the coefficients of f(n,6,12) and f(n,7,17) are 5/6 and 121/133.",
+    "revision": "2026-12-27",
+    "summary": "At the linear threshold in the Erdős–Gyárfás problem, the limiting coefficient equals s exactly when p = 3 or when p is odd and s ≥ 2. Ordinary colorings have coefficient strictly below one for every p ≥ 4.",
     "url": "https://ghoulrabbit.github.io/linear-threshold-erdos-gyarfas/",
     "pdf": "https://ghoulrabbit.github.io/linear-threshold-erdos-gyarfas/paper.pdf",
     "repository": "https://github.com/GhoulRabbit/linear-threshold-erdos-gyarfas",
-    "commit": "5cdc07f08e4b6365cf73a92b8b5dc5d7c8612cfe",
-    "source": "https://github.com/GhoulRabbit/linear-threshold-erdos-gyarfas/tree/5cdc07f08e4b6365cf73a92b8b5dc5d7c8612cfe",
+    "commit": "c87056edda4a9fddb873beaac72c6188231e6997",
+    "source": "https://github.com/GhoulRabbit/linear-threshold-erdos-gyarfas/tree/c87056edda4a9fddb873beaac72c6188231e6997",
     "lean": null,
-    "sha256": "185aefb8cf135b380406b219a16995b72540f47603432a9afdf777978f57efd4"
+    "sha256": "317f0200cdb1c1aaae063a464b42f29d1351155bbcad76c0b76f32fca0dbbc30"
   },
   {
     "id": "141",

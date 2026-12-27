@@ -1,5 +1,23 @@
 [
   {
+    "id": "160",
+    "title": "Gaussian communication with a prescribed entanglement spectrum",
+    "zh": "给定纠缠谱的高斯信道通信",
+    "subject": "quantum",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-27",
+    "revision": "2026-12-27",
+    "summary": "We determine the fixed-error classical capacity of finite-mode Gaussian channels for any prescribed sequence of shared pure states. A heavy Schmidt tail gives polynomial decay of success where a finite spectrum of the same entropy gives exponential decay.",
+    "url": "https://ghoulrabbit.github.io/gaussian-entanglement-spectrum/",
+    "pdf": "https://ghoulrabbit.github.io/gaussian-entanglement-spectrum/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/gaussian-entanglement-spectrum",
+    "commit": "af75d1f0358cd7ab31ac9ada455034a1aaca8719",
+    "source": "https://github.com/GhoulRabbit/gaussian-entanglement-spectrum/tree/af75d1f0358cd7ab31ac9ada455034a1aaca8719",
+    "lean": null,
+    "sha256": "06147cf4c19bae32c983a49a3544ff647962434a7249894730795299239f6d63"
+  },
+  {
     "id": "159",
     "title": "Regularized Gaussian entanglement of formation and thermal Cooper pairs",
     "zh": "正则化高斯形成纠缠与热库珀对",

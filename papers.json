@@ -2633,17 +2633,17 @@
     "zh": "量子态判别的候选名单最优常数与测量选择",
     "subject": "quantum",
     "author": "Nie, Zirun",
-    "version": "v2.0",
+    "version": "v3.0",
     "date": "2026-12-08",
     "revision": "2026-12-27",
-    "summary": "The sharp candidate-list constant for the pretty good measurement is (1 + √(1 − k/n))² for every list size on equiprobable complex pure states and for equally scaled projections of arbitrary ranks when n ≤ 14.",
+    "summary": "The sharp candidate-list constant for the pretty good measurement is (1 + √(1 − k/n))² for equally scaled complex projections of arbitrary finite ranks, for every 2 ≤ k ≤ n. We classify equality for every proper list size.",
     "url": "https://ghoulrabbit.github.io/helstrom-measurement-computability/",
     "pdf": "https://ghoulrabbit.github.io/helstrom-measurement-computability/paper.pdf",
     "repository": "https://github.com/GhoulRabbit/helstrom-measurement-computability",
-    "commit": "f92b203e05a12c537c76e307386ac67dcfc580b6",
-    "source": "https://github.com/GhoulRabbit/helstrom-measurement-computability/tree/f92b203e05a12c537c76e307386ac67dcfc580b6",
+    "commit": "84df20783046d9deef232e017bab35f9728a071f",
+    "source": "https://github.com/GhoulRabbit/helstrom-measurement-computability/tree/84df20783046d9deef232e017bab35f9728a071f",
     "lean": null,
-    "sha256": "3b4af3786cc9dd6fe879ffafbbe60d0ec0f6705a619b2e2a8cbd2c7b3e5304d5"
+    "sha256": "daeddcda3fa2460c8ac280dba99eee72e1114c991b1148fb0eb5127f0a6aab5f"
   },
   {
     "id": "31",

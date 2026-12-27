@@ -1,5 +1,23 @@
 [
   {
+    "id": "163",
+    "title": "Tensor squares of alternating groups and split staircase representations",
+    "zh": "交错群的张量平方与分裂阶梯形表示",
+    "subject": "groups",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-27",
+    "revision": "2026-12-27",
+    "summary": "We prove Slonim’s Conjecture 9.1 on split staircases. In every sufficiently large degree n, exp(Θ(√n)) irreducibles of the alternating group have universal symmetric square and miss exactly three constituents in their exterior square.",
+    "url": "https://ghoulrabbit.github.io/alternating-tensor-squares/",
+    "pdf": "https://ghoulrabbit.github.io/alternating-tensor-squares/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/alternating-tensor-squares",
+    "commit": "cf9a6fbdc9b38691b744d7f40f689b39ad11ee28",
+    "source": "https://github.com/GhoulRabbit/alternating-tensor-squares/tree/cf9a6fbdc9b38691b744d7f40f689b39ad11ee28",
+    "lean": null,
+    "sha256": "1bba26504b8ecf67530808670d5a05af9254e7d8c1f96a375263bc02dd264663"
+  },
+  {
     "id": "162",
     "title": "The refined Saxl conjecture",
     "zh": "精细 Saxl 猜想",

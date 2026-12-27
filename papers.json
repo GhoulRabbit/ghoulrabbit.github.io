@@ -1,5 +1,23 @@
 [
   {
+    "id": "158",
+    "title": "Minimum output Rényi entropies of fermionic product channels",
+    "zh": "费米乘积信道的最小输出 Rényi 熵",
+    "subject": "quantum",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-27",
+    "revision": "2026-12-27",
+    "summary": "We determine the regularized minimum output Rényi entropies of fermionic product channels at every integer order from two onward and at infinity. Two physical uses attain the limit.",
+    "url": "https://ghoulrabbit.github.io/fermionic-output-entropies/",
+    "pdf": "https://ghoulrabbit.github.io/fermionic-output-entropies/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/fermionic-output-entropies",
+    "commit": "ade2139533c9b12cc67b9755a8fce34566180d95",
+    "source": "https://github.com/GhoulRabbit/fermionic-output-entropies/tree/ade2139533c9b12cc67b9755a8fce34566180d95",
+    "lean": null,
+    "sha256": "cf1418a21d2c43e34a6b3bd6e488250762a732a1a1beaaf3b872e21929eebb63"
+  },
+  {
     "id": "157",
     "title": "Geometric bounds and fusion for the square test in arithmetic tensor geometry",
     "zh": "算术张量几何方形检验的几何界与融合方法",

@@ -1,5 +1,23 @@
 [
   {
+    "id": "161",
+    "title": "A sharp local boundary area theorem under scalar and mean curvature bounds",
+    "zh": "标量曲率与平均曲率下的局部边界面积定理",
+    "subject": "geometry",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-27",
+    "revision": "2026-12-27",
+    "summary": "We prove the boundary area conjecture of Xiaodong Wang near the Euclidean ball in every dimension n ≥ 3. Nonnegative scalar curvature and boundary mean curvature at least n − 1 suffice, with equality only for the unit ball.",
+    "url": "https://ghoulrabbit.github.io/local-boundary-area/",
+    "pdf": "https://ghoulrabbit.github.io/local-boundary-area/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/local-boundary-area",
+    "commit": "671feab4923a08e7ce9cb2a90cf3d32af16b60cf",
+    "source": "https://github.com/GhoulRabbit/local-boundary-area/tree/671feab4923a08e7ce9cb2a90cf3d32af16b60cf",
+    "lean": null,
+    "sha256": "79cb32350874074b89cda02a0c8a4d7227e995592be2ed5649769f85a16127e3"
+  },
+  {
     "id": "160",
     "title": "Gaussian communication with a prescribed entanglement spectrum",
     "zh": "给定纠缠谱的高斯信道通信",

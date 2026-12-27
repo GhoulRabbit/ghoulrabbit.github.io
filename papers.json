@@ -972,24 +972,6 @@
     "sha256": "57a5a45eca80a21cc1f5a95b92b4370cfcbe9df4aea187dc9e8580ba1dc92420"
   },
   {
-    "id": "97",
-    "title": "Thermal maximizers and strong multiplicativity for bosonic Gaussian channels",
-    "zh": "玻色高斯信道的热态极值与强乘法性",
-    "subject": "physics",
-    "author": "Nie, Zirun",
-    "version": "v2.0",
-    "date": "2026-12-23",
-    "revision": "2026-12-22",
-    "summary": "Gaussian optimization of Schatten p to q norms and strong multiplicativity for finite-mode bosonic Gaussian channels at all orders. Minimum output entropy with any finite-dimensional partner and a covariance criterion for weighted Hölder inequalities.",
-    "url": "https://ghoulrabbit.github.io/bosonic-schatten-norms/",
-    "pdf": "https://ghoulrabbit.github.io/bosonic-schatten-norms/paper.pdf",
-    "repository": "https://github.com/GhoulRabbit/bosonic-schatten-norms",
-    "commit": "4337bb0a381a1924a943c960801e7382e1c7d9d1",
-    "source": "https://github.com/GhoulRabbit/bosonic-schatten-norms/tree/4337bb0a381a1924a943c960801e7382e1c7d9d1",
-    "lean": "https://github.com/GhoulRabbit/bosonic-schatten-norms/blob/4337bb0a381a1924a943c960801e7382e1c7d9d1/lean/README.md",
-    "sha256": "8f263680cc1dd35282e0326a25f81fa218543743e95f3b61c2b1feefaae63325"
-  },
-  {
     "id": "87",
     "title": "Disjoint Pauli spectra with vanishing peaks",
     "zh": "峰值趋于零的互不相交泡利谱",
@@ -1114,6 +1096,24 @@
     "source": "https://github.com/GhoulRabbit/monitored-fermion-area-law/tree/e4999c75f0b73226d5b1d2a10d8a25aa1ec646c6",
     "lean": "https://github.com/GhoulRabbit/monitored-fermion-area-law/blob/e4999c75f0b73226d5b1d2a10d8a25aa1ec646c6/README.md",
     "sha256": "e587b84221f53af6cabaf72a3d92f8b4dc88315e0d305ddf365fd08810a55b6d"
+  },
+  {
+    "id": "97",
+    "title": "Thermal maximizers and strong multiplicativity for bosonic Gaussian channels",
+    "zh": "玻色高斯信道的热态极值与强乘法性",
+    "subject": "physics",
+    "author": "Nie, Zirun",
+    "version": "v3.0",
+    "date": "2026-12-19",
+    "revision": "2026-12-27",
+    "summary": "Uniqueness of Gaussian maximizers up to displacement at interior orders p below q with invertible linear part and positive definite real noise, including quantum-limited attenuators and amplifiers. Strong multiplicativity of bosonic Gaussian channels at all Schatten orders.",
+    "url": "https://ghoulrabbit.github.io/bosonic-schatten-norms/",
+    "pdf": "https://ghoulrabbit.github.io/bosonic-schatten-norms/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/bosonic-schatten-norms",
+    "commit": "2b282a9c0cd162890edf816594f2d4beaafc58b5",
+    "source": "https://github.com/GhoulRabbit/bosonic-schatten-norms/tree/2b282a9c0cd162890edf816594f2d4beaafc58b5",
+    "lean": "https://github.com/GhoulRabbit/bosonic-schatten-norms/blob/2b282a9c0cd162890edf816594f2d4beaafc58b5/lean/README.md",
+    "sha256": "4bc6268f569d0a2bdeb68c00d201d17cfe74b2749770394eafcc58a27bcbb7e0"
   },
   {
     "id": "96",

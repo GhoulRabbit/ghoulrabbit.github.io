@@ -23,17 +23,17 @@
     "zh": "目标规模可变与输入无中心化约束的核聚类",
     "subject": "analysis",
     "author": "Nie, Zirun",
-    "version": "v1.0",
+    "version": "v2.0",
     "date": "2026-12-28",
     "revision": "2026-12-28",
-    "summary": "We answer Khot and Naor’s Questions 1 and 3 on kernel clustering. We give deterministic assignments for variable target size and the approximation threshold for uncentered inputs.",
+    "summary": "We answer the fixed-accuracy part of Khot and Naor’s Question 1 on kernel clustering for arbitrary target size. For Question 3 we give the sharp threshold on uncentered inputs for every fixed target of positive diameter.",
     "url": "https://ghoulrabbit.github.io/kernel-clustering-thresholds/",
     "pdf": "https://ghoulrabbit.github.io/kernel-clustering-thresholds/paper.pdf",
     "repository": "https://github.com/GhoulRabbit/kernel-clustering-thresholds",
-    "commit": "5eeee22c7be7d0f130b4f90b73ecb53c1c982726",
-    "source": "https://github.com/GhoulRabbit/kernel-clustering-thresholds/tree/5eeee22c7be7d0f130b4f90b73ecb53c1c982726",
+    "commit": "13d8a506f5165b1a3c20bb637a8b51c0aa5e25dd",
+    "source": "https://github.com/GhoulRabbit/kernel-clustering-thresholds/tree/13d8a506f5165b1a3c20bb637a8b51c0aa5e25dd",
     "lean": null,
-    "sha256": "b0726dfe11401c4bc59d214cfb66298d3de256ef5d44fbc47a37de7f271c18fc"
+    "sha256": "8067dd3e5142cb10d5f1caf547cb6aa0ec177286b3540cb4ccc26a10b4fb8960"
   },
   {
     "id": "168",

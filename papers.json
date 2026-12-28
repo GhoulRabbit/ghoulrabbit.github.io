@@ -1,5 +1,23 @@
 [
   {
+    "id": "172",
+    "title": "Schur unimodality and elementary coefficients for proper circular arc digraphs",
+    "zh": "无真包含的圆弧有向图的舒尔单峰性与初等系数",
+    "subject": "geometry",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-28",
+    "revision": "2026-12-28",
+    "summary": "We prove Schur positivity and unimodality for every circular area sequence. Elementary positivity and unimodality hold when all in-degrees are at most two or when the partition has largest part at most seven, with no bound on the number of vertices.",
+    "url": "https://ghoulrabbit.github.io/circular-arc-schur-unimodality/",
+    "pdf": "https://ghoulrabbit.github.io/circular-arc-schur-unimodality/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/circular-arc-schur-unimodality",
+    "commit": "8eac49bb21a00f71073e292ae0595c1b70cbc5a7",
+    "source": "https://github.com/GhoulRabbit/circular-arc-schur-unimodality/tree/8eac49bb21a00f71073e292ae0595c1b70cbc5a7",
+    "lean": null,
+    "sha256": "67326e81e93d4ed3ee15f78684e1069a64044ba5b08c168eb0591fbbf6bd33c1"
+  },
+  {
     "id": "171",
     "title": "Isoperimetry on products of flat two-tori with the line or a circle",
     "zh": "平坦二维环面与直线或圆的直积上的等周问题",

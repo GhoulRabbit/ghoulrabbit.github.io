@@ -1,5 +1,23 @@
 [
   {
+    "id": "169",
+    "title": "Kernel clustering for variable targets and uncentered inputs",
+    "zh": "目标规模可变与输入无中心化约束的核聚类",
+    "subject": "analysis",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-28",
+    "revision": "2026-12-28",
+    "summary": "We answer Khot and Naor’s Questions 1 and 3 on kernel clustering. We give deterministic assignments for variable target size and the approximation threshold for uncentered inputs.",
+    "url": "https://ghoulrabbit.github.io/kernel-clustering-thresholds/",
+    "pdf": "https://ghoulrabbit.github.io/kernel-clustering-thresholds/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/kernel-clustering-thresholds",
+    "commit": "5eeee22c7be7d0f130b4f90b73ecb53c1c982726",
+    "source": "https://github.com/GhoulRabbit/kernel-clustering-thresholds/tree/5eeee22c7be7d0f130b4f90b73ecb53c1c982726",
+    "lean": null,
+    "sha256": "b0726dfe11401c4bc59d214cfb66298d3de256ef5d44fbc47a37de7f271c18fc"
+  },
+  {
     "id": "168",
     "title": "The probability of a universal tensor square",
     "zh": "随机自共轭分拆的张量平方具有全支撑的概率",

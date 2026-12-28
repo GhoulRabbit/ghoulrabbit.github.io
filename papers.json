@@ -1,5 +1,23 @@
 [
   {
+    "id": "174",
+    "title": "Crossing lemmas for the independent odd crossing number",
+    "zh": "独立奇交叉数的交叉引理",
+    "subject": "geometry",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-28",
+    "revision": "2026-12-28",
+    "summary": "For the independent odd crossing number, the coefficients of e³/n² in our lower bounds tend to 1/18 for simple graphs and 1/9 for bipartite graphs as e/n grows. In bipartite graphs the proof tests only one vertex class.",
+    "url": "https://ghoulrabbit.github.io/independent-odd-crossing-lemmas/",
+    "pdf": "https://ghoulrabbit.github.io/independent-odd-crossing-lemmas/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/independent-odd-crossing-lemmas",
+    "commit": "83fe74f96a4cd6aa241a913dfe1fe038fe7ccc7f",
+    "source": "https://github.com/GhoulRabbit/independent-odd-crossing-lemmas/tree/83fe74f96a4cd6aa241a913dfe1fe038fe7ccc7f",
+    "lean": null,
+    "sha256": "31e1ec8f3ae18f0d8c25e1593bb40414a75cbc01c814072a142b65b9595f32e1"
+  },
+  {
     "id": "173",
     "title": "Crossing numbers of complete split graphs and complete graphs minus a triangle",
     "zh": "完全分裂图与删去三角形三条边的完全图的交叉数",

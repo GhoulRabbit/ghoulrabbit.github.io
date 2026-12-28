@@ -5,17 +5,17 @@
     "zh": "独立奇交叉数的交叉引理",
     "subject": "geometry",
     "author": "Nie, Zirun",
-    "version": "v2.0",
+    "version": "v3.0",
     "date": "2026-12-28",
     "revision": "2026-12-28",
-    "summary": "The iocr lower bounds have asymptotic coefficients 1/18 and 1/9 for simple and bipartite graphs. For each odd complete graph of order at least five we improve the upper bound for its direct product with a three-vertex path. Both crossing numbers of K₅ × P₃ equal 24.",
+    "summary": "For every complete graph with a matching removed we prove that the independent odd crossing number equals the ordinary crossing number. This covers all complete multipartite graphs with at most two vertices per part.",
     "url": "https://ghoulrabbit.github.io/independent-odd-crossing-lemmas/",
     "pdf": "https://ghoulrabbit.github.io/independent-odd-crossing-lemmas/paper.pdf",
     "repository": "https://github.com/GhoulRabbit/independent-odd-crossing-lemmas",
-    "commit": "6cb0d2f1b96d1d13ac72f83bb02878cd575fd038",
-    "source": "https://github.com/GhoulRabbit/independent-odd-crossing-lemmas/tree/6cb0d2f1b96d1d13ac72f83bb02878cd575fd038",
+    "commit": "b43fbfb050f53e73157c103ab8425143f417f95b",
+    "source": "https://github.com/GhoulRabbit/independent-odd-crossing-lemmas/tree/b43fbfb050f53e73157c103ab8425143f417f95b",
     "lean": null,
-    "sha256": "8d2abc109de93d3479171ee153b57a491dee0ddbf597e090c9d73b971cfee1d6"
+    "sha256": "10afed6dc00331162e247195fb9b1a3a419483042b628e9b770f8439b7f92157"
   },
   {
     "id": "173",

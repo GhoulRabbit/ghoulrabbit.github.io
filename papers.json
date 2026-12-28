@@ -1,5 +1,23 @@
 [
   {
+    "id": "165",
+    "title": "Counterexamples to the Wang–Xia fourth-order Steklov conjecture in every dimension",
+    "zh": "Wang–Xia 四阶 Steklov 猜想在每一维的反例",
+    "subject": "geometry",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-28",
+    "revision": "2026-12-28",
+    "summary": "In every dimension n ≥ 2, real analytic strictly convex domains violate the Wang–Xia bound in Euclidean space and in arbitrarily small balls of every round sphere. The sharp Neumann trace coefficient is n/(n−1).",
+    "url": "https://ghoulrabbit.github.io/wang-xia-fourth-order-steklov/",
+    "pdf": "https://ghoulrabbit.github.io/wang-xia-fourth-order-steklov/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/wang-xia-fourth-order-steklov",
+    "commit": "d5d3ed68874d0192e7687707270cc65c722ffce2",
+    "source": "https://github.com/GhoulRabbit/wang-xia-fourth-order-steklov/tree/d5d3ed68874d0192e7687707270cc65c722ffce2",
+    "lean": null,
+    "sha256": "c56be7f9dc0573629d4735d48d2da76c321beb7d86adc887d1b73c3d1ea1986f"
+  },
+  {
     "id": "164",
     "title": "Symmetry types of Kronecker multiplicity spaces under a hook product bound",
     "zh": "最大钩长乘积界下克罗内克重数空间的对称类型",

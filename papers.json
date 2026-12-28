@@ -1,5 +1,23 @@
 [
   {
+    "id": "166",
+    "title": "Simultaneously optimal symmetric and exterior squares for symmetric groups",
+    "zh": "对称群中同时达到最优支撑的对称平方与外平方",
+    "subject": "groups",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-28",
+    "revision": "2026-12-28",
+    "summary": "We prove Bessenrodt and Bowman’s Conjecture 10.3 for every n ≥ 10. For either position σ of the sign representation, the number Aσ(n) of doubly optimal self-conjugate partitions satisfies log Aσ(n) ∼ π√(n/6).",
+    "url": "https://ghoulrabbit.github.io/refined-hstz-conjecture/",
+    "pdf": "https://ghoulrabbit.github.io/refined-hstz-conjecture/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/refined-hstz-conjecture",
+    "commit": "95e6801df30e3ffe339cae7e570fb7e1fbaa7e07",
+    "source": "https://github.com/GhoulRabbit/refined-hstz-conjecture/tree/95e6801df30e3ffe339cae7e570fb7e1fbaa7e07",
+    "lean": null,
+    "sha256": "e5de7028493660322e24b5a9861c7135f28ea3d838c4426953d294b2b9fdb51f"
+  },
+  {
     "id": "165",
     "title": "Counterexamples to the Wang–Xia fourth-order Steklov conjecture in every dimension",
     "zh": "Wang–Xia 四阶 Steklov 猜想在每一维的反例",

@@ -1,5 +1,23 @@
 [
   {
+    "id": "168",
+    "title": "The probability of a universal tensor square",
+    "zh": "随机自共轭分拆的张量平方具有全支撑的概率",
+    "subject": "groups",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-28",
+    "revision": "2026-12-28",
+    "summary": "We answer Open Problem 8.4 of Pak, Panova and Vallejo. A uniformly random self-conjugate partition has a universal tensor square with probability 1 − exp(−(√(π/√6) + o(1)) n¹⁄⁴√(log n)).",
+    "url": "https://ghoulrabbit.github.io/random-universal-tensor-squares/",
+    "pdf": "https://ghoulrabbit.github.io/random-universal-tensor-squares/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/random-universal-tensor-squares",
+    "commit": "15e5efb8582e436449947c45ef43d26a1e0a1a0f",
+    "source": "https://github.com/GhoulRabbit/random-universal-tensor-squares/tree/15e5efb8582e436449947c45ef43d26a1e0a1a0f",
+    "lean": null,
+    "sha256": "3d1cecb8cd42949e6f6b89fed46ac57c5f78ba21175887bf585a30620c2f60b0"
+  },
+  {
     "id": "167",
     "title": "The sharp Durfee threshold for universal tensor squares",
     "zh": "张量平方全支撑的精确 Durfee 阈值",

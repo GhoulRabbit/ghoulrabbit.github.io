@@ -1,5 +1,23 @@
 [
   {
+    "id": "173",
+    "title": "Crossing numbers of complete split graphs and complete graphs minus a triangle",
+    "zh": "完全分裂图与删去三角形三条边的完全图的交叉数",
+    "subject": "geometry",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-28",
+    "revision": "2026-12-28",
+    "summary": "Deleting the edges of a triangle from Kₙ lowers the crossing number by exactly ⌊(n−3)²/4⌋ for every n ≥ 3. Harborth’s bound is sharp for the join of a clique of order 1 through 10 or 12 with any nonempty independent set.",
+    "url": "https://ghoulrabbit.github.io/complete-split-crossing-numbers/",
+    "pdf": "https://ghoulrabbit.github.io/complete-split-crossing-numbers/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/complete-split-crossing-numbers",
+    "commit": "142df3d6915fb51145eadac5c1aaf8e45b5319a8",
+    "source": "https://github.com/GhoulRabbit/complete-split-crossing-numbers/tree/142df3d6915fb51145eadac5c1aaf8e45b5319a8",
+    "lean": null,
+    "sha256": "fe52eb093976e59630fd1eb074aa14ac7ca81dd9ccb5ebe84d74888471a2de31"
+  },
+  {
     "id": "172",
     "title": "Schur unimodality and elementary coefficients for proper circular arc digraphs",
     "zh": "无真包含的圆弧有向图的舒尔单峰性与初等系数",

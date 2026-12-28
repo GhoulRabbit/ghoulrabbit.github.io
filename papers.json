@@ -23,17 +23,17 @@
     "zh": "Wang–Xia 四阶 Steklov 猜想在每一维的反例",
     "subject": "geometry",
     "author": "Nie, Zirun",
-    "version": "v1.0",
+    "version": "v2.0",
     "date": "2026-12-28",
     "revision": "2026-12-28",
-    "summary": "In every dimension n ≥ 2, real analytic strictly convex domains violate the Wang–Xia bound in Euclidean space and in arbitrarily small balls of every round sphere. The sharp Neumann trace coefficient is n/(n−1).",
+    "summary": "Under nonnegative Ricci curvature and a positive lower bound on boundary principal curvatures, the optimal fourth-order Steklov coefficient exceeds n/(n−1) by Θ(n⁻²). In dimension two we prove 2.0001 ≤ C₂ < 2.002058.",
     "url": "https://ghoulrabbit.github.io/wang-xia-fourth-order-steklov/",
     "pdf": "https://ghoulrabbit.github.io/wang-xia-fourth-order-steklov/paper.pdf",
     "repository": "https://github.com/GhoulRabbit/wang-xia-fourth-order-steklov",
-    "commit": "d5d3ed68874d0192e7687707270cc65c722ffce2",
-    "source": "https://github.com/GhoulRabbit/wang-xia-fourth-order-steklov/tree/d5d3ed68874d0192e7687707270cc65c722ffce2",
+    "commit": "5b07836f806714e65a6ddff992e232418e58f0ee",
+    "source": "https://github.com/GhoulRabbit/wang-xia-fourth-order-steklov/tree/5b07836f806714e65a6ddff992e232418e58f0ee",
     "lean": null,
-    "sha256": "c56be7f9dc0573629d4735d48d2da76c321beb7d86adc887d1b73c3d1ea1986f"
+    "sha256": "2b9d70672ebb7a5932a8bc388b97676918af7a8a107a6b8c61f0918fad9f14f3"
   },
   {
     "id": "164",

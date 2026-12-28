@@ -1,5 +1,23 @@
 [
   {
+    "id": "171",
+    "title": "Isoperimetry on products of flat two-tori with the line or a circle",
+    "zh": "平坦二维环面与直线或圆的直积上的等周问题",
+    "subject": "geometry",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-28",
+    "revision": "2026-12-28",
+    "summary": "For every flat two-torus, we determine when genus-two boundaries minimize perimeter in its product with the line or a circle of any length. Two computable transition volumes describe the line case. A sharp period bound allows arbitrary horizontal shifts.",
+    "url": "https://ghoulrabbit.github.io/flat-torus-isoperimetry/",
+    "pdf": "https://ghoulrabbit.github.io/flat-torus-isoperimetry/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/flat-torus-isoperimetry",
+    "commit": "4785054f48530899b8a89cc818a5b33ea8d3bead",
+    "source": "https://github.com/GhoulRabbit/flat-torus-isoperimetry/tree/4785054f48530899b8a89cc818a5b33ea8d3bead",
+    "lean": null,
+    "sha256": "8f28cbfab6eec0740a8d329fb4edf1f07c474702a10113de72dca32ea9a14129"
+  },
+  {
     "id": "170",
     "title": "The complexity of maximal shadows of polytopes",
     "zh": "多面体最大正交投影体积问题的计算复杂性",

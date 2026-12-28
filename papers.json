@@ -1,5 +1,23 @@
 [
   {
+    "id": "175",
+    "title": "Prescribed algebraic numbers as degree Turán densities",
+    "zh": "指定实代数数的最小度图兰密度",
+    "subject": "geometry",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-29",
+    "revision": "2026-12-28",
+    "summary": "We prove Tang and Zhou’s Conjecture 6.1 for every k > ℓ ≥ 2. Every real algebraic number in [0,1) is the minimum ℓ-degree Turán density of a finite family of k-graphs, including the codegree case.",
+    "url": "https://ghoulrabbit.github.io/algebraic-degree-turan-densities/",
+    "pdf": "https://ghoulrabbit.github.io/algebraic-degree-turan-densities/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/algebraic-degree-turan-densities",
+    "commit": "fc1678601df23998f4b3ad27ca1a62505f652fab",
+    "source": "https://github.com/GhoulRabbit/algebraic-degree-turan-densities/tree/fc1678601df23998f4b3ad27ca1a62505f652fab",
+    "lean": null,
+    "sha256": "dde359383587e3d3995b088936161d48bc573f0b36c934049e540feb0a15954b"
+  },
+  {
     "id": "174",
     "title": "Crossing lemmas for the independent odd crossing number",
     "zh": "独立奇交叉数的交叉引理",

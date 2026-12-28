@@ -1,5 +1,23 @@
 [
   {
+    "id": "167",
+    "title": "The sharp Durfee threshold for universal tensor squares",
+    "zh": "张量平方全支撑的精确 Durfee 阈值",
+    "subject": "groups",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-28",
+    "revision": "2026-12-28",
+    "summary": "We resolve both questions in Panova’s §9.5. The Durfee threshold for universal tensor squares of self-conjugate nonsquares is √n − 2n¹⁄⁴ + O(1).",
+    "url": "https://ghoulrabbit.github.io/sharp-durfee-threshold/",
+    "pdf": "https://ghoulrabbit.github.io/sharp-durfee-threshold/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/sharp-durfee-threshold",
+    "commit": "59e2c05bfd6fcfcf7f68fdf5fc657550904305fa",
+    "source": "https://github.com/GhoulRabbit/sharp-durfee-threshold/tree/59e2c05bfd6fcfcf7f68fdf5fc657550904305fa",
+    "lean": null,
+    "sha256": "5810b2f689ee3d0463ae16cd8c0677d0e00fc2354782899c45973a8919dbc919"
+  },
+  {
     "id": "166",
     "title": "Simultaneously optimal symmetric and exterior squares for symmetric groups",
     "zh": "对称群中同时达到最优支撑的对称平方与外平方",

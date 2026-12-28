@@ -5,17 +5,17 @@
     "zh": "独立奇交叉数的交叉引理",
     "subject": "geometry",
     "author": "Nie, Zirun",
-    "version": "v1.0",
+    "version": "v2.0",
     "date": "2026-12-28",
     "revision": "2026-12-28",
-    "summary": "For the independent odd crossing number, the coefficients of e³/n² in our lower bounds tend to 1/18 for simple graphs and 1/9 for bipartite graphs as e/n grows. In bipartite graphs the proof tests only one vertex class.",
+    "summary": "The iocr lower bounds have asymptotic coefficients 1/18 and 1/9 for simple and bipartite graphs. For each odd complete graph of order at least five we improve the upper bound for its direct product with a three-vertex path. Both crossing numbers of K₅ × P₃ equal 24.",
     "url": "https://ghoulrabbit.github.io/independent-odd-crossing-lemmas/",
     "pdf": "https://ghoulrabbit.github.io/independent-odd-crossing-lemmas/paper.pdf",
     "repository": "https://github.com/GhoulRabbit/independent-odd-crossing-lemmas",
-    "commit": "83fe74f96a4cd6aa241a913dfe1fe038fe7ccc7f",
-    "source": "https://github.com/GhoulRabbit/independent-odd-crossing-lemmas/tree/83fe74f96a4cd6aa241a913dfe1fe038fe7ccc7f",
+    "commit": "6cb0d2f1b96d1d13ac72f83bb02878cd575fd038",
+    "source": "https://github.com/GhoulRabbit/independent-odd-crossing-lemmas/tree/6cb0d2f1b96d1d13ac72f83bb02878cd575fd038",
     "lean": null,
-    "sha256": "31e1ec8f3ae18f0d8c25e1593bb40414a75cbc01c814072a142b65b9595f32e1"
+    "sha256": "8d2abc109de93d3479171ee153b57a491dee0ddbf597e090c9d73b971cfee1d6"
   },
   {
     "id": "173",

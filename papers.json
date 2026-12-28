@@ -5,17 +5,17 @@
     "zh": "多面体最大正交投影体积问题的计算复杂性",
     "subject": "geometry",
     "author": "Nie, Zirun",
-    "version": "v1.0",
+    "version": "v2.0",
     "date": "2026-12-28",
     "revision": "2026-12-28",
     "summary": "We resolve two problems of Burger and Gritzmann. For vertex input, deciding whether some planar shadow attains a given minimum area is NP-complete. For hyperplane shadows the sharp approximation ratio is √(2/π) for both vertex and halfspace input.",
     "url": "https://ghoulrabbit.github.io/maximal-polytope-shadows/",
     "pdf": "https://ghoulrabbit.github.io/maximal-polytope-shadows/paper.pdf",
     "repository": "https://github.com/GhoulRabbit/maximal-polytope-shadows",
-    "commit": "2c8484e3b46a2753c48518820aa70c876f6c1fe9",
-    "source": "https://github.com/GhoulRabbit/maximal-polytope-shadows/tree/2c8484e3b46a2753c48518820aa70c876f6c1fe9",
+    "commit": "6db73976fe8e2de51686d7b5ee18b99a798aae66",
+    "source": "https://github.com/GhoulRabbit/maximal-polytope-shadows/tree/6db73976fe8e2de51686d7b5ee18b99a798aae66",
     "lean": null,
-    "sha256": "f055766e337d2dd27fe7cd318b656d15a7c2ab1ea06228e35fbeb72de68ab26e"
+    "sha256": "f0c2e394a2c45295d23b122da91b2c54cf081e9bad61deffceb6e76ec4c1c87d"
   },
   {
     "id": "169",

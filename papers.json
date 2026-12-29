@@ -1735,7 +1735,14 @@
     "source": "https://github.com/GhoulRabbit/disjoint-pauli-spectra/tree/95e0bce1807fcb8b970407cb80dc8324a882fd78",
     "lean": "https://github.com/GhoulRabbit/disjoint-pauli-spectra/blob/95e0bce1807fcb8b970407cb80dc8324a882fd78/lean/README.md",
     "sha256": "80d03209445693af7f0fb0fc9bd4ebca93a516336536bb474080b38fa04d4a0e",
-    "display": "87"
+    "display": "87",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "365044bc1e90f299d9541b36d6b5ae648eed3c63",
+      "tagUrl": "https://github.com/GhoulRabbit/disjoint-pauli-spectra/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/disjoint-pauli-spectra/blob/365044bc1e90f299d9541b36d6b5ae648eed3c63/lean/README.md",
+      "paperCommit": "95e0bce1807fcb8b970407cb80dc8324a882fd78"
+    }
   },
   {
     "id": "F11",
@@ -1863,7 +1870,14 @@
     "source": "https://github.com/GhoulRabbit/unbiased-measurement-spectra/tree/9133ff24fff0383f2fb535ce5e1822e47d0b1c93",
     "lean": "https://github.com/GhoulRabbit/unbiased-measurement-spectra/blob/9133ff24fff0383f2fb535ce5e1822e47d0b1c93/lean/README.md",
     "sha256": "b849afbd993d257bc7aaf5bbf668e2393dc7338c8265a9e95ad7c53a4a303bba",
-    "display": "96"
+    "display": "96",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "2bd50d61647f923bdfba59e7b1e428fb6aad984e",
+      "tagUrl": "https://github.com/GhoulRabbit/unbiased-measurement-spectra/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/unbiased-measurement-spectra/blob/2bd50d61647f923bdfba59e7b1e428fb6aad984e/lean/README.md",
+      "paperCommit": "9133ff24fff0383f2fb535ce5e1822e47d0b1c93"
+    }
   },
   {
     "id": "95",

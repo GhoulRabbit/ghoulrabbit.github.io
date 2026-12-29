@@ -1,5 +1,23 @@
 [
   {
+    "id": "184",
+    "title": "A computational characterization of Turán densities of finite families",
+    "zh": "有限禁图族图兰密度的计算刻画",
+    "subject": "geometry",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-29",
+    "revision": "2026-12-29",
+    "summary": "Over all uniformities, single codegree Turán densities coincide with the reals in [0,1) admitting nondeterministic lower approximation in single exponential time. The same set occurs for finite families and all position restrictions.",
+    "url": "https://ghoulrabbit.github.io/finite-turan-spectrum/",
+    "pdf": "https://ghoulrabbit.github.io/finite-turan-spectrum/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/finite-turan-spectrum",
+    "commit": "b24e4014104a973947251d2653bd7d2f46241f40",
+    "source": "https://github.com/GhoulRabbit/finite-turan-spectrum/tree/b24e4014104a973947251d2653bd7d2f46241f40",
+    "lean": null,
+    "sha256": "2a8c29a8404b397d75b907a98ff0adf4d251470c07856fdf3eb0520b57ec0f56"
+  },
+  {
     "id": "183",
     "title": "Computing Turán densities under general uniformity conditions",
     "zh": "一般均匀性条件下图兰密度的计算",

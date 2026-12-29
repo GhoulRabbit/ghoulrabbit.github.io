@@ -1,6 +1,25 @@
 [
   {
     "author": "Nie, Zirun",
+    "commit": "99657a8d550464db1858283d9f01a9c4cac54a01",
+    "date": "2026-12-29",
+    "id": "188",
+    "lean": null,
+    "pdf": "https://ghoulrabbit.github.io/alternating-knots-alexander-zero-distribution/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/alternating-knots-alexander-zero-distribution",
+    "revision": "2026-12-29",
+    "sha256": "176515b0acbb9c137dfeb511b47659eeeceece8fc9f18c00780190a86006780e",
+    "source": "https://github.com/GhoulRabbit/alternating-knots-alexander-zero-distribution/tree/99657a8d550464db1858283d9f01a9c4cac54a01",
+    "subject": "geometry",
+    "summary": "Alexander polynomial zeros of alternating knots have real parts dense in the real line. This answers Ishikawa’s lower-bound question even for strongly negative amphichiral, fibered hyperbolic alternating knots.",
+    "title": "Alexander zeros of alternating knots have dense real parts",
+    "url": "https://ghoulrabbit.github.io/alternating-knots-alexander-zero-distribution/",
+    "version": "v1.0",
+    "zh": "交错结的 Alexander 多项式零点实部在实轴上稠密",
+    "display": "183"
+  },
+  {
+    "author": "Nie, Zirun",
     "commit": "8cff81699568424d0831d2632907b9ea53b15efc",
     "date": "2026-12-29",
     "id": "187",

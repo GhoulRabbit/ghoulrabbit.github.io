@@ -1,6 +1,25 @@
 [
   {
     "author": "Nie, Zirun",
+    "commit": "8cff81699568424d0831d2632907b9ea53b15efc",
+    "date": "2026-12-29",
+    "id": "187",
+    "lean": null,
+    "pdf": "https://ghoulrabbit.github.io/tight-tensors-sharp-asymptotic-rank/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/tight-tensors-sharp-asymptotic-rank",
+    "revision": "2026-12-29",
+    "sha256": "7da49ec49a70d7109fd977d6c6f2607b68df2690587ee6afb859f579b05ee024",
+    "source": "https://github.com/GhoulRabbit/tight-tensors-sharp-asymptotic-rank/tree/8cff81699568424d0831d2632907b9ea53b15efc",
+    "subject": "quantum",
+    "summary": "The largest limiting asymptotic rank exponent for tight three-tensors is 2/√3 over every field. One explicit sequence of symmetric binary tensors attains the unrestricted exponent and has full asymptotic subrank.",
+    "title": "The sharp asymptotic rank exponent of tight tensors",
+    "url": "https://ghoulrabbit.github.io/tight-tensors-sharp-asymptotic-rank/",
+    "version": "v1.0",
+    "zh": "紧张量的最优渐近秩指数",
+    "display": "185"
+  },
+  {
+    "author": "Nie, Zirun",
     "commit": "9ef6fe2a00e522656a64003be0b50c1564833e6d",
     "date": "2026-12-29",
     "id": "185",

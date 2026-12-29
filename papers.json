@@ -1,6 +1,25 @@
 [
   {
     "author": "Nie, Zirun",
+    "commit": "7a9c97497cc0b97d501dac83e7e135175164c531",
+    "date": "2026-12-29",
+    "id": "189",
+    "lean": null,
+    "pdf": "https://ghoulrabbit.github.io/jack-measures-row-log-concavity/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/jack-measures-row-log-concavity",
+    "revision": "2026-12-29",
+    "sha256": "8d62ce621e4a38ca4c3e14a533d8fd87409ed5759af3c20affb5a400b7764a0b",
+    "source": "https://github.com/GhoulRabbit/jack-measures-row-log-concavity/tree/7a9c97497cc0b97d501dac83e7e135175164c531",
+    "subject": "analysis",
+    "summary": "We prove strict log-concavity for crossing numbers of perfect matchings and longest increasing subsequences of fixed-point-free involutions, settling Chen’s Conjecture 1.5 and Bóna, Lackner and Sagan’s Conjecture 4.2.",
+    "title": "Log-concavity for matchings, random words and Jack measures",
+    "url": "https://ghoulrabbit.github.io/jack-measures-row-log-concavity/",
+    "version": "v1.0",
+    "zh": "匹配、随机词与 Jack 测度的对数凹性",
+    "display": "184"
+  },
+  {
+    "author": "Nie, Zirun",
     "commit": "99657a8d550464db1858283d9f01a9c4cac54a01",
     "date": "2026-12-29",
     "id": "188",

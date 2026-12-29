@@ -669,7 +669,14 @@
     "source": "https://github.com/GhoulRabbit/position-momentum-entropy-curve/tree/93bbc345d47d4cf6b2ccc4581515584a3d35a667",
     "lean": "https://github.com/GhoulRabbit/position-momentum-entropy-curve/blob/93bbc345d47d4cf6b2ccc4581515584a3d35a667/README.md",
     "sha256": "028bf33ff2c8c46736e8dd717189418482592bf9d31379cb034b980aa2515685",
-    "display": "154"
+    "display": "154",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "6698068372b5f96055d9ddd875b5af928cd4dd8a",
+      "tagUrl": "https://github.com/GhoulRabbit/position-momentum-entropy-curve/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/position-momentum-entropy-curve/blob/6698068372b5f96055d9ddd875b5af928cd4dd8a/lean/README.md",
+      "paperCommit": "93bbc345d47d4cf6b2ccc4581515584a3d35a667"
+    }
   },
   {
     "id": "153",
@@ -745,7 +752,14 @@
     "source": "https://github.com/GhoulRabbit/sharp-neumann-eigenvalue-ratios/tree/b1477a088227ad802d1f5543287a1d7a6bffa74f",
     "lean": "https://github.com/GhoulRabbit/sharp-neumann-eigenvalue-ratios/blob/b1477a088227ad802d1f5543287a1d7a6bffa74f/README.md",
     "sha256": "ade03ac74543302887ae03e80474b31fc729bb795cc3b1cdea504d456550458f",
-    "display": "150"
+    "display": "150",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "6cdce4c280813b92e2eaad91a32bfd7f9f3ae581",
+      "tagUrl": "https://github.com/GhoulRabbit/sharp-neumann-eigenvalue-ratios/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/sharp-neumann-eigenvalue-ratios/blob/6cdce4c280813b92e2eaad91a32bfd7f9f3ae581/lean/README.md",
+      "paperCommit": "b1477a088227ad802d1f5543287a1d7a6bffa74f"
+    }
   },
   {
     "id": "149",
@@ -809,7 +823,14 @@
     "source": "https://github.com/GhoulRabbit/sharp-nodal-length-lower-bound/tree/b6a11312397eca292f58a7a1f64c297887315f7d",
     "lean": "https://github.com/GhoulRabbit/sharp-nodal-length-lower-bound/blob/b6a11312397eca292f58a7a1f64c297887315f7d/README.md",
     "sha256": "14a0f5e32a86d295d4b39216984089ff35c516cfe2254a321cf31849fada10fa",
-    "display": "147"
+    "display": "147",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "5f1fc2e2d4f392f2eedbea5b234d9e8a1030b0e2",
+      "tagUrl": "https://github.com/GhoulRabbit/sharp-nodal-length-lower-bound/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/sharp-nodal-length-lower-bound/blob/5f1fc2e2d4f392f2eedbea5b234d9e8a1030b0e2/lean/README.md",
+      "paperCommit": "b6a11312397eca292f58a7a1f64c297887315f7d"
+    }
   },
   {
     "id": "146",
@@ -1716,7 +1737,14 @@
     "source": "https://github.com/GhoulRabbit/dissociation-electron-jumps/tree/f3fb970e6f01e81f038c635c18150669978c14e1",
     "lean": "https://github.com/GhoulRabbit/dissociation-electron-jumps/blob/f3fb970e6f01e81f038c635c18150669978c14e1/lean/README.md",
     "sha256": "57a5a45eca80a21cc1f5a95b92b4370cfcbe9df4aea187dc9e8580ba1dc92420",
-    "display": "100"
+    "display": "100",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "a59e3e1c017018aa029505eced0527ce1c470ef0",
+      "tagUrl": "https://github.com/GhoulRabbit/dissociation-electron-jumps/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/dissociation-electron-jumps/blob/a59e3e1c017018aa029505eced0527ce1c470ef0/lean/README.md",
+      "paperCommit": "f3fb970e6f01e81f038c635c18150669978c14e1"
+    }
   },
   {
     "id": "87",
@@ -1825,7 +1853,14 @@
     "source": "https://github.com/GhoulRabbit/monitored-fermion-area-law/tree/e4999c75f0b73226d5b1d2a10d8a25aa1ec646c6",
     "lean": "https://github.com/GhoulRabbit/monitored-fermion-area-law/blob/e4999c75f0b73226d5b1d2a10d8a25aa1ec646c6/README.md",
     "sha256": "e587b84221f53af6cabaf72a3d92f8b4dc88315e0d305ddf365fd08810a55b6d",
-    "display": "98"
+    "display": "98",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "ff5f9ec6a999f5b6f9cffbba19cfaca1c0d166fe",
+      "tagUrl": "https://github.com/GhoulRabbit/monitored-fermion-area-law/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/monitored-fermion-area-law/blob/ff5f9ec6a999f5b6f9cffbba19cfaca1c0d166fe/lean/README.md",
+      "paperCommit": "e4999c75f0b73226d5b1d2a10d8a25aa1ec646c6"
+    }
   },
   {
     "id": "97",

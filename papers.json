@@ -1,6 +1,25 @@
 [
   {
     "author": "Nie, Zirun",
+    "commit": "d58a59554fdfc443d23ea3b6379b604aa7485024",
+    "date": "2026-12-29",
+    "id": "186",
+    "lean": null,
+    "pdf": "https://ghoulrabbit.github.io/tambara-yamagami-twist-spectrum/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/tambara-yamagami-twist-spectrum",
+    "revision": "2026-12-29",
+    "sha256": "ea90164d031d524ffbcbcce3dda2462121b36e55cbdbd38116c56a3c7bc1c662",
+    "source": "https://github.com/GhoulRabbit/tambara-yamagami-twist-spectrum/tree/d58a59554fdfc443d23ea3b6379b604aa7485024",
+    "subject": "groups",
+    "summary": "The twist spectrum of the center determines a Tambara–Yamagami category at every order. Torus bundles suffice for the even-order conjecture of Turaev and Vainerman. The optimal fixed test count is determined at every prime power.",
+    "title": "Tambara–Yamagami categories from the twist spectrum of the center",
+    "url": "https://ghoulrabbit.github.io/tambara-yamagami-twist-spectrum/",
+    "version": "v1.0",
+    "zh": "由中心扭转谱重建 Tambara–Yamagami 范畴",
+    "display": "186"
+  },
+  {
+    "author": "Nie, Zirun",
     "commit": "761f385c2020cfb13ae57c50c0c6750430f15ce8",
     "date": "2026-12-29",
     "id": "185",

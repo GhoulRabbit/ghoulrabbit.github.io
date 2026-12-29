@@ -4439,6 +4439,13 @@
     "source": "https://github.com/GhoulRabbit/conformal-embeddings-in-all-dimensions/tree/d8e6ec6e076c200d02e0925abe9d85f39a550c3d",
     "lean": "https://github.com/GhoulRabbit/conformal-embeddings-in-all-dimensions/blob/d8e6ec6e076c200d02e0925abe9d85f39a550c3d/README.md",
     "sha256": "b493e78514797c4da6285c7489bc23503c40466acc9ba567263a90e7ff2c79a6",
-    "display": "1"
+    "display": "1",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "643bb7adb762c599b0faf8e16a171fefbb5d55c0",
+      "tagUrl": "https://github.com/GhoulRabbit/conformal-embeddings-in-all-dimensions/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/conformal-embeddings-in-all-dimensions/blob/643bb7adb762c599b0faf8e16a171fefbb5d55c0/README.md",
+      "paperCommit": "d8e6ec6e076c200d02e0925abe9d85f39a550c3d"
+    }
   }
 ]

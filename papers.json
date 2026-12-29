@@ -41,17 +41,17 @@
     "zh": "用计算指定普通与均匀图兰密度",
     "subject": "geometry",
     "author": "Nie, Zirun",
-    "version": "v1.0",
+    "version": "v1.1",
     "date": "2026-12-29",
     "revision": "2026-12-29",
     "summary": "For every k ≥ 3, all polynomial-time computable reals sufficiently close to one from below occur as ordinary and (k−2)-uniform Turán densities, each for a single forbidden k-graph. Rationality and algebraicity are Σ⁰₂-complete for both densities.",
     "url": "https://ghoulrabbit.github.io/computation-single-turan-spectra/",
     "pdf": "https://ghoulrabbit.github.io/computation-single-turan-spectra/paper.pdf",
     "repository": "https://github.com/GhoulRabbit/computation-single-turan-spectra",
-    "commit": "aea7bce375d5fd1ccd1dcd993b62db33457105ab",
-    "source": "https://github.com/GhoulRabbit/computation-single-turan-spectra/tree/aea7bce375d5fd1ccd1dcd993b62db33457105ab",
+    "commit": "e39d163bf9b4c2d5791351acdf206fe13a8b9f12",
+    "source": "https://github.com/GhoulRabbit/computation-single-turan-spectra/tree/e39d163bf9b4c2d5791351acdf206fe13a8b9f12",
     "lean": null,
-    "sha256": "27f2040b472535a351fc51e0689898cefe545cd84dffc3f298f9c4f0f165a969"
+    "sha256": "d0f16f18871ef8ceedb2773791a46f4e48d67fe72ed7bd3684f82d333a83398d"
   },
   {
     "id": "181",
@@ -59,17 +59,17 @@
     "zh": "单个三元禁图图兰密度谱闭包中九分之四的右邻域",
     "subject": "geometry",
     "author": "Nie, Zirun",
-    "version": "v1.0",
+    "version": "v1.1",
     "date": "2026-12-29",
     "revision": "2026-12-29",
     "summary": "The closure of the Turán densities of single finite 3-graphs contains [4/9, 4/9 + ε] for some ε > 0. This answers both questions of Wanfang Chen and Xizhi Liu on the local spectrum above 4/9.",
     "url": "https://ghoulrabbit.github.io/single-turan-four-ninths/",
     "pdf": "https://ghoulrabbit.github.io/single-turan-four-ninths/paper.pdf",
     "repository": "https://github.com/GhoulRabbit/single-turan-four-ninths",
-    "commit": "7ecf4692f4b9a00675764cf07ca06fa9a34b11e2",
-    "source": "https://github.com/GhoulRabbit/single-turan-four-ninths/tree/7ecf4692f4b9a00675764cf07ca06fa9a34b11e2",
+    "commit": "0bf45da47808bad388509fe400c59e2712086f9a",
+    "source": "https://github.com/GhoulRabbit/single-turan-four-ninths/tree/0bf45da47808bad388509fe400c59e2712086f9a",
     "lean": null,
-    "sha256": "202af88f98964d49f20e161f73ad51abf82411b38ede8f4a8a65c8da53b21919"
+    "sha256": "52363a1019d00a9326c751dff526bde5fedef8694d7893b7f92cf1fe7e9e9952"
   },
   {
     "id": "180",

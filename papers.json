@@ -1,6 +1,25 @@
 [
   {
     "author": "Nie, Zirun",
+    "commit": "13aaa31fedf96400e901328ab8b5e6b3a53c2b7e",
+    "date": "2026-12-29",
+    "id": "188",
+    "lean": null,
+    "pdf": "https://ghoulrabbit.github.io/rank-finiteness-quadratic-fusion-categories/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/rank-finiteness-quadratic-fusion-categories",
+    "revision": "2026-12-29",
+    "sha256": "93d212f15efb1e1db8dde2149aa5da59bc3f03b7ab8dcc36c88b795e889dcc3b",
+    "source": "https://github.com/GhoulRabbit/rank-finiteness-quadratic-fusion-categories/tree/13aaa31fedf96400e901328ab8b5e6b3a53c2b7e",
+    "subject": "groups",
+    "summary": "Rank-finiteness holds for all G-quadratic fusion categories at fixed G, and more generally when the nonintegral simple dimensions have rational ratios. The paper also proves finiteness for two double cosets over a base of bounded dimension.",
+    "title": "Double cosets and dimension fields in the rank-finiteness problem for fusion categories",
+    "url": "https://ghoulrabbit.github.io/rank-finiteness-quadratic-fusion-categories/",
+    "version": "v1.0",
+    "zh": "融合范畴秩有限性问题中的双陪集与维数域",
+    "display": "188"
+  },
+  {
+    "author": "Nie, Zirun",
     "commit": "1fc4543941871f207ce0d02dc7b360e555170ddb",
     "date": "2026-12-29",
     "id": "187",

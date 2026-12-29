@@ -15,7 +15,8 @@
     "title": "No finite set of links classifies modular categories",
     "url": "https://ghoulrabbit.github.io/modular-categories-finite-link-invariants/",
     "version": "v1.0",
-    "zh": "任何有限组链环都无法分类模范畴"
+    "zh": "任何有限组链环都无法分类模范畴",
+    "display": "184"
   },
   {
     "id": "184",
@@ -33,7 +34,8 @@
     "commit": "b24e4014104a973947251d2653bd7d2f46241f40",
     "source": "https://github.com/GhoulRabbit/finite-turan-spectrum/tree/b24e4014104a973947251d2653bd7d2f46241f40",
     "lean": null,
-    "sha256": "2a8c29a8404b397d75b907a98ff0adf4d251470c07856fdf3eb0520b57ec0f56"
+    "sha256": "2a8c29a8404b397d75b907a98ff0adf4d251470c07856fdf3eb0520b57ec0f56",
+    "display": "183"
   },
   {
     "id": "183",
@@ -51,7 +53,8 @@
     "commit": "90ff428009c7e812eb19f85832985fc8c6e9b21d",
     "source": "https://github.com/GhoulRabbit/computable-turan-densities/tree/90ff428009c7e812eb19f85832985fc8c6e9b21d",
     "lean": null,
-    "sha256": "037d61e7343b5f523be91f182b77a93701aeea3450f3de610a483a4a9a988c76"
+    "sha256": "037d61e7343b5f523be91f182b77a93701aeea3450f3de610a483a4a9a988c76",
+    "display": "182"
   },
   {
     "id": "182",
@@ -69,7 +72,8 @@
     "commit": "e39d163bf9b4c2d5791351acdf206fe13a8b9f12",
     "source": "https://github.com/GhoulRabbit/computation-single-turan-spectra/tree/e39d163bf9b4c2d5791351acdf206fe13a8b9f12",
     "lean": null,
-    "sha256": "d0f16f18871ef8ceedb2773791a46f4e48d67fe72ed7bd3684f82d333a83398d"
+    "sha256": "d0f16f18871ef8ceedb2773791a46f4e48d67fe72ed7bd3684f82d333a83398d",
+    "display": "181"
   },
   {
     "id": "181",
@@ -87,7 +91,8 @@
     "commit": "0bf45da47808bad388509fe400c59e2712086f9a",
     "source": "https://github.com/GhoulRabbit/single-turan-four-ninths/tree/0bf45da47808bad388509fe400c59e2712086f9a",
     "lean": null,
-    "sha256": "52363a1019d00a9326c751dff526bde5fedef8694d7893b7f92cf1fe7e9e9952"
+    "sha256": "52363a1019d00a9326c751dff526bde5fedef8694d7893b7f92cf1fe7e9e9952",
+    "display": "180"
   },
   {
     "id": "180",
@@ -105,7 +110,8 @@
     "commit": "74199defe64cec1fbbb34328d0c358b0b6635c86",
     "source": "https://github.com/GhoulRabbit/rational-single-turan-near-one/tree/74199defe64cec1fbbb34328d0c358b0b6635c86",
     "lean": null,
-    "sha256": "4007fb81a858a747ab0c930cbf6b397a7c9c3f0eaac47306070008acacd590e8"
+    "sha256": "4007fb81a858a747ab0c930cbf6b397a7c9c3f0eaac47306070008acacd590e8",
+    "display": "179"
   },
   {
     "id": "179",
@@ -123,7 +129,8 @@
     "commit": "e351dd8d57e28faf9a5c5c60ac275158368e0309",
     "source": "https://github.com/GhoulRabbit/differential-equations-codegree-turan/tree/e351dd8d57e28faf9a5c5c60ac275158368e0309",
     "lean": null,
-    "sha256": "a7610b4486a649951e8acb2111dbd47e1e1865343b1bbeaa5e02a1e3b4768c17"
+    "sha256": "a7610b4486a649951e8acb2111dbd47e1e1865343b1bbeaa5e02a1e3b4768c17",
+    "display": "178"
   },
   {
     "id": "178",
@@ -141,7 +148,8 @@
     "commit": "d8ce8bfd837883af51d95f4576c44fd930dd50b5",
     "source": "https://github.com/GhoulRabbit/exact-single-degree-turan/tree/d8ce8bfd837883af51d95f4576c44fd930dd50b5",
     "lean": null,
-    "sha256": "4a715493f869df5da3e728f0bed3436e5bc1f2a731acec7f07729914e862a4ef"
+    "sha256": "4a715493f869df5da3e728f0bed3436e5bc1f2a731acec7f07729914e862a4ef",
+    "display": "177"
   },
   {
     "id": "177",
@@ -159,7 +167,8 @@
     "commit": "e045ebea3c8cd37f10c8dfa91fdfcb3fb352142a",
     "source": "https://github.com/GhoulRabbit/tree-suspensions-degree-turan/tree/e045ebea3c8cd37f10c8dfa91fdfcb3fb352142a",
     "lean": null,
-    "sha256": "a8fec5ba5e7a30e4d7bd750e7ab3b4c4af8ede5bff6c789f484a95c4610fdabf"
+    "sha256": "a8fec5ba5e7a30e4d7bd750e7ab3b4c4af8ede5bff6c789f484a95c4610fdabf",
+    "display": "176"
   },
   {
     "id": "176",
@@ -177,7 +186,8 @@
     "commit": "d049945a330e89c0b732396a13cfe8ccd1a0edbc",
     "source": "https://github.com/GhoulRabbit/algebraic-single-codegree-densities/tree/d049945a330e89c0b732396a13cfe8ccd1a0edbc",
     "lean": null,
-    "sha256": "48febb362c8c7690ae8a38bee5b425b3fc1f44469b1c56545ada606d2b01b4c0"
+    "sha256": "48febb362c8c7690ae8a38bee5b425b3fc1f44469b1c56545ada606d2b01b4c0",
+    "display": "175"
   },
   {
     "id": "175",
@@ -195,7 +205,8 @@
     "commit": "fc1678601df23998f4b3ad27ca1a62505f652fab",
     "source": "https://github.com/GhoulRabbit/algebraic-degree-turan-densities/tree/fc1678601df23998f4b3ad27ca1a62505f652fab",
     "lean": null,
-    "sha256": "dde359383587e3d3995b088936161d48bc573f0b36c934049e540feb0a15954b"
+    "sha256": "dde359383587e3d3995b088936161d48bc573f0b36c934049e540feb0a15954b",
+    "display": "174"
   },
   {
     "id": "174",
@@ -213,7 +224,8 @@
     "commit": "b43fbfb050f53e73157c103ab8425143f417f95b",
     "source": "https://github.com/GhoulRabbit/independent-odd-crossing-lemmas/tree/b43fbfb050f53e73157c103ab8425143f417f95b",
     "lean": null,
-    "sha256": "10afed6dc00331162e247195fb9b1a3a419483042b628e9b770f8439b7f92157"
+    "sha256": "10afed6dc00331162e247195fb9b1a3a419483042b628e9b770f8439b7f92157",
+    "display": "173"
   },
   {
     "id": "173",
@@ -231,7 +243,8 @@
     "commit": "142df3d6915fb51145eadac5c1aaf8e45b5319a8",
     "source": "https://github.com/GhoulRabbit/complete-split-crossing-numbers/tree/142df3d6915fb51145eadac5c1aaf8e45b5319a8",
     "lean": null,
-    "sha256": "fe52eb093976e59630fd1eb074aa14ac7ca81dd9ccb5ebe84d74888471a2de31"
+    "sha256": "fe52eb093976e59630fd1eb074aa14ac7ca81dd9ccb5ebe84d74888471a2de31",
+    "display": "172"
   },
   {
     "id": "172",
@@ -249,7 +262,8 @@
     "commit": "8eac49bb21a00f71073e292ae0595c1b70cbc5a7",
     "source": "https://github.com/GhoulRabbit/circular-arc-schur-unimodality/tree/8eac49bb21a00f71073e292ae0595c1b70cbc5a7",
     "lean": null,
-    "sha256": "67326e81e93d4ed3ee15f78684e1069a64044ba5b08c168eb0591fbbf6bd33c1"
+    "sha256": "67326e81e93d4ed3ee15f78684e1069a64044ba5b08c168eb0591fbbf6bd33c1",
+    "display": "171"
   },
   {
     "id": "171",
@@ -267,7 +281,8 @@
     "commit": "4785054f48530899b8a89cc818a5b33ea8d3bead",
     "source": "https://github.com/GhoulRabbit/flat-torus-isoperimetry/tree/4785054f48530899b8a89cc818a5b33ea8d3bead",
     "lean": null,
-    "sha256": "8f28cbfab6eec0740a8d329fb4edf1f07c474702a10113de72dca32ea9a14129"
+    "sha256": "8f28cbfab6eec0740a8d329fb4edf1f07c474702a10113de72dca32ea9a14129",
+    "display": "170"
   },
   {
     "id": "170",
@@ -285,7 +300,8 @@
     "commit": "6db73976fe8e2de51686d7b5ee18b99a798aae66",
     "source": "https://github.com/GhoulRabbit/maximal-polytope-shadows/tree/6db73976fe8e2de51686d7b5ee18b99a798aae66",
     "lean": null,
-    "sha256": "f0c2e394a2c45295d23b122da91b2c54cf081e9bad61deffceb6e76ec4c1c87d"
+    "sha256": "f0c2e394a2c45295d23b122da91b2c54cf081e9bad61deffceb6e76ec4c1c87d",
+    "display": "169"
   },
   {
     "id": "169",
@@ -303,7 +319,8 @@
     "commit": "13d8a506f5165b1a3c20bb637a8b51c0aa5e25dd",
     "source": "https://github.com/GhoulRabbit/kernel-clustering-thresholds/tree/13d8a506f5165b1a3c20bb637a8b51c0aa5e25dd",
     "lean": null,
-    "sha256": "8067dd3e5142cb10d5f1caf547cb6aa0ec177286b3540cb4ccc26a10b4fb8960"
+    "sha256": "8067dd3e5142cb10d5f1caf547cb6aa0ec177286b3540cb4ccc26a10b4fb8960",
+    "display": "168"
   },
   {
     "id": "168",
@@ -321,7 +338,8 @@
     "commit": "15e5efb8582e436449947c45ef43d26a1e0a1a0f",
     "source": "https://github.com/GhoulRabbit/random-universal-tensor-squares/tree/15e5efb8582e436449947c45ef43d26a1e0a1a0f",
     "lean": null,
-    "sha256": "3d1cecb8cd42949e6f6b89fed46ac57c5f78ba21175887bf585a30620c2f60b0"
+    "sha256": "3d1cecb8cd42949e6f6b89fed46ac57c5f78ba21175887bf585a30620c2f60b0",
+    "display": "167"
   },
   {
     "id": "167",
@@ -339,7 +357,8 @@
     "commit": "59e2c05bfd6fcfcf7f68fdf5fc657550904305fa",
     "source": "https://github.com/GhoulRabbit/sharp-durfee-threshold/tree/59e2c05bfd6fcfcf7f68fdf5fc657550904305fa",
     "lean": null,
-    "sha256": "5810b2f689ee3d0463ae16cd8c0677d0e00fc2354782899c45973a8919dbc919"
+    "sha256": "5810b2f689ee3d0463ae16cd8c0677d0e00fc2354782899c45973a8919dbc919",
+    "display": "166"
   },
   {
     "id": "166",
@@ -357,7 +376,8 @@
     "commit": "95e6801df30e3ffe339cae7e570fb7e1fbaa7e07",
     "source": "https://github.com/GhoulRabbit/refined-hstz-conjecture/tree/95e6801df30e3ffe339cae7e570fb7e1fbaa7e07",
     "lean": null,
-    "sha256": "e5de7028493660322e24b5a9861c7135f28ea3d838c4426953d294b2b9fdb51f"
+    "sha256": "e5de7028493660322e24b5a9861c7135f28ea3d838c4426953d294b2b9fdb51f",
+    "display": "165"
   },
   {
     "id": "165",
@@ -375,7 +395,8 @@
     "commit": "5b07836f806714e65a6ddff992e232418e58f0ee",
     "source": "https://github.com/GhoulRabbit/wang-xia-fourth-order-steklov/tree/5b07836f806714e65a6ddff992e232418e58f0ee",
     "lean": null,
-    "sha256": "2b9d70672ebb7a5932a8bc388b97676918af7a8a107a6b8c61f0918fad9f14f3"
+    "sha256": "2b9d70672ebb7a5932a8bc388b97676918af7a8a107a6b8c61f0918fad9f14f3",
+    "display": "164"
   },
   {
     "id": "164",
@@ -393,7 +414,8 @@
     "commit": "85828d3f46e6f86e528a457a5c7b8c9dcab63edb",
     "source": "https://github.com/GhoulRabbit/hook-product-splitting/tree/85828d3f46e6f86e528a457a5c7b8c9dcab63edb",
     "lean": null,
-    "sha256": "76132e38ab2933d61754e682040a640909060d9fc039fa29f40d709086ce0db7"
+    "sha256": "76132e38ab2933d61754e682040a640909060d9fc039fa29f40d709086ce0db7",
+    "display": "163"
   },
   {
     "id": "163",
@@ -411,7 +433,8 @@
     "commit": "cf9a6fbdc9b38691b744d7f40f689b39ad11ee28",
     "source": "https://github.com/GhoulRabbit/alternating-tensor-squares/tree/cf9a6fbdc9b38691b744d7f40f689b39ad11ee28",
     "lean": null,
-    "sha256": "1bba26504b8ecf67530808670d5a05af9254e7d8c1f96a375263bc02dd264663"
+    "sha256": "1bba26504b8ecf67530808670d5a05af9254e7d8c1f96a375263bc02dd264663",
+    "display": "162"
   },
   {
     "id": "162",
@@ -429,7 +452,8 @@
     "commit": "9d41a4ee4a1da4c86cbe928245535cc86b465393",
     "source": "https://github.com/GhoulRabbit/refined-saxl-conjecture/tree/9d41a4ee4a1da4c86cbe928245535cc86b465393",
     "lean": null,
-    "sha256": "d50e41efb81d24c77abb5829d001354e3569644ae58f0c60d84a38454faa1731"
+    "sha256": "d50e41efb81d24c77abb5829d001354e3569644ae58f0c60d84a38454faa1731",
+    "display": "161"
   },
   {
     "id": "161",
@@ -447,7 +471,8 @@
     "commit": "671feab4923a08e7ce9cb2a90cf3d32af16b60cf",
     "source": "https://github.com/GhoulRabbit/local-boundary-area/tree/671feab4923a08e7ce9cb2a90cf3d32af16b60cf",
     "lean": null,
-    "sha256": "79cb32350874074b89cda02a0c8a4d7227e995592be2ed5649769f85a16127e3"
+    "sha256": "79cb32350874074b89cda02a0c8a4d7227e995592be2ed5649769f85a16127e3",
+    "display": "160"
   },
   {
     "id": "160",
@@ -465,7 +490,8 @@
     "commit": "af75d1f0358cd7ab31ac9ada455034a1aaca8719",
     "source": "https://github.com/GhoulRabbit/gaussian-entanglement-spectrum/tree/af75d1f0358cd7ab31ac9ada455034a1aaca8719",
     "lean": null,
-    "sha256": "06147cf4c19bae32c983a49a3544ff647962434a7249894730795299239f6d63"
+    "sha256": "06147cf4c19bae32c983a49a3544ff647962434a7249894730795299239f6d63",
+    "display": "159"
   },
   {
     "id": "159",
@@ -483,7 +509,8 @@
     "commit": "25e6bc71974fff9159a0b569034f395b64edafe9",
     "source": "https://github.com/GhoulRabbit/fermionic-gaussian-formation/tree/25e6bc71974fff9159a0b569034f395b64edafe9",
     "lean": null,
-    "sha256": "e1d5d70e76c4d32d3ce58aca9ab70991c3750b4ad1251393ba3a5a38170c3663"
+    "sha256": "e1d5d70e76c4d32d3ce58aca9ab70991c3750b4ad1251393ba3a5a38170c3663",
+    "display": "158"
   },
   {
     "id": "158",
@@ -501,7 +528,8 @@
     "commit": "ade2139533c9b12cc67b9755a8fce34566180d95",
     "source": "https://github.com/GhoulRabbit/fermionic-output-entropies/tree/ade2139533c9b12cc67b9755a8fce34566180d95",
     "lean": null,
-    "sha256": "cf1418a21d2c43e34a6b3bd6e488250762a732a1a1beaaf3b872e21929eebb63"
+    "sha256": "cf1418a21d2c43e34a6b3bd6e488250762a732a1a1beaaf3b872e21929eebb63",
+    "display": "157"
   },
   {
     "id": "157",
@@ -519,7 +547,8 @@
     "commit": "08dc66aadec5d273dcab9a9cf437753081952ed2",
     "source": "https://github.com/GhoulRabbit/arithmetic-tensor-square-test/tree/08dc66aadec5d273dcab9a9cf437753081952ed2",
     "lean": "https://github.com/GhoulRabbit/arithmetic-tensor-square-test/blob/08dc66aadec5d273dcab9a9cf437753081952ed2/README.md",
-    "sha256": "e2499b601c0611a01c4ee32dcd55ef7c17ef8829b1fd1cef632c7ac8fa93d9e8"
+    "sha256": "e2499b601c0611a01c4ee32dcd55ef7c17ef8829b1fd1cef632c7ac8fa93d9e8",
+    "display": "156"
   },
   {
     "id": "156",
@@ -537,7 +566,8 @@
     "commit": "42304e18893a14dffb720243110b607f1e0a9238",
     "source": "https://github.com/GhoulRabbit/universal-gaussian-replacement/tree/42304e18893a14dffb720243110b607f1e0a9238",
     "lean": null,
-    "sha256": "83a98915b9b1654cbf8de3be3f8801cf881787445df9de045a3ec3fea80f8910"
+    "sha256": "83a98915b9b1654cbf8de3be3f8801cf881787445df9de045a3ec3fea80f8910",
+    "display": "155"
   },
   {
     "id": "155",
@@ -555,7 +585,8 @@
     "commit": "93bbc345d47d4cf6b2ccc4581515584a3d35a667",
     "source": "https://github.com/GhoulRabbit/position-momentum-entropy-curve/tree/93bbc345d47d4cf6b2ccc4581515584a3d35a667",
     "lean": "https://github.com/GhoulRabbit/position-momentum-entropy-curve/blob/93bbc345d47d4cf6b2ccc4581515584a3d35a667/README.md",
-    "sha256": "028bf33ff2c8c46736e8dd717189418482592bf9d31379cb034b980aa2515685"
+    "sha256": "028bf33ff2c8c46736e8dd717189418482592bf9d31379cb034b980aa2515685",
+    "display": "154"
   },
   {
     "id": "154",
@@ -573,7 +604,8 @@
     "commit": "2d3f72398394c02ce8507e741831121901475370",
     "source": "https://github.com/GhoulRabbit/completely-bounded-hausdorff-young/tree/2d3f72398394c02ce8507e741831121901475370",
     "lean": null,
-    "sha256": "d6bb07c7fd98e014472e2689bd4e69e5e65c4459ccd9c5c6679ec2fc82679f1e"
+    "sha256": "d6bb07c7fd98e014472e2689bd4e69e5e65c4459ccd9c5c6679ec2fc82679f1e",
+    "display": "153"
   },
   {
     "id": "153",
@@ -591,7 +623,8 @@
     "commit": "60af477bb2265b513043adaa09f4400b68295895",
     "source": "https://github.com/GhoulRabbit/neumann-riesz-means-below-half/tree/60af477bb2265b513043adaa09f4400b68295895",
     "lean": null,
-    "sha256": "b3408fff3f96ddfa314d1b97f6bc2c0ea1cf4981f4a613c04e3989b5a22c919e"
+    "sha256": "b3408fff3f96ddfa314d1b97f6bc2c0ea1cf4981f4a613c04e3989b5a22c919e",
+    "display": "152"
   },
   {
     "id": "152",
@@ -609,7 +642,8 @@
     "commit": "5f4978a0d18ae8ff7abca61fd0d206a51967be30",
     "source": "https://github.com/GhoulRabbit/upper-quantum-turan-stability/tree/5f4978a0d18ae8ff7abca61fd0d206a51967be30",
     "lean": null,
-    "sha256": "f82849f44cbf51c2a5e843f47b43cba933735f69db95142c1abe9bb6b3ec9c18"
+    "sha256": "f82849f44cbf51c2a5e843f47b43cba933735f69db95142c1abe9bb6b3ec9c18",
+    "display": "151"
   },
   {
     "id": "151",
@@ -627,7 +661,8 @@
     "commit": "b1477a088227ad802d1f5543287a1d7a6bffa74f",
     "source": "https://github.com/GhoulRabbit/sharp-neumann-eigenvalue-ratios/tree/b1477a088227ad802d1f5543287a1d7a6bffa74f",
     "lean": "https://github.com/GhoulRabbit/sharp-neumann-eigenvalue-ratios/blob/b1477a088227ad802d1f5543287a1d7a6bffa74f/README.md",
-    "sha256": "ade03ac74543302887ae03e80474b31fc729bb795cc3b1cdea504d456550458f"
+    "sha256": "ade03ac74543302887ae03e80474b31fc729bb795cc3b1cdea504d456550458f",
+    "display": "150"
   },
   {
     "id": "150",
@@ -645,7 +680,45 @@
     "commit": "0fd049012b7b2f8a2776d9beb24afab72129a81c",
     "source": "https://github.com/GhoulRabbit/rational-single-codegree-turan/tree/0fd049012b7b2f8a2776d9beb24afab72129a81c",
     "lean": "https://github.com/GhoulRabbit/rational-single-codegree-turan/blob/0fd049012b7b2f8a2776d9beb24afab72129a81c/README.md",
-    "sha256": "b2f278ae2df54907a078ef8f089c8721360cc1b67abf3f7f46352f80fbcaf71d"
+    "sha256": "b2f278ae2df54907a078ef8f089c8721360cc1b67abf3f7f46352f80fbcaf71d",
+    "display": "149",
+    "merged": [
+      {
+        "id": "147",
+        "title": "Single codegree Turán densities of 4-graphs",
+        "zh": "单个四元禁图的共度图兰密度",
+        "subject": "geometry",
+        "author": "Nie, Zirun",
+        "version": "v2.0",
+        "date": "2026-12-27",
+        "revision": "2026-12-27",
+        "summary": "We prove Conjecture 1.2 of Gao, Pikhurko, Rong and Sun in uniformity four. Every rational number in [0,1) is the codegree Turán density of a single finite 4-graph.",
+        "url": "https://ghoulrabbit.github.io/single-codegree-densities-four/",
+        "pdf": "https://ghoulrabbit.github.io/single-codegree-densities-four/paper.pdf",
+        "repository": "https://github.com/GhoulRabbit/single-codegree-densities-four",
+        "commit": "26caa68ebd93531a5c59ae6ea9b6f546b717a400",
+        "source": "https://github.com/GhoulRabbit/single-codegree-densities-four/tree/26caa68ebd93531a5c59ae6ea9b6f546b717a400",
+        "lean": null,
+        "sha256": "2efb4c6ab8958f5bbfe69f032baeab9dd01773504dfe72823a6f0a88a9fa2405",
+        "canonical": "150",
+        "versions": [
+          {
+            "version": "v1.0",
+            "commit": "3c468c30cbb495ed6627047607a50929974d785a",
+            "source": "https://github.com/GhoulRabbit/single-codegree-densities-four/tree/3c468c30cbb495ed6627047607a50929974d785a",
+            "tagUrl": "https://github.com/GhoulRabbit/single-codegree-densities-four/tree/v1.0",
+            "sha256": "0de89f5af022b8cc6e7e950f81fd4902d3beaaa6610024a023eee01b8462e590"
+          },
+          {
+            "version": "v2.0",
+            "commit": "26caa68ebd93531a5c59ae6ea9b6f546b717a400",
+            "source": "https://github.com/GhoulRabbit/single-codegree-densities-four/tree/26caa68ebd93531a5c59ae6ea9b6f546b717a400",
+            "tagUrl": "https://github.com/GhoulRabbit/single-codegree-densities-four/tree/v2.0",
+            "sha256": "2efb4c6ab8958f5bbfe69f032baeab9dd01773504dfe72823a6f0a88a9fa2405"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "149",
@@ -663,7 +736,8 @@
     "commit": "17f694a45d6362ae35c8b5750ad4e4429cbcbea6",
     "source": "https://github.com/GhoulRabbit/small-zero-error-superactivation/tree/17f694a45d6362ae35c8b5750ad4e4429cbcbea6",
     "lean": null,
-    "sha256": "d2970efd5fa5a22d86d26abc5f832c71e94a95b0d01427ff203a3ba5af3e8447"
+    "sha256": "d2970efd5fa5a22d86d26abc5f832c71e94a95b0d01427ff203a3ba5af3e8447",
+    "display": "148"
   },
   {
     "id": "148",
@@ -681,25 +755,8 @@
     "commit": "b6a11312397eca292f58a7a1f64c297887315f7d",
     "source": "https://github.com/GhoulRabbit/sharp-nodal-length-lower-bound/tree/b6a11312397eca292f58a7a1f64c297887315f7d",
     "lean": "https://github.com/GhoulRabbit/sharp-nodal-length-lower-bound/blob/b6a11312397eca292f58a7a1f64c297887315f7d/README.md",
-    "sha256": "14a0f5e32a86d295d4b39216984089ff35c516cfe2254a321cf31849fada10fa"
-  },
-  {
-    "id": "147",
-    "title": "Single codegree Turán densities of 4-graphs",
-    "zh": "单个四元禁图的共度图兰密度",
-    "subject": "geometry",
-    "author": "Nie, Zirun",
-    "version": "v2.0",
-    "date": "2026-12-27",
-    "revision": "2026-12-27",
-    "summary": "We prove Conjecture 1.2 of Gao, Pikhurko, Rong and Sun in uniformity four. Every rational number in [0,1) is the codegree Turán density of a single finite 4-graph.",
-    "url": "https://ghoulrabbit.github.io/single-codegree-densities-four/",
-    "pdf": "https://ghoulrabbit.github.io/single-codegree-densities-four/paper.pdf",
-    "repository": "https://github.com/GhoulRabbit/single-codegree-densities-four",
-    "commit": "26caa68ebd93531a5c59ae6ea9b6f546b717a400",
-    "source": "https://github.com/GhoulRabbit/single-codegree-densities-four/tree/26caa68ebd93531a5c59ae6ea9b6f546b717a400",
-    "lean": null,
-    "sha256": "2efb4c6ab8958f5bbfe69f032baeab9dd01773504dfe72823a6f0a88a9fa2405"
+    "sha256": "14a0f5e32a86d295d4b39216984089ff35c516cfe2254a321cf31849fada10fa",
+    "display": "147"
   },
   {
     "id": "146",
@@ -717,7 +774,8 @@
     "commit": "a96ef92940607e64651e66719319d63008cdc745",
     "source": "https://github.com/GhoulRabbit/transitive-matrix-products/tree/a96ef92940607e64651e66719319d63008cdc745",
     "lean": null,
-    "sha256": "ba698674031114bea140e3bf974ac101cb12d062ef1e9442533f2f4f39d70786"
+    "sha256": "ba698674031114bea140e3bf974ac101cb12d062ef1e9442533f2f4f39d70786",
+    "display": "146"
   },
   {
     "id": "145",
@@ -735,7 +793,8 @@
     "commit": "d4a8dfdf80b312d4da6e100fab16a0cf704aecab",
     "source": "https://github.com/GhoulRabbit/extremal-steklov-neumann-partitions/tree/d4a8dfdf80b312d4da6e100fab16a0cf704aecab",
     "lean": null,
-    "sha256": "5b839c706e8e4aff3c320066545393fd60a8b8d7380f1b38bd93872252d64f4e"
+    "sha256": "5b839c706e8e4aff3c320066545393fd60a8b8d7380f1b38bd93872252d64f4e",
+    "display": "145"
   },
   {
     "id": "144",
@@ -753,7 +812,8 @@
     "commit": "9d0c0b71500c445b1e80162711d5074f24baedf0",
     "source": "https://github.com/GhoulRabbit/annihilation-moving-trap-conjecture/tree/9d0c0b71500c445b1e80162711d5074f24baedf0",
     "lean": null,
-    "sha256": "5325f396062e9d13681bc4529b042280901a5a8cca45bdc4a9a8c58fa380d3f4"
+    "sha256": "5325f396062e9d13681bc4529b042280901a5a8cca45bdc4a9a8c58fa380d3f4",
+    "display": "144"
   },
   {
     "id": "143",
@@ -771,7 +831,8 @@
     "commit": "acaacad822fdf933cc758f7a42c635371f120895",
     "source": "https://github.com/GhoulRabbit/neumann-eigenvalues-disk-unions/tree/acaacad822fdf933cc758f7a42c635371f120895",
     "lean": null,
-    "sha256": "f609bc6bacc1880e1d016dd8767bfcecbd3abdb4b40ee3fdd5e6e8d29ed1a8c1"
+    "sha256": "f609bc6bacc1880e1d016dd8767bfcecbd3abdb4b40ee3fdd5e6e8d29ed1a8c1",
+    "display": "143"
   },
   {
     "id": "142",
@@ -789,7 +850,8 @@
     "commit": "c87056edda4a9fddb873beaac72c6188231e6997",
     "source": "https://github.com/GhoulRabbit/linear-threshold-erdos-gyarfas/tree/c87056edda4a9fddb873beaac72c6188231e6997",
     "lean": null,
-    "sha256": "317f0200cdb1c1aaae063a464b42f29d1351155bbcad76c0b76f32fca0dbbc30"
+    "sha256": "317f0200cdb1c1aaae063a464b42f29d1351155bbcad76c0b76f32fca0dbbc30",
+    "display": "142"
   },
   {
     "id": "141",
@@ -807,7 +869,8 @@
     "commit": "c8fe7377771d20513ead5b3790a84ad824833ea9",
     "source": "https://github.com/GhoulRabbit/two-scale-cap-covering-conjecture/tree/c8fe7377771d20513ead5b3790a84ad824833ea9",
     "lean": null,
-    "sha256": "f1964ccebca88ca91c17914c5b651d5bc37cafc0e37fabc933a1b13bd28bd70c"
+    "sha256": "f1964ccebca88ca91c17914c5b651d5bc37cafc0e37fabc933a1b13bd28bd70c",
+    "display": "141"
   },
   {
     "id": "140",
@@ -825,7 +888,8 @@
     "commit": "2d87ba62d91cea6f55e725e50cb9e45cc63d8fbc",
     "source": "https://github.com/GhoulRabbit/uniform-stability-consecutive-dirichlet-ratios/tree/2d87ba62d91cea6f55e725e50cb9e45cc63d8fbc",
     "lean": null,
-    "sha256": "ff778d3727ac3b5a0c50c0cd70d79e7e8f2f172bdb7a5f98b8ed648e625fd0a1"
+    "sha256": "ff778d3727ac3b5a0c50c0cd70d79e7e8f2f172bdb7a5f98b8ed648e625fd0a1",
+    "display": "140"
   },
   {
     "id": "139",
@@ -843,7 +907,8 @@
     "commit": "d984437dd1746810a8d3aea24942a7717dbfcfd4",
     "source": "https://github.com/GhoulRabbit/hilton-milner-matchings-no-small-cover/tree/d984437dd1746810a8d3aea24942a7717dbfcfd4",
     "lean": null,
-    "sha256": "318159bee70f679b52d5109120853e963afb50f8a5f20b10e3a339799da81169"
+    "sha256": "318159bee70f679b52d5109120853e963afb50f8a5f20b10e3a339799da81169",
+    "display": "139"
   },
   {
     "id": "138",
@@ -861,7 +926,8 @@
     "commit": "fbf3b4309a8b589c7ed20705ba3fb5d43a56e518",
     "source": "https://github.com/GhoulRabbit/gaussian-approximation-random-polytopes/tree/fbf3b4309a8b589c7ed20705ba3fb5d43a56e518",
     "lean": null,
-    "sha256": "adc08be86516468eb4a432bdc237ef949d9f612b3fdcec05d559ff059158718d"
+    "sha256": "adc08be86516468eb4a432bdc237ef949d9f612b3fdcec05d559ff059158718d",
+    "display": "138"
   },
   {
     "id": "137",
@@ -879,7 +945,8 @@
     "commit": "7fac3671fbd6142ee3be3ed7679bbf703fc13f5f",
     "source": "https://github.com/GhoulRabbit/sharp-lengths-matrix-direct-sums/tree/7fac3671fbd6142ee3be3ed7679bbf703fc13f5f",
     "lean": null,
-    "sha256": "27aa55895df20ad5e44ef8614ee4f7af2c6c11ac4998b87290108c69bcea796f"
+    "sha256": "27aa55895df20ad5e44ef8614ee4f7af2c6c11ac4998b87290108c69bcea796f",
+    "display": "137"
   },
   {
     "id": "136",
@@ -897,7 +964,8 @@
     "commit": "501dfc0348fcfd7cb45e9588c014e54475ebc86f",
     "source": "https://github.com/GhoulRabbit/half-space-averages-common-cap-kernels/tree/501dfc0348fcfd7cb45e9588c014e54475ebc86f",
     "lean": null,
-    "sha256": "71c421f42470588e297e3f5a9daca9bef99079c1630bc999da8f2ad8452fd3a0"
+    "sha256": "71c421f42470588e297e3f5a9daca9bef99079c1630bc999da8f2ad8452fd3a0",
+    "display": "136"
   },
   {
     "id": "135",
@@ -915,7 +983,8 @@
     "commit": "e5c1d3dde2847246586e013bce7271dbbfdb374a",
     "source": "https://github.com/GhoulRabbit/rank-fragmentation-entrance-laws/tree/e5c1d3dde2847246586e013bce7271dbbfdb374a",
     "lean": null,
-    "sha256": "028446304385a6cbc39b2dd0edb1e7a1b9b31a57bbba1425958f7892d7cb41f7"
+    "sha256": "028446304385a6cbc39b2dd0edb1e7a1b9b31a57bbba1425958f7892d7cb41f7",
+    "display": "135"
   },
   {
     "id": "134",
@@ -933,7 +1002,8 @@
     "commit": "2a2df912686006bee8c3b0793e7e5bee0ef219a5",
     "source": "https://github.com/GhoulRabbit/galton-watson-speed-offspring-comparisons/tree/2a2df912686006bee8c3b0793e7e5bee0ef219a5",
     "lean": null,
-    "sha256": "1cce246e9dd4cd7b8f633d0b1745269ea5f00c5a680fbec3c49a05fa8d2f27e5"
+    "sha256": "1cce246e9dd4cd7b8f633d0b1745269ea5f00c5a680fbec3c49a05fa8d2f27e5",
+    "display": "134"
   },
   {
     "id": "133",
@@ -951,7 +1021,8 @@
     "commit": "0f09bb5b9a7147c45f019500ffd055243d52b4d8",
     "source": "https://github.com/GhoulRabbit/multipartite-inducibility-perfect-stability/tree/0f09bb5b9a7147c45f019500ffd055243d52b4d8",
     "lean": null,
-    "sha256": "fa54256775f17a8c41f303d2070d3b200450a0a5f048083439ba867c32d0f7d8"
+    "sha256": "fa54256775f17a8c41f303d2070d3b200450a0a5f048083439ba867c32d0f7d8",
+    "display": "133"
   },
   {
     "id": "132",
@@ -969,7 +1040,8 @@
     "commit": "bfbdb87c15020a7f9bf52b08edc0e0b49af240c7",
     "source": "https://github.com/GhoulRabbit/sharp-resolvent-chiti-kohler-jobin/tree/bfbdb87c15020a7f9bf52b08edc0e0b49af240c7",
     "lean": null,
-    "sha256": "0b1da3ecc039a5cf90b407fd2d893b50a9b33b4ec6a50e2ae9136ed830338768"
+    "sha256": "0b1da3ecc039a5cf90b407fd2d893b50a9b33b4ec6a50e2ae9136ed830338768",
+    "display": "132"
   },
   {
     "id": "131",
@@ -987,7 +1059,8 @@
     "commit": "00ceec1fb6525e93117850e98b8a71b78454a64b",
     "source": "https://github.com/GhoulRabbit/quantum-wielandt-extremal-spaces/tree/00ceec1fb6525e93117850e98b8a71b78454a64b",
     "lean": null,
-    "sha256": "42345f2e559bb61d4362384e6c532e7a735480f03a294cb8603c24088de79112"
+    "sha256": "42345f2e559bb61d4362384e6c532e7a735480f03a294cb8603c24088de79112",
+    "display": "131"
   },
   {
     "id": "130",
@@ -1005,7 +1078,8 @@
     "commit": "7734da5ee32e4d0e9d9a073f2a90075419184989",
     "source": "https://github.com/GhoulRabbit/interval-fragmentation-with-choice/tree/7734da5ee32e4d0e9d9a073f2a90075419184989",
     "lean": null,
-    "sha256": "d52b29c81ebe1b18807d06f615de319577e8d4ba116f7e9bdbb87d5f26784dba"
+    "sha256": "d52b29c81ebe1b18807d06f615de319577e8d4ba116f7e9bdbb87d5f26784dba",
+    "display": "130"
   },
   {
     "id": "129",
@@ -1023,7 +1097,8 @@
     "commit": "137c3ddccc9156783f4bcae74d672dd113640c03",
     "source": "https://github.com/GhoulRabbit/high-dimensional-uncentered-maximal-operators/tree/137c3ddccc9156783f4bcae74d672dd113640c03",
     "lean": null,
-    "sha256": "356c8ba11ece1b1dc4a530b7c384a81f3aabbcbc09185ea8a382a9454fec0663"
+    "sha256": "356c8ba11ece1b1dc4a530b7c384a81f3aabbcbc09185ea8a382a9454fec0663",
+    "display": "129"
   },
   {
     "id": "128",
@@ -1041,7 +1116,8 @@
     "commit": "3bacafc44922556535eef91c417b2d275c3b50d8",
     "source": "https://github.com/GhoulRabbit/orthogonal-arrays-erdos-rothschild/tree/3bacafc44922556535eef91c417b2d275c3b50d8",
     "lean": null,
-    "sha256": "fb089e739ba8a4a07cb114296f8606f78b3553af566d014ec363d1026a3cb1bc"
+    "sha256": "fb089e739ba8a4a07cb114296f8606f78b3553af566d014ec363d1026a3cb1bc",
+    "display": "128"
   },
   {
     "id": "127",
@@ -1059,7 +1135,8 @@
     "commit": "4c1880b39ff0ea0b6ef3b84f1ef1e69873886704",
     "source": "https://github.com/GhoulRabbit/contractible-plane-curve-syzygies/tree/4c1880b39ff0ea0b6ef3b84f1ef1e69873886704",
     "lean": null,
-    "sha256": "3517dd4584f24596c359bb135f451a5f3cd02895c5bfb6addfec52a9b36b9c0c"
+    "sha256": "3517dd4584f24596c359bb135f451a5f3cd02895c5bfb6addfec52a9b36b9c0c",
+    "display": "127"
   },
   {
     "id": "126",
@@ -1077,7 +1154,8 @@
     "commit": "6d49074c13c4993cdc741833bc2dfb11f432ca21",
     "source": "https://github.com/GhoulRabbit/binary-unicyclic-max-flow/tree/6d49074c13c4993cdc741833bc2dfb11f432ca21",
     "lean": null,
-    "sha256": "9ab59cb52085f67b0013d09145375d8114ad3a6748f53fb28f208c62d119229f"
+    "sha256": "9ab59cb52085f67b0013d09145375d8114ad3a6748f53fb28f208c62d119229f",
+    "display": "126"
   },
   {
     "id": "125",
@@ -1095,7 +1173,8 @@
     "commit": "875a1e4cec40f827a04a55ae975b136d6ddda155",
     "source": "https://github.com/GhoulRabbit/convex-boundary-cohomology/tree/875a1e4cec40f827a04a55ae975b136d6ddda155",
     "lean": null,
-    "sha256": "fada0899e6f8aaadb80d1fcc1ce4ce13f9b525d3ec1bab8335b2e9e9be71b67d"
+    "sha256": "fada0899e6f8aaadb80d1fcc1ce4ce13f9b525d3ec1bab8335b2e9e9be71b67d",
+    "display": "125"
   },
   {
     "id": "124",
@@ -1113,7 +1192,8 @@
     "commit": "b17c1abcb2cf487272d1dcfafe84cc7c1f7ec7fc",
     "source": "https://github.com/GhoulRabbit/maximal-tjurina-arrangements/tree/b17c1abcb2cf487272d1dcfafe84cc7c1f7ec7fc",
     "lean": null,
-    "sha256": "439e06785b66f395dbdffbac0e717b0ff3f584e7c690c7914bd0a7428e07510c"
+    "sha256": "439e06785b66f395dbdffbac0e717b0ff3f584e7c690c7914bd0a7428e07510c",
+    "display": "124"
   },
   {
     "id": "123",
@@ -1131,7 +1211,8 @@
     "commit": "08f93e1b9e36835624fa3c3f5595382be1960473",
     "source": "https://github.com/GhoulRabbit/harmonic-rays-offspring/tree/08f93e1b9e36835624fa3c3f5595382be1960473",
     "lean": null,
-    "sha256": "14bbcd9a3f9494b15c10431f9fc4f1f168edcf3dc04e2ab66fb9bcd8b94763b5"
+    "sha256": "14bbcd9a3f9494b15c10431f9fc4f1f168edcf3dc04e2ab66fb9bcd8b94763b5",
+    "display": "123"
   },
   {
     "id": "122",
@@ -1149,7 +1230,8 @@
     "commit": "369f6cbc8ca78fa86fd65e002643e42a2711bd61",
     "source": "https://github.com/GhoulRabbit/rigidity-clique-completion/tree/369f6cbc8ca78fa86fd65e002643e42a2711bd61",
     "lean": null,
-    "sha256": "cdd15a83e1cb5619b0d38d57813eee499c8f308f0a84f2143b59baa14b52fb2d"
+    "sha256": "cdd15a83e1cb5619b0d38d57813eee499c8f308f0a84f2143b59baa14b52fb2d",
+    "display": "122"
   },
   {
     "id": "121",
@@ -1167,7 +1249,8 @@
     "commit": "e027d2270316a4227f7d1dc55bb28b127ce4a361",
     "source": "https://github.com/GhoulRabbit/dimension-free-diameter-convex-boundary/tree/e027d2270316a4227f7d1dc55bb28b127ce4a361",
     "lean": null,
-    "sha256": "0a2aef6de0a65bf14cae171c0c995e9a0f45250166b59757357eda46f3327686"
+    "sha256": "0a2aef6de0a65bf14cae171c0c995e9a0f45250166b59757357eda46f3327686",
+    "display": "121"
   },
   {
     "id": "120",
@@ -1185,7 +1268,8 @@
     "commit": "06941c643e429a1a764d177bb2d3e8c631055f8c",
     "source": "https://github.com/GhoulRabbit/critical-speed-dynamical-percolation/tree/06941c643e429a1a764d177bb2d3e8c631055f8c",
     "lean": null,
-    "sha256": "a6ee62e5d7304273a6dc7aa4553159c94c70a05e9d1fed6bbe4c8d0bb5440cb0"
+    "sha256": "a6ee62e5d7304273a6dc7aa4553159c94c70a05e9d1fed6bbe4c8d0bb5440cb0",
+    "display": "120"
   },
   {
     "id": "119",
@@ -1203,7 +1287,8 @@
     "commit": "af0bb37fb4fcd3c5999dd1873efd2aec5eb83cb1",
     "source": "https://github.com/GhoulRabbit/planar-convex-distance-moments/tree/af0bb37fb4fcd3c5999dd1873efd2aec5eb83cb1",
     "lean": null,
-    "sha256": "fd80b6a232736ff781acc78773d9ba4bfd531aa2b23857f94f4a7cbd46f6624f"
+    "sha256": "fd80b6a232736ff781acc78773d9ba4bfd531aa2b23857f94f4a7cbd46f6624f",
+    "display": "119"
   },
   {
     "id": "118",
@@ -1221,7 +1306,8 @@
     "commit": "e4458aff39f7ec6ee8aa6e8ffa5b87f6c543c790",
     "source": "https://github.com/GhoulRabbit/critical-dynamical-graph-minimum/tree/e4458aff39f7ec6ee8aa6e8ffa5b87f6c543c790",
     "lean": null,
-    "sha256": "ca7527775361ef21d84bda6486d668a2d741fddb59c3ab9e7e626ef60695dca7"
+    "sha256": "ca7527775361ef21d84bda6486d668a2d741fddb59c3ab9e7e626ef60695dca7",
+    "display": "118"
   },
   {
     "id": "117",
@@ -1239,7 +1325,8 @@
     "commit": "7448f7db9bee3a0bd80b6b12f60f241a6726307d",
     "source": "https://github.com/GhoulRabbit/exact-restrictions-tensor-rank/tree/7448f7db9bee3a0bd80b6b12f60f241a6726307d",
     "lean": null,
-    "sha256": "32378b221255867cfefa121e7f0d910646c61e46ea6787e65145032ae4c37f3c"
+    "sha256": "32378b221255867cfefa121e7f0d910646c61e46ea6787e65145032ae4c37f3c",
+    "display": "117"
   },
   {
     "id": "116",
@@ -1257,7 +1344,8 @@
     "commit": "0d6d7b5645d9476ed08ad6445bc77f1cf18f9517",
     "source": "https://github.com/GhoulRabbit/critical-dimensions-trace-inequalities/tree/0d6d7b5645d9476ed08ad6445bc77f1cf18f9517",
     "lean": null,
-    "sha256": "c8039bfab5c50a12270e543dc547f5170b1bd2285186f3fd804c190ca36de181"
+    "sha256": "c8039bfab5c50a12270e543dc547f5170b1bd2285186f3fd804c190ca36de181",
+    "display": "116"
   },
   {
     "id": "115",
@@ -1275,7 +1363,8 @@
     "commit": "4a53481ed1cadbe1cc088ec38b32121e73bbe809",
     "source": "https://github.com/GhoulRabbit/kac-zeros-functional-lil/tree/4a53481ed1cadbe1cc088ec38b32121e73bbe809",
     "lean": null,
-    "sha256": "b5b9d186373c01478f524f820d5772afa9127c995c3774a716eefbbeb50a086a"
+    "sha256": "b5b9d186373c01478f524f820d5772afa9127c995c3774a716eefbbeb50a086a",
+    "display": "115"
   },
   {
     "id": "114",
@@ -1293,7 +1382,8 @@
     "commit": "ccc2d97d5e3be3ca62c7cc0d2200d71e16c86a05",
     "source": "https://github.com/GhoulRabbit/discrete-maximal-high-differences/tree/ccc2d97d5e3be3ca62c7cc0d2200d71e16c86a05",
     "lean": null,
-    "sha256": "1e6bc3ac831fbe5938dfbf371102b5d000c51541c13241c803f46def05f651ba"
+    "sha256": "1e6bc3ac831fbe5938dfbf371102b5d000c51541c13241c803f46def05f651ba",
+    "display": "114"
   },
   {
     "id": "113",
@@ -1311,7 +1401,8 @@
     "commit": "255ddf20870b1c18f6f928a3a419ea761705080a",
     "source": "https://github.com/GhoulRabbit/sharp-steklov-collapsing-balls/tree/255ddf20870b1c18f6f928a3a419ea761705080a",
     "lean": null,
-    "sha256": "fd1a19912ccec0824f5fc37f6e2144025425226798011b1ef7e46d051b0d7d83"
+    "sha256": "fd1a19912ccec0824f5fc37f6e2144025425226798011b1ef7e46d051b0d7d83",
+    "display": "113"
   },
   {
     "id": "112",
@@ -1329,7 +1420,8 @@
     "commit": "5a7151c62ff9a55727393d91ae9daa32a5d28cec",
     "source": "https://github.com/GhoulRabbit/w-state-bond-dimension/tree/5a7151c62ff9a55727393d91ae9daa32a5d28cec",
     "lean": "https://github.com/GhoulRabbit/w-state-bond-dimension/blob/5a7151c62ff9a55727393d91ae9daa32a5d28cec/README.md",
-    "sha256": "f6cb80c9c8acada1b41d3050e68afac4e6df37baef44958a06f7cdda65f43b46"
+    "sha256": "f6cb80c9c8acada1b41d3050e68afac4e6df37baef44958a06f7cdda65f43b46",
+    "display": "112"
   },
   {
     "id": "111",
@@ -1347,7 +1439,8 @@
     "commit": "db23f3e2c8de8885f4acca1b058cdc9d391be4d4",
     "source": "https://github.com/GhoulRabbit/relative-anti-sidorenko-trees/tree/db23f3e2c8de8885f4acca1b058cdc9d391be4d4",
     "lean": "https://github.com/GhoulRabbit/relative-anti-sidorenko-trees/blob/db23f3e2c8de8885f4acca1b058cdc9d391be4d4/README.md",
-    "sha256": "38208fdc98556a1bf4d234ca870d43b3dc064ca79786dae8cdebcfcab0350300"
+    "sha256": "38208fdc98556a1bf4d234ca870d43b3dc064ca79786dae8cdebcfcab0350300",
+    "display": "111"
   },
   {
     "id": "110",
@@ -1365,7 +1458,8 @@
     "commit": "286ac7c9e35e090d8a139f2efb96539f87494d45",
     "source": "https://github.com/GhoulRabbit/spherical-structures-extensions/tree/286ac7c9e35e090d8a139f2efb96539f87494d45",
     "lean": null,
-    "sha256": "10ff1781adda2ffd6db29661f118dca8f99f4d48e9a0786e40d6017a43cd630e"
+    "sha256": "10ff1781adda2ffd6db29661f118dca8f99f4d48e9a0786e40d6017a43cd630e",
+    "display": "110"
   },
   {
     "id": "109",
@@ -1383,7 +1477,8 @@
     "commit": "3e33cf965f9559f764367406d0a4fc57b807b7f1",
     "source": "https://github.com/GhoulRabbit/relative-pivotal-heights/tree/3e33cf965f9559f764367406d0a4fc57b807b7f1",
     "lean": null,
-    "sha256": "09010520c4d1df61e80568c5ac0d49f1e3d9e6f4efe4477a5c8c8ce52ebb85fc"
+    "sha256": "09010520c4d1df61e80568c5ac0d49f1e3d9e6f4efe4477a5c8c8ce52ebb85fc",
+    "display": "109"
   },
   {
     "id": "108",
@@ -1401,7 +1496,8 @@
     "commit": "47bcf8678105d21eefca7da96d3640310526cf35",
     "source": "https://github.com/GhoulRabbit/flat-null-string-spectrum/tree/47bcf8678105d21eefca7da96d3640310526cf35",
     "lean": null,
-    "sha256": "19037de8a9d780bc5c55ed2cbcdfb412035e002e8190b7197b50b909f9289845"
+    "sha256": "19037de8a9d780bc5c55ed2cbcdfb412035e002e8190b7197b50b909f9289845",
+    "display": "108"
   },
   {
     "id": "107",
@@ -1419,7 +1515,8 @@
     "commit": "d477e369557a4ee207ca372a6569b30e2aadc577",
     "source": "https://github.com/GhoulRabbit/sharp-linear-memory-capacity/tree/d477e369557a4ee207ca372a6569b30e2aadc577",
     "lean": null,
-    "sha256": "4f3d323e8dd103d610c81fff5019798a4b8f73ba17bb4aacd3d2533e721e72cf"
+    "sha256": "4f3d323e8dd103d610c81fff5019798a4b8f73ba17bb4aacd3d2533e721e72cf",
+    "display": "107"
   },
   {
     "id": "106",
@@ -1437,7 +1534,8 @@
     "commit": "7f21259edc482cce7e8ed2c55fb59b8e000af01c",
     "source": "https://github.com/GhoulRabbit/pointed-morita-indicators/tree/7f21259edc482cce7e8ed2c55fb59b8e000af01c",
     "lean": null,
-    "sha256": "c03fe06b0f1e6c4f8e7887d862e570db302c8a4f39330e103cf458626da36ae7"
+    "sha256": "c03fe06b0f1e6c4f8e7887d862e570db302c8a4f39330e103cf458626da36ae7",
+    "display": "106"
   },
   {
     "id": "105",
@@ -1455,7 +1553,8 @@
     "commit": "e1cfb7be3c525791fbbba51dbd9304a4de5e0ac5",
     "source": "https://github.com/GhoulRabbit/hebbian-unequal-widths/tree/e1cfb7be3c525791fbbba51dbd9304a4de5e0ac5",
     "lean": null,
-    "sha256": "05b4911da5d1b33fb91b3d0714e87f737f6719aa01bae5284d79155654aa096b"
+    "sha256": "05b4911da5d1b33fb91b3d0714e87f737f6719aa01bae5284d79155654aa096b",
+    "display": "105"
   },
   {
     "id": "104",
@@ -1473,7 +1572,8 @@
     "commit": "e17922570d1c31c467c66811b04881c92c51d390",
     "source": "https://github.com/GhoulRabbit/hebbian-raw-margin/tree/e17922570d1c31c467c66811b04881c92c51d390",
     "lean": null,
-    "sha256": "12f23a06d954a3213b8b76db21794ba4f72b4151c87a21afc3e5d2725955607a"
+    "sha256": "12f23a06d954a3213b8b76db21794ba4f72b4151c87a21afc3e5d2725955607a",
+    "display": "104"
   },
   {
     "id": "103",
@@ -1491,7 +1591,8 @@
     "commit": "5c537d4187bc188a94da2a6a220ae97d4922844a",
     "source": "https://github.com/GhoulRabbit/permutation-linear-capacity/tree/5c537d4187bc188a94da2a6a220ae97d4922844a",
     "lean": null,
-    "sha256": "5e417a7011a9063dd32ad6950fd0403166903efbe5511c27bdf677bb8744c7cf"
+    "sha256": "5e417a7011a9063dd32ad6950fd0403166903efbe5511c27bdf677bb8744c7cf",
+    "display": "103"
   },
   {
     "id": "102",
@@ -1509,7 +1610,8 @@
     "commit": "cc2f30be13e43b945d44150c9c2e6cc46d8f43a7",
     "source": "https://github.com/GhoulRabbit/antisymmetric-squashed-entanglement/tree/cc2f30be13e43b945d44150c9c2e6cc46d8f43a7",
     "lean": null,
-    "sha256": "5aa1dabe8e46c6ec3421c7b36a592b1151e16bc927ed1157320907d8f2ea4e94"
+    "sha256": "5aa1dabe8e46c6ec3421c7b36a592b1151e16bc927ed1157320907d8f2ea4e94",
+    "display": "102"
   },
   {
     "id": "101",
@@ -1527,7 +1629,8 @@
     "commit": "57c71b46064694526d4199d594575c14aa2f1a5c",
     "source": "https://github.com/GhoulRabbit/haagerup-izumi-unitarity/tree/57c71b46064694526d4199d594575c14aa2f1a5c",
     "lean": null,
-    "sha256": "030a93f0fc14ac2858226da75f9788b704dc88d253c9ca1bd2a3cd16579f4ac1"
+    "sha256": "030a93f0fc14ac2858226da75f9788b704dc88d253c9ca1bd2a3cd16579f4ac1",
+    "display": "101"
   },
   {
     "id": "100",
@@ -1545,7 +1648,8 @@
     "commit": "f3fb970e6f01e81f038c635c18150669978c14e1",
     "source": "https://github.com/GhoulRabbit/dissociation-electron-jumps/tree/f3fb970e6f01e81f038c635c18150669978c14e1",
     "lean": "https://github.com/GhoulRabbit/dissociation-electron-jumps/blob/f3fb970e6f01e81f038c635c18150669978c14e1/lean/README.md",
-    "sha256": "57a5a45eca80a21cc1f5a95b92b4370cfcbe9df4aea187dc9e8580ba1dc92420"
+    "sha256": "57a5a45eca80a21cc1f5a95b92b4370cfcbe9df4aea187dc9e8580ba1dc92420",
+    "display": "100"
   },
   {
     "id": "87",
@@ -1563,7 +1667,8 @@
     "commit": "95e0bce1807fcb8b970407cb80dc8324a882fd78",
     "source": "https://github.com/GhoulRabbit/disjoint-pauli-spectra/tree/95e0bce1807fcb8b970407cb80dc8324a882fd78",
     "lean": "https://github.com/GhoulRabbit/disjoint-pauli-spectra/blob/95e0bce1807fcb8b970407cb80dc8324a882fd78/lean/README.md",
-    "sha256": "80d03209445693af7f0fb0fc9bd4ebca93a516336536bb474080b38fa04d4a0e"
+    "sha256": "80d03209445693af7f0fb0fc9bd4ebca93a516336536bb474080b38fa04d4a0e",
+    "display": "87"
   },
   {
     "id": "F11",
@@ -1581,7 +1686,8 @@
     "commit": "5833fae71c09237d979c2ef124bfc6b4412abf4b",
     "source": "https://github.com/GhoulRabbit/bank-divestiture-deposits/tree/5833fae71c09237d979c2ef124bfc6b4412abf4b",
     "lean": null,
-    "sha256": "8e6b490e56c761dfe6b949fcceba78ecde36954be8197a196137a9f57a2c0e3e"
+    "sha256": "8e6b490e56c761dfe6b949fcceba78ecde36954be8197a196137a9f57a2c0e3e",
+    "display": "F11"
   },
   {
     "id": "75",
@@ -1599,7 +1705,8 @@
     "commit": "f7b2e2380e6609beb76ad5fbb82247fe27043973",
     "source": "https://github.com/GhoulRabbit/three-qubit-erasure/tree/f7b2e2380e6609beb76ad5fbb82247fe27043973",
     "lean": "https://github.com/GhoulRabbit/three-qubit-erasure/blob/f7b2e2380e6609beb76ad5fbb82247fe27043973/lean/README.md",
-    "sha256": "cb65fc8925b2fe9221505fe81d8ed3969722f759958aafdfa5cf95dbfa490d03"
+    "sha256": "cb65fc8925b2fe9221505fe81d8ed3969722f759958aafdfa5cf95dbfa490d03",
+    "display": "75"
   },
   {
     "id": "99",
@@ -1617,7 +1724,8 @@
     "commit": "d1613a8854bb38051809e0fe403b476b762bc671",
     "source": "https://github.com/GhoulRabbit/odd-distance-two-variance/tree/d1613a8854bb38051809e0fe403b476b762bc671",
     "lean": null,
-    "sha256": "938a47c6f813872f998f92d40204a344e04712ef0a6e4010bbcbcdd699c77b6e"
+    "sha256": "938a47c6f813872f998f92d40204a344e04712ef0a6e4010bbcbcdd699c77b6e",
+    "display": "99"
   },
   {
     "id": "98",
@@ -1635,7 +1743,8 @@
     "commit": "e4999c75f0b73226d5b1d2a10d8a25aa1ec646c6",
     "source": "https://github.com/GhoulRabbit/monitored-fermion-area-law/tree/e4999c75f0b73226d5b1d2a10d8a25aa1ec646c6",
     "lean": "https://github.com/GhoulRabbit/monitored-fermion-area-law/blob/e4999c75f0b73226d5b1d2a10d8a25aa1ec646c6/README.md",
-    "sha256": "e587b84221f53af6cabaf72a3d92f8b4dc88315e0d305ddf365fd08810a55b6d"
+    "sha256": "e587b84221f53af6cabaf72a3d92f8b4dc88315e0d305ddf365fd08810a55b6d",
+    "display": "98"
   },
   {
     "id": "97",
@@ -1653,7 +1762,8 @@
     "commit": "429cd82e2a8177f6417955c05974b8990b3845b2",
     "source": "https://github.com/GhoulRabbit/bosonic-schatten-norms/tree/429cd82e2a8177f6417955c05974b8990b3845b2",
     "lean": "https://github.com/GhoulRabbit/bosonic-schatten-norms/blob/429cd82e2a8177f6417955c05974b8990b3845b2/lean/README.md",
-    "sha256": "7210138749454af3eb3448f5517bd910f3cd33d013559886b3f2b5f434129410"
+    "sha256": "7210138749454af3eb3448f5517bd910f3cd33d013559886b3f2b5f434129410",
+    "display": "97"
   },
   {
     "id": "96",
@@ -1671,7 +1781,8 @@
     "commit": "9133ff24fff0383f2fb535ce5e1822e47d0b1c93",
     "source": "https://github.com/GhoulRabbit/unbiased-measurement-spectra/tree/9133ff24fff0383f2fb535ce5e1822e47d0b1c93",
     "lean": "https://github.com/GhoulRabbit/unbiased-measurement-spectra/blob/9133ff24fff0383f2fb535ce5e1822e47d0b1c93/lean/README.md",
-    "sha256": "b849afbd993d257bc7aaf5bbf668e2393dc7338c8265a9e95ad7c53a4a303bba"
+    "sha256": "b849afbd993d257bc7aaf5bbf668e2393dc7338c8265a9e95ad7c53a4a303bba",
+    "display": "96"
   },
   {
     "id": "95",
@@ -1689,7 +1800,8 @@
     "commit": "20cc175c15d26201c299b46cb4f845ec58f43fa5",
     "source": "https://github.com/GhoulRabbit/real-extension-splitting/tree/20cc175c15d26201c299b46cb4f845ec58f43fa5",
     "lean": "https://github.com/GhoulRabbit/real-extension-splitting/blob/20cc175c15d26201c299b46cb4f845ec58f43fa5/lean/README.md",
-    "sha256": "739f00dd5f5b431a82bfc56e4c425c15496d4cb862e217b336d499671f61af11"
+    "sha256": "739f00dd5f5b431a82bfc56e4c425c15496d4cb862e217b336d499671f61af11",
+    "display": "95"
   },
   {
     "id": "94",
@@ -1707,7 +1819,8 @@
     "commit": "aa43a0f96e5a1320532076e2e60203d7ccde6ed6",
     "source": "https://github.com/GhoulRabbit/delayed-renyi-additivity/tree/aa43a0f96e5a1320532076e2e60203d7ccde6ed6",
     "lean": "https://github.com/GhoulRabbit/delayed-renyi-additivity/blob/aa43a0f96e5a1320532076e2e60203d7ccde6ed6/lean/README.md",
-    "sha256": "19610eec9b216a01983d555889a8a77b9f5ad63e0a1361a0d2f9214e882393f2"
+    "sha256": "19610eec9b216a01983d555889a8a77b9f5ad63e0a1361a0d2f9214e882393f2",
+    "display": "94"
   },
   {
     "id": "93",
@@ -1725,7 +1838,8 @@
     "commit": "711739f110b4f7cf8f0aeb13a242dcb2f4e6747a",
     "source": "https://github.com/GhoulRabbit/compact-abelian-extensions/tree/711739f110b4f7cf8f0aeb13a242dcb2f4e6747a",
     "lean": "https://github.com/GhoulRabbit/compact-abelian-extensions/blob/711739f110b4f7cf8f0aeb13a242dcb2f4e6747a/lean/README.md",
-    "sha256": "c7d87d7eb92e060f357440c93ed1d58821fb0c641a13fe6544fa7ec9a2c8ac79"
+    "sha256": "c7d87d7eb92e060f357440c93ed1d58821fb0c641a13fe6544fa7ec9a2c8ac79",
+    "display": "93"
   },
   {
     "id": "92",
@@ -1743,7 +1857,8 @@
     "commit": "e91dfe3f22306d63cacddc02312b5b3d1a855c00",
     "source": "https://github.com/GhoulRabbit/splitting-borel-extensions/tree/e91dfe3f22306d63cacddc02312b5b3d1a855c00",
     "lean": "https://github.com/GhoulRabbit/splitting-borel-extensions/blob/e91dfe3f22306d63cacddc02312b5b3d1a855c00/lean/README.md",
-    "sha256": "1dfaef01aed964377ba04390b12fc6d1305afff89e5a1d29f2605b2c1fbfc62a"
+    "sha256": "1dfaef01aed964377ba04390b12fc6d1305afff89e5a1d29f2605b2c1fbfc62a",
+    "display": "92"
   },
   {
     "id": "76",
@@ -1761,7 +1876,8 @@
     "commit": "89674071102db76c27b2a2b5d53bfd3994e8b098",
     "source": "https://github.com/GhoulRabbit/minimal-conjugacy-infinite-torus/tree/89674071102db76c27b2a2b5d53bfd3994e8b098",
     "lean": "https://github.com/GhoulRabbit/minimal-conjugacy-infinite-torus/blob/89674071102db76c27b2a2b5d53bfd3994e8b098/lean/README.md",
-    "sha256": "97e405be26feeec88d55c11ee8791787af8df18c6253b01e779026337037d915"
+    "sha256": "97e405be26feeec88d55c11ee8791787af8df18c6253b01e779026337037d915",
+    "display": "76"
   },
   {
     "id": "38",
@@ -1779,7 +1895,8 @@
     "commit": "0d88276c26d51603c66625e136a9bb5ec637a260",
     "source": "https://github.com/GhoulRabbit/secant-polygon-approximation/tree/0d88276c26d51603c66625e136a9bb5ec637a260",
     "lean": "https://github.com/GhoulRabbit/secant-polygon-approximation/blob/0d88276c26d51603c66625e136a9bb5ec637a260/lean/README.md",
-    "sha256": "52bfe17fa25ece81c9368a637bff2c4680a9dbb039a062869d801783c39a6520"
+    "sha256": "52bfe17fa25ece81c9368a637bff2c4680a9dbb039a062869d801783c39a6520",
+    "display": "38"
   },
   {
     "id": "F20",
@@ -1797,7 +1914,8 @@
     "commit": "98118c2ab208c3a9ab2129cf8364db9fb0a87f8e",
     "source": "https://github.com/GhoulRabbit/persistent-primary-credit/tree/98118c2ab208c3a9ab2129cf8364db9fb0a87f8e",
     "lean": null,
-    "sha256": "80df329f4a7ff6810cd014218fb6eea0e9f53c2d15a3f6e76700574a2266efb4"
+    "sha256": "80df329f4a7ff6810cd014218fb6eea0e9f53c2d15a3f6e76700574a2266efb4",
+    "display": "F20"
   },
   {
     "id": "F19",
@@ -1815,7 +1933,8 @@
     "commit": "7faaddff0126e1122ce8ae565c0049276be5ce89",
     "source": "https://github.com/GhoulRabbit/overnight-reallocation/tree/7faaddff0126e1122ce8ae565c0049276be5ce89",
     "lean": null,
-    "sha256": "4ee75e3fac9bc3318b992969bbcadfe9e9f0746b59a5e9dac43072a51512eb4d"
+    "sha256": "4ee75e3fac9bc3318b992969bbcadfe9e9f0746b59a5e9dac43072a51512eb4d",
+    "display": "F19"
   },
   {
     "id": "F18",
@@ -1833,7 +1952,8 @@
     "commit": "065c90ab0c5345811f437d416753c1f68f791f2a",
     "source": "https://github.com/GhoulRabbit/securities-lending-priority/tree/065c90ab0c5345811f437d416753c1f68f791f2a",
     "lean": null,
-    "sha256": "8e54c1fd3da08fa5928d7f181671a59cb52654ec7a6a9ecc1738c14badca63a6"
+    "sha256": "8e54c1fd3da08fa5928d7f181671a59cb52654ec7a6a9ecc1738c14badca63a6",
+    "display": "F18"
   },
   {
     "id": "91",
@@ -1851,7 +1971,8 @@
     "commit": "e17b4726bdb458de905e0fe2f70d5f64f8dda79d",
     "source": "https://github.com/GhoulRabbit/counting-representable-matroids/tree/e17b4726bdb458de905e0fe2f70d5f64f8dda79d",
     "lean": "https://github.com/GhoulRabbit/counting-representable-matroids/blob/e17b4726bdb458de905e0fe2f70d5f64f8dda79d/lean/README.md",
-    "sha256": "ebf589a4f9ed5526065ce8013f2709f5b2a6b4634e709cd5b4331989ec7d4f5d"
+    "sha256": "ebf589a4f9ed5526065ce8013f2709f5b2a6b4634e709cd5b4331989ec7d4f5d",
+    "display": "91"
   },
   {
     "id": "90",
@@ -1869,7 +1990,8 @@
     "commit": "932688fb11df2189246a4a79a4e09198dbe1fcdc",
     "source": "https://github.com/GhoulRabbit/balanced-quantum-entropy-lifts/tree/932688fb11df2189246a4a79a4e09198dbe1fcdc",
     "lean": "https://github.com/GhoulRabbit/balanced-quantum-entropy-lifts/blob/932688fb11df2189246a4a79a4e09198dbe1fcdc/lean/README.md",
-    "sha256": "7e385b5364765c307aac7a9a82827c78f1a20d54790e04b19476c14123c250f2"
+    "sha256": "7e385b5364765c307aac7a9a82827c78f1a20d54790e04b19476c14123c250f2",
+    "display": "90"
   },
   {
     "id": "89",
@@ -1887,7 +2009,8 @@
     "commit": "7ef3e879f5f36a82789b946c66945ee6fc0edd19",
     "source": "https://github.com/GhoulRabbit/genuinely-unextendible-tile-bases/tree/7ef3e879f5f36a82789b946c66945ee6fc0edd19",
     "lean": "https://github.com/GhoulRabbit/genuinely-unextendible-tile-bases/blob/7ef3e879f5f36a82789b946c66945ee6fc0edd19/lean/README.md",
-    "sha256": "8e5b83e530a1321d591ebbfc3bc4c1ca6f142659ee54d6f23975db6466f43f6d"
+    "sha256": "8e5b83e530a1321d591ebbfc3bc4c1ca6f142659ee54d6f23975db6466f43f6d",
+    "display": "89"
   },
   {
     "id": "88",
@@ -1905,7 +2028,8 @@
     "commit": "9f985cf987a60c602dddc1b8651b1475e66f0210",
     "source": "https://github.com/GhoulRabbit/rank-two-quantum-walks/tree/9f985cf987a60c602dddc1b8651b1475e66f0210",
     "lean": "https://github.com/GhoulRabbit/rank-two-quantum-walks/blob/9f985cf987a60c602dddc1b8651b1475e66f0210/README.md",
-    "sha256": "d53a4eb8a498a1a90e6a1491b045a2a7fa9f6ae3fc1d25f5bf033ec0dfa6f7f8"
+    "sha256": "d53a4eb8a498a1a90e6a1491b045a2a7fa9f6ae3fc1d25f5bf033ec0dfa6f7f8",
+    "display": "88"
   },
   {
     "id": "F17",
@@ -1923,7 +2047,8 @@
     "commit": "13eff531bb0bec322926d84a65cdcdb722434a58",
     "source": "https://github.com/GhoulRabbit/treasury-reopening-lockouts/tree/13eff531bb0bec322926d84a65cdcdb722434a58",
     "lean": null,
-    "sha256": "b4b75a989d28c8bb37836279f1f655c95e875c58ff576ac39ed4f0de833128bc"
+    "sha256": "b4b75a989d28c8bb37836279f1f655c95e875c58ff576ac39ed4f0de833128bc",
+    "display": "F17"
   },
   {
     "id": "F16",
@@ -1941,7 +2066,8 @@
     "commit": "8e83751ea584ec6f852200d9d62f14c06f3e1b99",
     "source": "https://github.com/GhoulRabbit/mortgage-vintage-selection/tree/8e83751ea584ec6f852200d9d62f14c06f3e1b99",
     "lean": null,
-    "sha256": "48779cdaa898264761e0f569273d71b2b0f3707282f59081b8af1da22494cb48"
+    "sha256": "48779cdaa898264761e0f569273d71b2b0f3707282f59081b8af1da22494cb48",
+    "display": "F16"
   },
   {
     "id": "F15",
@@ -1959,7 +2085,8 @@
     "commit": "14b3c26a74f50982477e4d7e3b96658ac03d156a",
     "source": "https://github.com/GhoulRabbit/treasury-strips-turnover/tree/14b3c26a74f50982477e4d7e3b96658ac03d156a",
     "lean": null,
-    "sha256": "26c4e15b198b38a40e3f754fd0e1c4ce37733b6c7bd1b4b00bd58a72268580af"
+    "sha256": "26c4e15b198b38a40e3f754fd0e1c4ce37733b6c7bd1b4b00bd58a72268580af",
+    "display": "F15"
   },
   {
     "id": "86",
@@ -1977,7 +2104,8 @@
     "commit": "592dcad800c7d0ba58fefb619da6f1d8b10716bc",
     "source": "https://github.com/GhoulRabbit/schmidt-ordering-one-bit/tree/592dcad800c7d0ba58fefb619da6f1d8b10716bc",
     "lean": "https://github.com/GhoulRabbit/schmidt-ordering-one-bit/blob/592dcad800c7d0ba58fefb619da6f1d8b10716bc/lean/README.md",
-    "sha256": "880849954a5f4aad2ffb5aa04a262b4011cc8579271bd92348bc16f237d482ad"
+    "sha256": "880849954a5f4aad2ffb5aa04a262b4011cc8579271bd92348bc16f237d482ad",
+    "display": "86"
   },
   {
     "id": "85",
@@ -1995,7 +2123,8 @@
     "commit": "1ab353b8d39fc35e27b6a8d73d2d4aae59e5e1ca",
     "source": "https://github.com/GhoulRabbit/yang-pairing-fixed-order/tree/1ab353b8d39fc35e27b6a8d73d2d4aae59e5e1ca",
     "lean": "https://github.com/GhoulRabbit/yang-pairing-fixed-order/blob/1ab353b8d39fc35e27b6a8d73d2d4aae59e5e1ca/README.md",
-    "sha256": "47b5629ecc8d32fdcda962c83add16ac5e852a41ab04992e2479aecfc48fba89"
+    "sha256": "47b5629ecc8d32fdcda962c83add16ac5e852a41ab04992e2479aecfc48fba89",
+    "display": "85"
   },
   {
     "id": "84",
@@ -2013,7 +2142,8 @@
     "commit": "2388c95095a6b09f942d5648fa351491533f6113",
     "source": "https://github.com/GhoulRabbit/wigner-husimi-local/tree/2388c95095a6b09f942d5648fa351491533f6113",
     "lean": "https://github.com/GhoulRabbit/wigner-husimi-local/blob/2388c95095a6b09f942d5648fa351491533f6113/lean/README.md",
-    "sha256": "84ac8698b39958cb3d5506fdc955fb93201f1194318599ea97a3be2dd7c8e4cf"
+    "sha256": "84ac8698b39958cb3d5506fdc955fb93201f1194318599ea97a3be2dd7c8e4cf",
+    "display": "84"
   },
   {
     "id": "83",
@@ -2031,7 +2161,8 @@
     "commit": "6fdc81959bc2da32ee71fdeaf1cac22fbaae9fc9",
     "source": "https://github.com/GhoulRabbit/minimal-action-centralizers/tree/6fdc81959bc2da32ee71fdeaf1cac22fbaae9fc9",
     "lean": "https://github.com/GhoulRabbit/minimal-action-centralizers/blob/6fdc81959bc2da32ee71fdeaf1cac22fbaae9fc9/lean/README.md",
-    "sha256": "d522e23d468b76394261871b70496d4ae0596a74a6a12c9efb541912bb666bb9"
+    "sha256": "d522e23d468b76394261871b70496d4ae0596a74a6a12c9efb541912bb666bb9",
+    "display": "83"
   },
   {
     "id": "74",
@@ -2049,7 +2180,8 @@
     "commit": "65216130a0c04e816327a94b0f8459c042c9611f",
     "source": "https://github.com/GhoulRabbit/quantum-erasure-hypercontractivity/tree/65216130a0c04e816327a94b0f8459c042c9611f",
     "lean": "https://github.com/GhoulRabbit/quantum-erasure-hypercontractivity/blob/65216130a0c04e816327a94b0f8459c042c9611f/lean/README.md",
-    "sha256": "a8144c726075f33ba1e3092494f4015c8dc5727cdb0549b3f62531affb4739b4"
+    "sha256": "a8144c726075f33ba1e3092494f4015c8dc5727cdb0549b3f62531affb4739b4",
+    "display": "74"
   },
   {
     "id": "69",
@@ -2067,7 +2199,8 @@
     "commit": "e2df6708824bfe28f92a2930139371f4d48067ff",
     "source": "https://github.com/GhoulRabbit/separated-quantum-depolarization/tree/e2df6708824bfe28f92a2930139371f4d48067ff",
     "lean": "https://github.com/GhoulRabbit/separated-quantum-depolarization/blob/e2df6708824bfe28f92a2930139371f4d48067ff/lean/README.md",
-    "sha256": "5905645b7598eb10e522c2ca42cfaebdff7883355a069af75ad344b75ffebed3"
+    "sha256": "5905645b7598eb10e522c2ca42cfaebdff7883355a069af75ad344b75ffebed3",
+    "display": "69"
   },
   {
     "id": "F14",
@@ -2085,7 +2218,8 @@
     "commit": "34635ca158be55eb08a5c7f57ceb978a2ac6881f",
     "source": "https://github.com/GhoulRabbit/leveraged-funds-common-path/tree/34635ca158be55eb08a5c7f57ceb978a2ac6881f",
     "lean": null,
-    "sha256": "2f749a3b2a1948e17e6476ade1bcdf878fa6197868bb046ea6b6b408a91bec69"
+    "sha256": "2f749a3b2a1948e17e6476ade1bcdf878fa6197868bb046ea6b6b408a91bec69",
+    "display": "F14"
   },
   {
     "id": "F13",
@@ -2103,7 +2237,8 @@
     "commit": "da57c613d361bc7baf4516359df643ca6760d905",
     "source": "https://github.com/GhoulRabbit/btfp-reset-bounds/tree/da57c613d361bc7baf4516359df643ca6760d905",
     "lean": null,
-    "sha256": "cadf9cd3538700fc728a3895a5a0287739a089d187043eba8cafda6a599f2745"
+    "sha256": "cadf9cd3538700fc728a3895a5a0287739a089d187043eba8cafda6a599f2745",
+    "display": "F13"
   },
   {
     "id": "F12",
@@ -2121,7 +2256,8 @@
     "commit": "1f39bf893da5db80dbef7e7e2658ece6c0ede03e",
     "source": "https://github.com/GhoulRabbit/loaned-votes-scale/tree/1f39bf893da5db80dbef7e7e2658ece6c0ede03e",
     "lean": null,
-    "sha256": "443ff7bc08149cc25d8ce008375a978ff836aa79af46e0a7c3539b0edc84dd47"
+    "sha256": "443ff7bc08149cc25d8ce008375a978ff836aa79af46e0a7c3539b0edc84dd47",
+    "display": "F12"
   },
   {
     "id": "F10",
@@ -2139,7 +2275,8 @@
     "commit": "45fd0647fc9eea487aba21f5b47ce1038ab8bb34",
     "source": "https://github.com/GhoulRabbit/treasury-buyback-convexity/tree/45fd0647fc9eea487aba21f5b47ce1038ab8bb34",
     "lean": null,
-    "sha256": "f90678d8f565f852a7a84b1bd52e29603277df6f14274b6ced8cd4f66b618c05"
+    "sha256": "f90678d8f565f852a7a84b1bd52e29603277df6f14274b6ced8cd4f66b618c05",
+    "display": "F10"
   },
   {
     "id": "82",
@@ -2157,7 +2294,8 @@
     "commit": "4efc8b57e00b6a3b4b9610987a4267591b1f8cd7",
     "source": "https://github.com/GhoulRabbit/local-hypercontractivity/tree/4efc8b57e00b6a3b4b9610987a4267591b1f8cd7",
     "lean": "https://github.com/GhoulRabbit/local-hypercontractivity/blob/4efc8b57e00b6a3b4b9610987a4267591b1f8cd7/lean/README.md",
-    "sha256": "2e466b7bc39ae034fae013b94a791ad8e6eae0690ca4a7c3f01d371f8861f3a6"
+    "sha256": "2e466b7bc39ae034fae013b94a791ad8e6eae0690ca4a7c3f01d371f8861f3a6",
+    "display": "82"
   },
   {
     "id": "81",
@@ -2175,7 +2313,8 @@
     "commit": "f633613647f4fbdd2919889d2e53567d4754b295",
     "source": "https://github.com/GhoulRabbit/finite-quotient-degrees/tree/f633613647f4fbdd2919889d2e53567d4754b295",
     "lean": "https://github.com/GhoulRabbit/finite-quotient-degrees/blob/f633613647f4fbdd2919889d2e53567d4754b295/lean/README.md",
-    "sha256": "7256e4aa180ec8189f2759aacd24d043b94a9a041af9e9ade3e161b453503e4e"
+    "sha256": "7256e4aa180ec8189f2759aacd24d043b94a9a041af9e9ade3e161b453503e4e",
+    "display": "81"
   },
   {
     "id": "80",
@@ -2193,7 +2332,8 @@
     "commit": "8f6b76054cbfa02d2d24212085d41a90b28ca7c1",
     "source": "https://github.com/GhoulRabbit/finite-generation-rooted-trees/tree/8f6b76054cbfa02d2d24212085d41a90b28ca7c1",
     "lean": "https://github.com/GhoulRabbit/finite-generation-rooted-trees/blob/8f6b76054cbfa02d2d24212085d41a90b28ca7c1/lean/README.md",
-    "sha256": "638fed54e0b4c74b8ec2bf0ceb8ecc3346bd888b3ab9a0feb45fe5f282b03ef7"
+    "sha256": "638fed54e0b4c74b8ec2bf0ceb8ecc3346bd888b3ab9a0feb45fe5f282b03ef7",
+    "display": "80"
   },
   {
     "id": "79",
@@ -2211,7 +2351,8 @@
     "commit": "0ffe55b813719ac6c7a2f087581d72c90238053e",
     "source": "https://github.com/GhoulRabbit/random-pairs-rooted-trees/tree/0ffe55b813719ac6c7a2f087581d72c90238053e",
     "lean": "https://github.com/GhoulRabbit/random-pairs-rooted-trees/blob/0ffe55b813719ac6c7a2f087581d72c90238053e/lean/README.md",
-    "sha256": "99629f774af16f016f8a949709f189db712d6e948320088a659f475de4887a78"
+    "sha256": "99629f774af16f016f8a949709f189db712d6e948320088a659f475de4887a78",
+    "display": "79"
   },
   {
     "id": "78",
@@ -2229,7 +2370,8 @@
     "commit": "9677ba92f1f3e8f2d75f105057b5ad4f93efd9ff",
     "source": "https://github.com/GhoulRabbit/ceer-diagonal-degrees/tree/9677ba92f1f3e8f2d75f105057b5ad4f93efd9ff",
     "lean": "https://github.com/GhoulRabbit/ceer-diagonal-degrees/blob/9677ba92f1f3e8f2d75f105057b5ad4f93efd9ff/lean/README.md",
-    "sha256": "0555f926ef6d42715d29e937488d21483d6af7cec37abbf2667858a6d3e23712"
+    "sha256": "0555f926ef6d42715d29e937488d21483d6af7cec37abbf2667858a6d3e23712",
+    "display": "78"
   },
   {
     "id": "77",
@@ -2247,7 +2389,8 @@
     "commit": "778346a5e8051bf39f35c44b35e991de0148ab1d",
     "source": "https://github.com/GhoulRabbit/markov-ring-spectral-edges/tree/778346a5e8051bf39f35c44b35e991de0148ab1d",
     "lean": null,
-    "sha256": "4386c4fe84e664844bf2d6257ccd15d390ca0d1bcf80a1c9d3f75a069941f75d"
+    "sha256": "4386c4fe84e664844bf2d6257ccd15d390ca0d1bcf80a1c9d3f75a069941f75d",
+    "display": "77"
   },
   {
     "id": "73",
@@ -2265,7 +2408,8 @@
     "commit": "e76a6399f318915245bd47c7bfe1a38417da5b87",
     "source": "https://github.com/GhoulRabbit/regular-arcs-curvature-zero-sets/tree/e76a6399f318915245bd47c7bfe1a38417da5b87",
     "lean": "https://github.com/GhoulRabbit/regular-arcs-curvature-zero-sets/blob/e76a6399f318915245bd47c7bfe1a38417da5b87/lean/README.md",
-    "sha256": "64af65725fb8d5bdf5e10ac2a7a7ba0a36be94e3fd787f59d4fe07b7aba70f42"
+    "sha256": "64af65725fb8d5bdf5e10ac2a7a7ba0a36be94e3fd787f59d4fe07b7aba70f42",
+    "display": "73"
   },
   {
     "id": "72",
@@ -2283,7 +2427,8 @@
     "commit": "4ff80ec1f4eacab65525f17f5d462feca28a5fb1",
     "source": "https://github.com/GhoulRabbit/borel-pseudointersections/tree/4ff80ec1f4eacab65525f17f5d462feca28a5fb1",
     "lean": "https://github.com/GhoulRabbit/borel-pseudointersections/blob/4ff80ec1f4eacab65525f17f5d462feca28a5fb1/lean/README.md",
-    "sha256": "619e13c08f4c8729242fc230dc46d6d7738f9f4fd1c158e059307d2d2ce31c46"
+    "sha256": "619e13c08f4c8729242fc230dc46d6d7738f9f4fd1c158e059307d2d2ce31c46",
+    "display": "72"
   },
   {
     "id": "61",
@@ -2301,7 +2446,8 @@
     "commit": "4327db9ddc41cdd5b4f2ec42e14c25de732d1647",
     "source": "https://github.com/GhoulRabbit/curvature-zero-embedding/tree/4327db9ddc41cdd5b4f2ec42e14c25de732d1647",
     "lean": "https://github.com/GhoulRabbit/curvature-zero-embedding/blob/4327db9ddc41cdd5b4f2ec42e14c25de732d1647/lean/README.md",
-    "sha256": "54b4ab7ae1a6b89501e0547e86cfb6d1235a12eade1c2bc88d9fd54a716ec792"
+    "sha256": "54b4ab7ae1a6b89501e0547e86cfb6d1235a12eade1c2bc88d9fd54a716ec792",
+    "display": "61"
   },
   {
     "id": "F9",
@@ -2319,7 +2465,8 @@
     "commit": "d102cd44e767e7e5ef4b4859a94412d60ff8394d",
     "source": "https://github.com/GhoulRabbit/pension-credit-cash-requirements/tree/d102cd44e767e7e5ef4b4859a94412d60ff8394d",
     "lean": null,
-    "sha256": "a8fcbdfb768faef8c1be289e20de4f6a77b2a195d5dbb866dbe790e1d37f4168"
+    "sha256": "a8fcbdfb768faef8c1be289e20de4f6a77b2a195d5dbb866dbe790e1d37f4168",
+    "display": "F9"
   },
   {
     "id": "F8",
@@ -2337,7 +2484,8 @@
     "commit": "c2563348f41520b77ce211d2a401bf0690d54b1e",
     "source": "https://github.com/GhoulRabbit/first-republic-interest-premium/tree/c2563348f41520b77ce211d2a401bf0690d54b1e",
     "lean": null,
-    "sha256": "f13f462e65b9602416ed9a0f4870e4c151d7e97fa11f33af41aa64821847f455"
+    "sha256": "f13f462e65b9602416ed9a0f4870e4c151d7e97fa11f33af41aa64821847f455",
+    "display": "F8"
   },
   {
     "id": "F7",
@@ -2355,7 +2503,8 @@
     "commit": "71b2febb0c4efbede005f5a23330b4cb3e59cfbf",
     "source": "https://github.com/GhoulRabbit/calendar-spread-concentration/tree/71b2febb0c4efbede005f5a23330b4cb3e59cfbf",
     "lean": null,
-    "sha256": "f88d020b38d3f26ec985f94d8aa7e8e20c78a8cd29a31a118f6f3da3911528b7"
+    "sha256": "f88d020b38d3f26ec985f94d8aa7e8e20c78a8cd29a31a118f6f3da3911528b7",
+    "display": "F7"
   },
   {
     "id": "71",
@@ -2373,7 +2522,8 @@
     "commit": "a9140fc1ae9257a11e38a7be721e68edcc5774bd",
     "source": "https://github.com/GhoulRabbit/projective-borel-reducibility/tree/a9140fc1ae9257a11e38a7be721e68edcc5774bd",
     "lean": null,
-    "sha256": "3ecb8987861fdba442840fbae7c8df0fc6d5dce1ee76f7f5dd57537b8e2f0326"
+    "sha256": "3ecb8987861fdba442840fbae7c8df0fc6d5dce1ee76f7f5dd57537b8e2f0326",
+    "display": "71"
   },
   {
     "id": "70",
@@ -2391,7 +2541,8 @@
     "commit": "c513656d59b4422fcc6b45f1aac24fd88bf974ba",
     "source": "https://github.com/GhoulRabbit/minimal-conjugacy-fixed-compactum/tree/c513656d59b4422fcc6b45f1aac24fd88bf974ba",
     "lean": null,
-    "sha256": "ca051ce82b6fc353653c1d5b1d4f4a37538772562f6cede746cdc75d30c55c71"
+    "sha256": "ca051ce82b6fc353653c1d5b1d4f4a37538772562f6cede746cdc75d30c55c71",
+    "display": "70"
   },
   {
     "id": "68",
@@ -2409,7 +2560,8 @@
     "commit": "bac479e26552ea0b784cf393cc0bfdc2c0570eb6",
     "source": "https://github.com/GhoulRabbit/fixed-field-bases/tree/bac479e26552ea0b784cf393cc0bfdc2c0570eb6",
     "lean": "https://github.com/GhoulRabbit/fixed-field-bases/blob/bac479e26552ea0b784cf393cc0bfdc2c0570eb6/lean/README.md",
-    "sha256": "2c48479fd2de7b48043c5199f3d2960c3eb1e385ecd7270ff632802660f1ad05"
+    "sha256": "2c48479fd2de7b48043c5199f3d2960c3eb1e385ecd7270ff632802660f1ad05",
+    "display": "68"
   },
   {
     "id": "67",
@@ -2427,7 +2579,8 @@
     "commit": "d988b4e4c416ae6454fc0bca7ba12dc04aa1c3ad",
     "source": "https://github.com/GhoulRabbit/finite-rank-borel-gap/tree/d988b4e4c416ae6454fc0bca7ba12dc04aa1c3ad",
     "lean": "https://github.com/GhoulRabbit/finite-rank-borel-gap/blob/d988b4e4c416ae6454fc0bca7ba12dc04aa1c3ad/lean/README.md",
-    "sha256": "b40c05e772294a3089884e3db42c069ffe8f55fc4de4b32caa7bdb6250fc466f"
+    "sha256": "b40c05e772294a3089884e3db42c069ffe8f55fc4de4b32caa7bdb6250fc466f",
+    "display": "67"
   },
   {
     "id": "66",
@@ -2445,7 +2598,8 @@
     "commit": "3c4623bbd2112ca127f77a7acdb9feb2aec5cf7c",
     "source": "https://github.com/GhoulRabbit/ultralaver-subalgebras/tree/3c4623bbd2112ca127f77a7acdb9feb2aec5cf7c",
     "lean": "https://github.com/GhoulRabbit/ultralaver-subalgebras/blob/3c4623bbd2112ca127f77a7acdb9feb2aec5cf7c/lean/README.md",
-    "sha256": "a9253355daf88337c30c0be906b55e6077fdd4af60b81ef9081c4f20fc38c572"
+    "sha256": "a9253355daf88337c30c0be906b55e6077fdd4af60b81ef9081c4f20fc38c572",
+    "display": "66"
   },
   {
     "id": "65",
@@ -2463,7 +2617,8 @@
     "commit": "5d4eca0999f208f49ad5c97c152ae97205a601da",
     "source": "https://github.com/GhoulRabbit/sjt-lr-separation/tree/5d4eca0999f208f49ad5c97c152ae97205a601da",
     "lean": "https://github.com/GhoulRabbit/sjt-lr-separation/blob/5d4eca0999f208f49ad5c97c152ae97205a601da/lean/README.md",
-    "sha256": "9538390b1330effdef429d530075555ef630986d0321f838ab829783f7115d59"
+    "sha256": "9538390b1330effdef429d530075555ef630986d0321f838ab829783f7115d59",
+    "display": "65"
   },
   {
     "id": "F6",
@@ -2481,7 +2636,8 @@
     "commit": "c0d5d3a5119565bddf44328c4e3336dfe9ef737b",
     "source": "https://github.com/GhoulRabbit/slow-fills-rule-605/tree/c0d5d3a5119565bddf44328c4e3336dfe9ef737b",
     "lean": null,
-    "sha256": "82fb966ebf92dccfdfc0a703a8e2d355d7ad293cf14def82f1c9eaf52264d577"
+    "sha256": "82fb966ebf92dccfdfc0a703a8e2d355d7ad293cf14def82f1c9eaf52264d577",
+    "display": "F6"
   },
   {
     "id": "F5",
@@ -2499,7 +2655,8 @@
     "commit": "65d222cfd5ad33e0a64873e2e367997bce69af5b",
     "source": "https://github.com/GhoulRabbit/fractional-reversals/tree/65d222cfd5ad33e0a64873e2e367997bce69af5b",
     "lean": null,
-    "sha256": "00bae409a922cd724ae7fbffe6e6f4e17816d6b285cb6908c9b1cabb48fd4372"
+    "sha256": "00bae409a922cd724ae7fbffe6e6f4e17816d6b285cb6908c9b1cabb48fd4372",
+    "display": "F5"
   },
   {
     "id": "64",
@@ -2517,7 +2674,8 @@
     "commit": "eaf978546a3375e1d82a61d2e2ad9873da9a3cf8",
     "source": "https://github.com/GhoulRabbit/lr-random-intervals/tree/eaf978546a3375e1d82a61d2e2ad9873da9a3cf8",
     "lean": null,
-    "sha256": "b88243a6f349dc7aa1c586314e2d5159526a8724483fb10037a677a5b3685f9b"
+    "sha256": "b88243a6f349dc7aa1c586314e2d5159526a8724483fb10037a677a5b3685f9b",
+    "display": "64"
   },
   {
     "id": "63",
@@ -2535,7 +2693,8 @@
     "commit": "c3f722f20a3472429b5a0c97f0e459a915d8a10e",
     "source": "https://github.com/GhoulRabbit/complexity-preserving-bases/tree/c3f722f20a3472429b5a0c97f0e459a915d8a10e",
     "lean": null,
-    "sha256": "78d537407fe5537763b2978f43fec749d078b257ceebbaee62bcf3f0ebf09d58"
+    "sha256": "78d537407fe5537763b2978f43fec749d078b257ceebbaee62bcf3f0ebf09d58",
+    "display": "63"
   },
   {
     "id": "62",
@@ -2553,7 +2712,8 @@
     "commit": "47baadf601c96b492776371abb581c1578964dce",
     "source": "https://github.com/GhoulRabbit/quantifier-pattern-decision/tree/47baadf601c96b492776371abb581c1578964dce",
     "lean": null,
-    "sha256": "2543c8709e90087503d25a3e5b4bf63790d1b5c33dca93357b8a4371ec217569"
+    "sha256": "2543c8709e90087503d25a3e5b4bf63790d1b5c33dca93357b8a4371ec217569",
+    "display": "62"
   },
   {
     "id": "60",
@@ -2571,7 +2731,8 @@
     "commit": "b8630115c99f1a6ea603b035242b4ef7079fc8ee",
     "source": "https://github.com/GhoulRabbit/computing-on-lines/tree/b8630115c99f1a6ea603b035242b4ef7079fc8ee",
     "lean": null,
-    "sha256": "0bfc796821dc11b209b85e6b6b111a76c628208ab872b49c9973673dea18b79b"
+    "sha256": "0bfc796821dc11b209b85e6b6b111a76c628208ab872b49c9973673dea18b79b",
+    "display": "60"
   },
   {
     "id": "59",
@@ -2589,7 +2750,8 @@
     "commit": "67cdae76bbfcaa0cdcedf1bbe29092ccf57c5186",
     "source": "https://github.com/GhoulRabbit/borel-distinguishing-numbers/tree/67cdae76bbfcaa0cdcedf1bbe29092ccf57c5186",
     "lean": null,
-    "sha256": "1252082e465b37370806eaf633fa153ff21d4b07e5641ff5e5bb3f69766bdb33"
+    "sha256": "1252082e465b37370806eaf633fa153ff21d4b07e5641ff5e5bb3f69766bdb33",
+    "display": "59"
   },
   {
     "id": "F4",
@@ -2607,7 +2769,8 @@
     "commit": "dc9b2818e5ed0631b3b79474167874518e76d40f",
     "source": "https://github.com/GhoulRabbit/pivotal-redemption-orders/tree/dc9b2818e5ed0631b3b79474167874518e76d40f",
     "lean": null,
-    "sha256": "43dbb01f9b8634371b4dc17359b763585f3f1f3bebbd371a28bdba9d786f6991"
+    "sha256": "43dbb01f9b8634371b4dc17359b763585f3f1f3bebbd371a28bdba9d786f6991",
+    "display": "F4"
   },
   {
     "id": "F3",
@@ -2625,7 +2788,8 @@
     "commit": "ac388d162f0451787af19b249e8a181a53e87b4a",
     "source": "https://github.com/GhoulRabbit/sofr-clearing-routes/tree/ac388d162f0451787af19b249e8a181a53e87b4a",
     "lean": null,
-    "sha256": "f2b3326175592a2de9603d5756c9de105b63acaf510b3107e9fe08d3be2d9c13"
+    "sha256": "f2b3326175592a2de9603d5756c9de105b63acaf510b3107e9fe08d3be2d9c13",
+    "display": "F3"
   },
   {
     "id": "58",
@@ -2643,7 +2807,8 @@
     "commit": "bab9240a4b0c135fa8a041916bf4098872127762",
     "source": "https://github.com/GhoulRabbit/mixing-free-group-orbits/tree/bab9240a4b0c135fa8a041916bf4098872127762",
     "lean": "https://github.com/GhoulRabbit/mixing-free-group-orbits/blob/bab9240a4b0c135fa8a041916bf4098872127762/lean/README.md",
-    "sha256": "1b21d32344e3e2bd9e4754e3d2a68f697fb66b3fe4556f919e4f1298a1e1b6df"
+    "sha256": "1b21d32344e3e2bd9e4754e3d2a68f697fb66b3fe4556f919e4f1298a1e1b6df",
+    "display": "58"
   },
   {
     "id": "57",
@@ -2661,7 +2826,8 @@
     "commit": "7057264dba1084e7d7c9229ea66b70a897bd6b74",
     "source": "https://github.com/GhoulRabbit/co-hopfian-abelian-groups/tree/7057264dba1084e7d7c9229ea66b70a897bd6b74",
     "lean": "https://github.com/GhoulRabbit/co-hopfian-abelian-groups/blob/7057264dba1084e7d7c9229ea66b70a897bd6b74/lean/README.md",
-    "sha256": "bfe13c726146bd2a9008971a66cf0184d86240773b5c2d21d014b9cd1a4a0142"
+    "sha256": "bfe13c726146bd2a9008971a66cf0184d86240773b5c2d21d014b9cd1a4a0142",
+    "display": "57"
   },
   {
     "id": "56",
@@ -2679,7 +2845,8 @@
     "commit": "c822e80bde9069d82335837124c11a2e2b097a10",
     "source": "https://github.com/GhoulRabbit/two-generators-weakly-branch/tree/c822e80bde9069d82335837124c11a2e2b097a10",
     "lean": "https://github.com/GhoulRabbit/two-generators-weakly-branch/blob/c822e80bde9069d82335837124c11a2e2b097a10/lean/README.md",
-    "sha256": "2ed95d0333c76cf93b4879153e6a32ed1f1f1a16159fe1402e8108dfbd0e6430"
+    "sha256": "2ed95d0333c76cf93b4879153e6a32ed1f1f1a16159fe1402e8108dfbd0e6430",
+    "display": "56"
   },
   {
     "id": "55",
@@ -2697,7 +2864,8 @@
     "commit": "2869e8417ddc12f39bfc0027c5705a4e6f6064ce",
     "source": "https://github.com/GhoulRabbit/effective-scott-families/tree/2869e8417ddc12f39bfc0027c5705a4e6f6064ce",
     "lean": null,
-    "sha256": "d8ed3cf519aebcf4ceb6389a7fd705bad7f12a0626d6827bbb4d01dbead4ce9e"
+    "sha256": "d8ed3cf519aebcf4ceb6389a7fd705bad7f12a0626d6827bbb4d01dbead4ce9e",
+    "display": "55"
   },
   {
     "id": "54",
@@ -2715,7 +2883,8 @@
     "commit": "2005a5aebad016b01c4d5c9d3545dc8b5765d160",
     "source": "https://github.com/GhoulRabbit/quantum-entropy-short-time/tree/2005a5aebad016b01c4d5c9d3545dc8b5765d160",
     "lean": null,
-    "sha256": "cb242dcd115d4511ebd0a405237a9151c8bd2e98471e45811a4ef107bd956718"
+    "sha256": "cb242dcd115d4511ebd0a405237a9151c8bd2e98471e45811a4ef107bd956718",
+    "display": "54"
   },
   {
     "id": "53",
@@ -2733,7 +2902,8 @@
     "commit": "0a04512e270cb09235c6ead92b0ca5f11a6b7c58",
     "source": "https://github.com/GhoulRabbit/finite-type-stabilizer-abelianizations/tree/0a04512e270cb09235c6ead92b0ca5f11a6b7c58",
     "lean": "https://github.com/GhoulRabbit/finite-type-stabilizer-abelianizations/blob/0a04512e270cb09235c6ead92b0ca5f11a6b7c58/lean/README.md",
-    "sha256": "750f5ed2fc669772a8f6e5878524e6d3d737fc9c036f78de9020bf8ecb8d6fed"
+    "sha256": "750f5ed2fc669772a8f6e5878524e6d3d737fc9c036f78de9020bf8ecb8d6fed",
+    "display": "53"
   },
   {
     "id": "52",
@@ -2751,7 +2921,8 @@
     "commit": "d17ef85a39920cc19ef46e987b3e4a1471c635b1",
     "source": "https://github.com/GhoulRabbit/branch-groups-filtrations/tree/d17ef85a39920cc19ef46e987b3e4a1471c635b1",
     "lean": "https://github.com/GhoulRabbit/branch-groups-filtrations/blob/d17ef85a39920cc19ef46e987b3e4a1471c635b1/lean/README.md",
-    "sha256": "fb2a43ccb1d9a4b25100685dee166c535567cc517cd2005d64050b54abd4fc4e"
+    "sha256": "fb2a43ccb1d9a4b25100685dee166c535567cc517cd2005d64050b54abd4fc4e",
+    "display": "52"
   },
   {
     "id": "51",
@@ -2769,7 +2940,8 @@
     "commit": "99811de9410ddce83fa11820b13485a3522f834f",
     "source": "https://github.com/GhoulRabbit/generator-cost-hausdorff-spectrum/tree/99811de9410ddce83fa11820b13485a3522f834f",
     "lean": "https://github.com/GhoulRabbit/generator-cost-hausdorff-spectrum/blob/99811de9410ddce83fa11820b13485a3522f834f/lean/README.md",
-    "sha256": "fdbdca9261fbf38499e026054ca0a7dbc67942b17071cf7da9311d8c4e2f976b"
+    "sha256": "fdbdca9261fbf38499e026054ca0a7dbc67942b17071cf7da9311d8c4e2f976b",
+    "display": "51"
   },
   {
     "id": "F2",
@@ -2787,7 +2959,8 @@
     "commit": "1e65e9ad820188da152cde5b000d40cd0d0e6d2f",
     "source": "https://github.com/GhoulRabbit/anonymous-stress-exposures/tree/1e65e9ad820188da152cde5b000d40cd0d0e6d2f",
     "lean": null,
-    "sha256": "ef04494cd762c145479480d4a0f05a7918d4f77b56742f4f28a4353a7f1e9d42"
+    "sha256": "ef04494cd762c145479480d4a0f05a7918d4f77b56742f4f28a4353a7f1e9d42",
+    "display": "F2"
   },
   {
     "id": "F1",
@@ -2805,7 +2978,8 @@
     "commit": "7f11d2f94f320d1d9e925ec4fe353191064bcf28",
     "source": "https://github.com/GhoulRabbit/treasury-auction-depth/tree/7f11d2f94f320d1d9e925ec4fe353191064bcf28",
     "lean": null,
-    "sha256": "3c17d0c38dc3d8cb85842cdfb75e7185d6af988d6056a679f540b74fb96bdce0"
+    "sha256": "3c17d0c38dc3d8cb85842cdfb75e7185d6af988d6056a679f540b74fb96bdce0",
+    "display": "F1"
   },
   {
     "id": "50",
@@ -2823,7 +2997,8 @@
     "commit": "681b2efc1de3411c5c1f3106f21beb626108011c",
     "source": "https://github.com/GhoulRabbit/antisymmetric-product-overlap/tree/681b2efc1de3411c5c1f3106f21beb626108011c",
     "lean": null,
-    "sha256": "8626132e73bcbf4cc9351185233a88bbfe6ed9cf90d264ae2735f98a9bd2fdd1"
+    "sha256": "8626132e73bcbf4cc9351185233a88bbfe6ed9cf90d264ae2735f98a9bd2fdd1",
+    "display": "50"
   },
   {
     "id": "49",
@@ -2841,7 +3016,8 @@
     "commit": "11926e4023c8372f2ea8050692299d55c5aefd84",
     "source": "https://github.com/GhoulRabbit/isotropic-entanglement-cost/tree/11926e4023c8372f2ea8050692299d55c5aefd84",
     "lean": null,
-    "sha256": "d522d18b3838cb4f9ae0fd5b579a85f81f096b7ee1d735ab767cd135ce7cc087"
+    "sha256": "d522d18b3838cb4f9ae0fd5b579a85f81f096b7ee1d735ab767cd135ce7cc087",
+    "display": "49"
   },
   {
     "id": "48",
@@ -2859,7 +3035,8 @@
     "commit": "618d50d465d21ed44aeb1a38541a5c7a6ef07484",
     "source": "https://github.com/GhoulRabbit/hausdorff-profile-hierarchy/tree/618d50d465d21ed44aeb1a38541a5c7a6ef07484",
     "lean": null,
-    "sha256": "8fa85b83a7e29b152c076ade256897848eb01d2d7eb0a73f7c2752469add0191"
+    "sha256": "8fa85b83a7e29b152c076ade256897848eb01d2d7eb0a73f7c2752469add0191",
+    "display": "48"
   },
   {
     "id": "47",
@@ -2877,7 +3054,8 @@
     "commit": "aa501d46e5ba1194e11c1ebda313e248ff7c9f6c",
     "source": "https://github.com/GhoulRabbit/determinant-bell-pairings/tree/aa501d46e5ba1194e11c1ebda313e248ff7c9f6c",
     "lean": null,
-    "sha256": "a6d270848307306624a20ed6a63211f0a3503850b50dd31d9cbcce973c1c5bc8"
+    "sha256": "a6d270848307306624a20ed6a63211f0a3503850b50dd31d9cbcce973c1c5bc8",
+    "display": "47"
   },
   {
     "id": "46",
@@ -2895,7 +3073,8 @@
     "commit": "4866c6da34956da101c57a7312b748f000526d4f",
     "source": "https://github.com/GhoulRabbit/one-way-injections/tree/4866c6da34956da101c57a7312b748f000526d4f",
     "lean": "https://github.com/GhoulRabbit/one-way-injections/blob/4866c6da34956da101c57a7312b748f000526d4f/lean/README.md",
-    "sha256": "9d135832c4565a5ac16c859ee4c1b9f2b841beb9dc84c81600dc99e827c8b71a"
+    "sha256": "9d135832c4565a5ac16c859ee4c1b9f2b841beb9dc84c81600dc99e827c8b71a",
+    "display": "46"
   },
   {
     "id": "45",
@@ -2913,7 +3092,8 @@
     "commit": "f7c744f040b21324f84feff9d11af8fcaf6c29c7",
     "source": "https://github.com/GhoulRabbit/minimal-kakeya-subsets/tree/f7c744f040b21324f84feff9d11af8fcaf6c29c7",
     "lean": "https://github.com/GhoulRabbit/minimal-kakeya-subsets/blob/f7c744f040b21324f84feff9d11af8fcaf6c29c7/lean/README.md",
-    "sha256": "be0bc3551e82e4fc9a2c96034c2eba86cdf472c8c51ddee6109e7d2f4c221f2b"
+    "sha256": "be0bc3551e82e4fc9a2c96034c2eba86cdf472c8c51ddee6109e7d2f4c221f2b",
+    "display": "45"
   },
   {
     "id": "44",
@@ -2931,7 +3111,8 @@
     "commit": "7e6166a205d6e92b944103e697d7182c5b34c609",
     "source": "https://github.com/GhoulRabbit/davies-projection-independence/tree/7e6166a205d6e92b944103e697d7182c5b34c609",
     "lean": null,
-    "sha256": "7df5c6e755b9e988c3e32da7df5a48b8dc16c03f8a73b2b39cfd2b31089ab410"
+    "sha256": "7df5c6e755b9e988c3e32da7df5a48b8dc16c03f8a73b2b39cfd2b31089ab410",
+    "display": "44"
   },
   {
     "id": "43",
@@ -2949,7 +3130,8 @@
     "commit": "6e37470f32205dc3822c42550b8ba41c3797b37c",
     "source": "https://github.com/GhoulRabbit/borel-field-obstruction/tree/6e37470f32205dc3822c42550b8ba41c3797b37c",
     "lean": "https://github.com/GhoulRabbit/borel-field-obstruction/blob/6e37470f32205dc3822c42550b8ba41c3797b37c/lean/README.md",
-    "sha256": "539cca2e6f27febb16246566c97b5a094d7f51d93acc7f958c8451950425fc27"
+    "sha256": "539cca2e6f27febb16246566c97b5a094d7f51d93acc7f958c8451950425fc27",
+    "display": "43"
   },
   {
     "id": "42",
@@ -2967,7 +3149,8 @@
     "commit": "4c05f1912e354629429cde820d361625776ce552",
     "source": "https://github.com/GhoulRabbit/oligomorphic-outer-groups/tree/4c05f1912e354629429cde820d361625776ce552",
     "lean": null,
-    "sha256": "bd67a5d45eb35f6ba6ce10bb9d0d6267e0349555d0337c866be65af721364ebf"
+    "sha256": "bd67a5d45eb35f6ba6ce10bb9d0d6267e0349555d0337c866be65af721364ebf",
+    "display": "42"
   },
   {
     "id": "41",
@@ -2985,7 +3168,8 @@
     "commit": "ef0c27f47b0dc9cbfd74833f14e2d6c6d097f975",
     "source": "https://github.com/GhoulRabbit/sharp-wigner-entropy/tree/ef0c27f47b0dc9cbfd74833f14e2d6c6d097f975",
     "lean": null,
-    "sha256": "5b828937ee64bfb32d983cdc301ee7ee8e57e107dc5b57c57782516bc10326f1"
+    "sha256": "5b828937ee64bfb32d983cdc301ee7ee8e57e107dc5b57c57782516bc10326f1",
+    "display": "41"
   },
   {
     "id": "40",
@@ -3003,7 +3187,8 @@
     "commit": "c2b8cd0efac4fa6e5b0945fab277bd2fcfa7e653",
     "source": "https://github.com/GhoulRabbit/compatible-normal-series/tree/c2b8cd0efac4fa6e5b0945fab277bd2fcfa7e653",
     "lean": "https://github.com/GhoulRabbit/compatible-normal-series/blob/c2b8cd0efac4fa6e5b0945fab277bd2fcfa7e653/README.md",
-    "sha256": "f6a66b539c9cf6fcf1921882123499e97944706c710761c60e33dd01b885f445"
+    "sha256": "f6a66b539c9cf6fcf1921882123499e97944706c710761c60e33dd01b885f445",
+    "display": "40"
   },
   {
     "id": "39",
@@ -3021,7 +3206,8 @@
     "commit": "0e0a5bdbccb5de8f1a58897619b121120e691c7d",
     "source": "https://github.com/GhoulRabbit/optical-reflection-complexity/tree/0e0a5bdbccb5de8f1a58897619b121120e691c7d",
     "lean": null,
-    "sha256": "564e0a2db61f74154390963278b32ce1f70abe13ae65e9e2c5c30daca529631b"
+    "sha256": "564e0a2db61f74154390963278b32ce1f70abe13ae65e9e2c5c30daca529631b",
+    "display": "39"
   },
   {
     "id": "37",
@@ -3039,7 +3225,8 @@
     "commit": "b77a81a9213b0291669baac1fafd47321111caec",
     "source": "https://github.com/GhoulRabbit/transport-critical-selection/tree/b77a81a9213b0291669baac1fafd47321111caec",
     "lean": null,
-    "sha256": "dc12377517a0a7e7fc8203dcd701caf130399c61be5db31de08876cd0994c60a"
+    "sha256": "dc12377517a0a7e7fc8203dcd701caf130399c61be5db31de08876cd0994c60a",
+    "display": "37"
   },
   {
     "id": "36",
@@ -3057,7 +3244,8 @@
     "commit": "c7f6cc951491577667ad59405e963bfe96f91e9e",
     "source": "https://github.com/GhoulRabbit/q-wishart-symmetric-cones/tree/c7f6cc951491577667ad59405e963bfe96f91e9e",
     "lean": null,
-    "sha256": "78faea55a4f856d3e5c8c09a42d8c165ca921f1f1371afdd5986e0acadc2b4a0"
+    "sha256": "78faea55a4f856d3e5c8c09a42d8c165ca921f1f1371afdd5986e0acadc2b4a0",
+    "display": "36"
   },
   {
     "id": "35",
@@ -3075,7 +3263,8 @@
     "commit": "860141b7acafdffd30a7e2c7a272c5a09738ab84",
     "source": "https://github.com/GhoulRabbit/hermitian-measurement-phases/tree/860141b7acafdffd30a7e2c7a272c5a09738ab84",
     "lean": null,
-    "sha256": "e2c43433b2307a0922aaeaec150dee1ff1c0a1999def40a294eee34d965a6b68"
+    "sha256": "e2c43433b2307a0922aaeaec150dee1ff1c0a1999def40a294eee34d965a6b68",
+    "display": "35"
   },
   {
     "id": "34",
@@ -3093,7 +3282,8 @@
     "commit": "2ae8638a8d85ad773b5b96ad61cd0088f148a4a7",
     "source": "https://github.com/GhoulRabbit/zero-temperature-phase-mixtures/tree/2ae8638a8d85ad773b5b96ad61cd0088f148a4a7",
     "lean": null,
-    "sha256": "77dea679aa06438df7b148fad96e0b647e4c54718de127290ef643825453eb64"
+    "sha256": "77dea679aa06438df7b148fad96e0b647e4c54718de127290ef643825453eb64",
+    "display": "34"
   },
   {
     "id": "33",
@@ -3111,7 +3301,8 @@
     "commit": "ee9533f41c8c00c111956a09afc668de8a328a53",
     "source": "https://github.com/GhoulRabbit/finite-quotients-subgroup-spectrum/tree/ee9533f41c8c00c111956a09afc668de8a328a53",
     "lean": null,
-    "sha256": "b2703c9ebf103bbe11b0f9abea8b20f0b91e8a56d0cab066e343b8f33621d570"
+    "sha256": "b2703c9ebf103bbe11b0f9abea8b20f0b91e8a56d0cab066e343b8f33621d570",
+    "display": "33"
   },
   {
     "id": "32",
@@ -3129,7 +3320,8 @@
     "commit": "84df20783046d9deef232e017bab35f9728a071f",
     "source": "https://github.com/GhoulRabbit/helstrom-measurement-computability/tree/84df20783046d9deef232e017bab35f9728a071f",
     "lean": null,
-    "sha256": "daeddcda3fa2460c8ac280dba99eee72e1114c991b1148fb0eb5127f0a6aab5f"
+    "sha256": "daeddcda3fa2460c8ac280dba99eee72e1114c991b1148fb0eb5127f0a6aab5f",
+    "display": "32"
   },
   {
     "id": "31",
@@ -3147,7 +3339,8 @@
     "commit": "8e1a6cb2f133056ea345af1c94b7ab029a30d77c",
     "source": "https://github.com/GhoulRabbit/omega-stability-colored-successor/tree/8e1a6cb2f133056ea345af1c94b7ab029a30d77c",
     "lean": "https://github.com/GhoulRabbit/omega-stability-colored-successor/blob/8e1a6cb2f133056ea345af1c94b7ab029a30d77c/lean/README.md",
-    "sha256": "b9113eded7813ec9b0d4ecfdbd35db939aeb5441480f8014921379606e6fd9bc"
+    "sha256": "b9113eded7813ec9b0d4ecfdbd35db939aeb5441480f8014921379606e6fd9bc",
+    "display": "31"
   },
   {
     "id": "30",
@@ -3165,7 +3358,8 @@
     "commit": "ea6ccf47a9559a5467b6f11d63f32827c0676451",
     "source": "https://github.com/GhoulRabbit/parent-measurement-rigidity/tree/ea6ccf47a9559a5467b6f11d63f32827c0676451",
     "lean": null,
-    "sha256": "dc9ecbccb2fe85a93d22688502a2d15c3571a3dfaeb5340714241d07537fe158"
+    "sha256": "dc9ecbccb2fe85a93d22688502a2d15c3571a3dfaeb5340714241d07537fe158",
+    "display": "30"
   },
   {
     "id": "29",
@@ -3183,7 +3377,8 @@
     "commit": "621c6ff1b0fbc31a6e663bb462c6a17361b374f5",
     "source": "https://github.com/GhoulRabbit/eulerian-cycle-rank/tree/621c6ff1b0fbc31a6e663bb462c6a17361b374f5",
     "lean": "https://github.com/GhoulRabbit/eulerian-cycle-rank/blob/621c6ff1b0fbc31a6e663bb462c6a17361b374f5/lean/README.md",
-    "sha256": "65a41bd8f7567017f88d17176b1b81f170a50bda7d8d7f21c4a89ee9ddc4833b"
+    "sha256": "65a41bd8f7567017f88d17176b1b81f170a50bda7d8d7f21c4a89ee9ddc4833b",
+    "display": "29"
   },
   {
     "id": "28",
@@ -3201,7 +3396,8 @@
     "commit": "4a7f94ad1467e73fc1cf539d458ac053665b5b8d",
     "source": "https://github.com/GhoulRabbit/conditional-entropy-angle/tree/4a7f94ad1467e73fc1cf539d458ac053665b5b8d",
     "lean": null,
-    "sha256": "a25e9e9314c0ae14e642b1496355547fa8dfa4824de79edcb1926373196f2fc8"
+    "sha256": "a25e9e9314c0ae14e642b1496355547fa8dfa4824de79edcb1926373196f2fc8",
+    "display": "28"
   },
   {
     "id": "27",
@@ -3219,7 +3415,8 @@
     "commit": "b8b20ec9dd6afcdc7beda7832b4430cfaac88d67",
     "source": "https://github.com/GhoulRabbit/folded-quantum-transport/tree/b8b20ec9dd6afcdc7beda7832b4430cfaac88d67",
     "lean": null,
-    "sha256": "301cfa1eb8be281c5ce5bc6326247fb438e0908f0730c98fa9746fca69a766d2"
+    "sha256": "301cfa1eb8be281c5ce5bc6326247fb438e0908f0730c98fa9746fca69a766d2",
+    "display": "27"
   },
   {
     "id": "26",
@@ -3237,7 +3434,8 @@
     "commit": "e8c7faf1255130dd2ebd4f6350047b11bf9689fe",
     "source": "https://github.com/GhoulRabbit/fidelity-equality/tree/e8c7faf1255130dd2ebd4f6350047b11bf9689fe",
     "lean": null,
-    "sha256": "fc46115dceea911f89ffb10bdbb55b4d93565049da3b248b226146116f219360"
+    "sha256": "fc46115dceea911f89ffb10bdbb55b4d93565049da3b248b226146116f219360",
+    "display": "26"
   },
   {
     "id": "25",
@@ -3255,7 +3453,8 @@
     "commit": "38b2c20e6340bca38c37ae0d1e95083ec7d11eae",
     "source": "https://github.com/GhoulRabbit/quantum-angle-transport/tree/38b2c20e6340bca38c37ae0d1e95083ec7d11eae",
     "lean": null,
-    "sha256": "80b0926f59f7ce73fe73bd85ff228d3956aaa0440f96f23c21ac1659155449fe"
+    "sha256": "80b0926f59f7ce73fe73bd85ff228d3956aaa0440f96f23c21ac1659155449fe",
+    "display": "25"
   },
   {
     "id": "24",
@@ -3273,7 +3472,8 @@
     "commit": "c1b70cba722893928ce34debd695f28475e1bfa4",
     "source": "https://github.com/GhoulRabbit/gap-product-measurements/tree/c1b70cba722893928ce34debd695f28475e1bfa4",
     "lean": null,
-    "sha256": "44a6ba0ce2e86199d9eebce0190ef8c57bbe69284d28ba19bf3b91cbe3d97e5e"
+    "sha256": "44a6ba0ce2e86199d9eebce0190ef8c57bbe69284d28ba19bf3b91cbe3d97e5e",
+    "display": "24"
   },
   {
     "id": "23",
@@ -3291,7 +3491,8 @@
     "commit": "87a9bbeb9afb20375ed4b95c578bdaeb2776a694",
     "source": "https://github.com/GhoulRabbit/positive-dimensional-tree-choice/tree/87a9bbeb9afb20375ed4b95c578bdaeb2776a694",
     "lean": "https://github.com/GhoulRabbit/positive-dimensional-tree-choice/blob/87a9bbeb9afb20375ed4b95c578bdaeb2776a694/lean/README.md",
-    "sha256": "f1cbb2d611d8baac8a97fb349126d01ee1c2c2d8628634602637e6bcc71eac1f"
+    "sha256": "f1cbb2d611d8baac8a97fb349126d01ee1c2c2d8628634602637e6bcc71eac1f",
+    "display": "23"
   },
   {
     "id": "22",
@@ -3309,7 +3510,8 @@
     "commit": "2a866669c3cfc6913e235a0938e4d6fe1ac57b36",
     "source": "https://github.com/GhoulRabbit/matchings-rotation-factors/tree/2a866669c3cfc6913e235a0938e4d6fe1ac57b36",
     "lean": "https://github.com/GhoulRabbit/matchings-rotation-factors/blob/2a866669c3cfc6913e235a0938e4d6fe1ac57b36/lean/README.md",
-    "sha256": "aa029be1b884934af94b0d0cdc91bac454e0308213d311a5d768632d9258a8c0"
+    "sha256": "aa029be1b884934af94b0d0cdc91bac454e0308213d311a5d768632d9258a8c0",
+    "display": "22"
   },
   {
     "id": "21",
@@ -3327,7 +3529,8 @@
     "commit": "5cf9d9773314a910e06485c2468dd93b595a4d00",
     "source": "https://github.com/GhoulRabbit/borel-hahn-closures/tree/5cf9d9773314a910e06485c2468dd93b595a4d00",
     "lean": "https://github.com/GhoulRabbit/borel-hahn-closures/blob/5cf9d9773314a910e06485c2468dd93b595a4d00/lean/README.md",
-    "sha256": "bcb2516653105cbf37131ec7bb002823f6ae909e80c45c01b612c7ae7f1225c1"
+    "sha256": "bcb2516653105cbf37131ec7bb002823f6ae909e80c45c01b612c7ae7f1225c1",
+    "display": "21"
   },
   {
     "id": "20",
@@ -3345,7 +3548,8 @@
     "commit": "3064dcdc7009fa3447200c514e4b7082586cb3c5",
     "source": "https://github.com/GhoulRabbit/swap-fidelity-chernoff/tree/3064dcdc7009fa3447200c514e4b7082586cb3c5",
     "lean": null,
-    "sha256": "858d693a9a206c81ab3866b7ac16aa7b9eccb0e2c86438138355f9b642f5686e"
+    "sha256": "858d693a9a206c81ab3866b7ac16aa7b9eccb0e2c86438138355f9b642f5686e",
+    "display": "20"
   },
   {
     "id": "19",
@@ -3363,7 +3567,8 @@
     "commit": "05c2a22bf8af580726a7123fad99669c763d09f5",
     "source": "https://github.com/GhoulRabbit/regularly-varying-gauge-profiles/tree/05c2a22bf8af580726a7123fad99669c763d09f5",
     "lean": null,
-    "sha256": "a277baa9a8f3a9794b6b469babc63eccf3b9a0a2c5d9b7fb878ec316c30959fd"
+    "sha256": "a277baa9a8f3a9794b6b469babc63eccf3b9a0a2c5d9b7fb878ec316c30959fd",
+    "display": "19"
   },
   {
     "id": "18",
@@ -3381,7 +3586,8 @@
     "commit": "00531c859d822e1178f9aa3cd0a159a0a7393526",
     "source": "https://github.com/GhoulRabbit/nilpotent-group-quotients/tree/00531c859d822e1178f9aa3cd0a159a0a7393526",
     "lean": "https://github.com/GhoulRabbit/nilpotent-group-quotients/blob/00531c859d822e1178f9aa3cd0a159a0a7393526/lean/README.md",
-    "sha256": "566c55403e03819ce90d24f4067e2d0c7da5132e450c9f73af874d1fed8e5b99"
+    "sha256": "566c55403e03819ce90d24f4067e2d0c7da5132e450c9f73af874d1fed8e5b99",
+    "display": "18"
   },
   {
     "id": "17",
@@ -3399,7 +3605,8 @@
     "commit": "62a0bcedafa72c714fd9fd7f57a020a30b798256",
     "source": "https://github.com/GhoulRabbit/abelian-group-epimorphisms/tree/62a0bcedafa72c714fd9fd7f57a020a30b798256",
     "lean": "https://github.com/GhoulRabbit/abelian-group-epimorphisms/blob/62a0bcedafa72c714fd9fd7f57a020a30b798256/lean/README.md",
-    "sha256": "96e1fadd01a2e23383ec9e1499c20fc2afbb70d11146ecb0c9ddd5a9f64123ad"
+    "sha256": "96e1fadd01a2e23383ec9e1499c20fc2afbb70d11146ecb0c9ddd5a9f64123ad",
+    "display": "17"
   },
   {
     "id": "16",
@@ -3417,7 +3624,8 @@
     "commit": "68a44651f5fa2b33e8cb607928f44652672183fd",
     "source": "https://github.com/GhoulRabbit/profinite-integer-dimensions/tree/68a44651f5fa2b33e8cb607928f44652672183fd",
     "lean": "https://github.com/GhoulRabbit/profinite-integer-dimensions/blob/68a44651f5fa2b33e8cb607928f44652672183fd/lean/README.md",
-    "sha256": "d921021deb6bdef8260d3a075b24d9b0c9c1e02131907321323fc9056dd2a90b"
+    "sha256": "d921021deb6bdef8260d3a075b24d9b0c9c1e02131907321323fc9056dd2a90b",
+    "display": "16"
   },
   {
     "id": "15",
@@ -3435,7 +3643,8 @@
     "commit": "8b68d463004c343d6800c7a3edf3616ce11dd431",
     "source": "https://github.com/GhoulRabbit/profinite-satisfaction/tree/8b68d463004c343d6800c7a3edf3616ce11dd431",
     "lean": null,
-    "sha256": "b18f618007712dc15d0696e2721f88f28effb52d817b437fccc449e4ec0e74b4"
+    "sha256": "b18f618007712dc15d0696e2721f88f28effb52d817b437fccc449e4ec0e74b4",
+    "display": "15"
   },
   {
     "id": "14",
@@ -3453,7 +3662,8 @@
     "commit": "4d48a192c8b87e3e9875ba0775516028ef433525",
     "source": "https://github.com/GhoulRabbit/finite-range-diagonals/tree/4d48a192c8b87e3e9875ba0775516028ef433525",
     "lean": "https://github.com/GhoulRabbit/finite-range-diagonals/blob/4d48a192c8b87e3e9875ba0775516028ef433525/lean/README.md",
-    "sha256": "1ff68df96c0142e95fae23b66b9d8df1409423c7ae5fe6e91bd8c990d1159e91"
+    "sha256": "1ff68df96c0142e95fae23b66b9d8df1409423c7ae5fe6e91bd8c990d1159e91",
+    "display": "14"
   },
   {
     "id": "13",
@@ -3471,7 +3681,8 @@
     "commit": "813cf96a571f5794725ac606e85bdd718633cfab",
     "source": "https://github.com/GhoulRabbit/mixed-quantum-transport-tests/tree/813cf96a571f5794725ac606e85bdd718633cfab",
     "lean": "https://github.com/GhoulRabbit/mixed-quantum-transport-tests/blob/813cf96a571f5794725ac606e85bdd718633cfab/lean/README.md",
-    "sha256": "04b1be8225d00a02b167871a74253cb06feb3e9c7e582bcc0a12a45ce9ea409e"
+    "sha256": "04b1be8225d00a02b167871a74253cb06feb3e9c7e582bcc0a12a45ce9ea409e",
+    "display": "13"
   },
   {
     "id": "12",
@@ -3489,7 +3700,8 @@
     "commit": "9ce1ab67babc77d6465103d3d9a26409ac0dbe13",
     "source": "https://github.com/GhoulRabbit/coanalytic-tree-separators/tree/9ce1ab67babc77d6465103d3d9a26409ac0dbe13",
     "lean": "https://github.com/GhoulRabbit/coanalytic-tree-separators/blob/9ce1ab67babc77d6465103d3d9a26409ac0dbe13/lean/README.md",
-    "sha256": "235d70e7c66e66908fa7bbbd5ac64e0e8ccd8407718aed64c12335da62e14f9d"
+    "sha256": "235d70e7c66e66908fa7bbbd5ac64e0e8ccd8407718aed64c12335da62e14f9d",
+    "display": "12"
   },
   {
     "id": "11",
@@ -3507,7 +3719,8 @@
     "commit": "9fc0a25936d2df026ac1ed54d9a8f51f7aeebd10",
     "source": "https://github.com/GhoulRabbit/infinite-transport-cone/tree/9fc0a25936d2df026ac1ed54d9a8f51f7aeebd10",
     "lean": null,
-    "sha256": "d81ff1e99dd940c53943bf7844593e48badaf5a9bc1e5b73df3718764201e010"
+    "sha256": "d81ff1e99dd940c53943bf7844593e48badaf5a9bc1e5b73df3718764201e010",
+    "display": "11"
   },
   {
     "id": "10",
@@ -3525,7 +3738,8 @@
     "commit": "78b4ae0bb93a455df383bbcd8ea7f84a86f0bb2a",
     "source": "https://github.com/GhoulRabbit/ancilla-stable-transport/tree/78b4ae0bb93a455df383bbcd8ea7f84a86f0bb2a",
     "lean": "https://github.com/GhoulRabbit/ancilla-stable-transport/blob/78b4ae0bb93a455df383bbcd8ea7f84a86f0bb2a/lean/README.md",
-    "sha256": "5a0c3f1ec9e36938f688d28e42b7260446e02ef60f6b86f8dda4bca6743e41dc"
+    "sha256": "5a0c3f1ec9e36938f688d28e42b7260446e02ef60f6b86f8dda4bca6743e41dc",
+    "display": "10"
   },
   {
     "id": "9",
@@ -3543,7 +3757,8 @@
     "commit": "34b3d831c5cfad5cf47e89818af0a012fb959415",
     "source": "https://github.com/GhoulRabbit/bounded-directed-spheres/tree/34b3d831c5cfad5cf47e89818af0a012fb959415",
     "lean": "https://github.com/GhoulRabbit/bounded-directed-spheres/blob/34b3d831c5cfad5cf47e89818af0a012fb959415/lean/README.md",
-    "sha256": "92b8b24da70dc9f1522b9b053b77e46abdadb8e223a851836cd40aa5a17006a2"
+    "sha256": "92b8b24da70dc9f1522b9b053b77e46abdadb8e223a851836cd40aa5a17006a2",
+    "display": "9"
   },
   {
     "id": "8",
@@ -3561,7 +3776,8 @@
     "commit": "f5314808b45209d7ee20f30f59d5cd21e78d6083",
     "source": "https://github.com/GhoulRabbit/roots-measure-automorphisms/tree/f5314808b45209d7ee20f30f59d5cd21e78d6083",
     "lean": "https://github.com/GhoulRabbit/roots-measure-automorphisms/blob/f5314808b45209d7ee20f30f59d5cd21e78d6083/README.md",
-    "sha256": "a7605a86cd05d8e7b6a1f6f14ed848cf6b7d4c9c3780514685a2be373ae6be76"
+    "sha256": "a7605a86cd05d8e7b6a1f6f14ed848cf6b7d4c9c3780514685a2be373ae6be76",
+    "display": "8"
   },
   {
     "id": "7",
@@ -3579,7 +3795,8 @@
     "commit": "8d022d395efb7af0f7791a5b6de260efc4ba95c5",
     "source": "https://github.com/GhoulRabbit/spectral-cost-rank/tree/8d022d395efb7af0f7791a5b6de260efc4ba95c5",
     "lean": null,
-    "sha256": "371d05f1f951fc253d59e5986c0154679933966e0f352167b9ea852d76dd870c"
+    "sha256": "371d05f1f951fc253d59e5986c0154679933966e0f352167b9ea852d76dd870c",
+    "display": "7"
   },
   {
     "id": "6",
@@ -3597,7 +3814,8 @@
     "commit": "13e9418580dc4910563bdcd272e5a583bbd18c47",
     "source": "https://github.com/GhoulRabbit/cofinal-schnorr-tests/tree/13e9418580dc4910563bdcd272e5a583bbd18c47",
     "lean": "https://github.com/GhoulRabbit/cofinal-schnorr-tests/blob/13e9418580dc4910563bdcd272e5a583bbd18c47/lean/README.md",
-    "sha256": "374749fde9175ced343ec389dca32247300712f13b33f270cd78fffe28287aec"
+    "sha256": "374749fde9175ced343ec389dca32247300712f13b33f270cd78fffe28287aec",
+    "display": "6"
   },
   {
     "id": "5",
@@ -3615,7 +3833,8 @@
     "commit": "4390c4129b34529151c18728738bddb86ce3938e",
     "source": "https://github.com/GhoulRabbit/maximal-computable-towers/tree/4390c4129b34529151c18728738bddb86ce3938e",
     "lean": "https://github.com/GhoulRabbit/maximal-computable-towers/blob/4390c4129b34529151c18728738bddb86ce3938e/lean/README.md",
-    "sha256": "e3ffb289f82756564085b5200367b81bfe1951cb6f9818c47033c70fdee93e9e"
+    "sha256": "e3ffb289f82756564085b5200367b81bfe1951cb6f9818c47033c70fdee93e9e",
+    "display": "5"
   },
   {
     "id": "4",
@@ -3633,7 +3852,8 @@
     "commit": "ba07d5c5eddd07c9281deab0ce591c0488e4a060",
     "source": "https://github.com/GhoulRabbit/renyi-order-window/tree/ba07d5c5eddd07c9281deab0ce591c0488e4a060",
     "lean": "https://github.com/GhoulRabbit/renyi-order-window/blob/ba07d5c5eddd07c9281deab0ce591c0488e4a060/lean/README.md",
-    "sha256": "1d45ee5fa53bca223ed9f0420aadd1363dee84457d360b1da84e93c87eaac5ed"
+    "sha256": "1d45ee5fa53bca223ed9f0420aadd1363dee84457d360b1da84e93c87eaac5ed",
+    "display": "4"
   },
   {
     "id": "3",
@@ -3651,7 +3871,8 @@
     "commit": "e3e5d9602075c4b5d3316973cae0782f97919984",
     "source": "https://github.com/GhoulRabbit/computable-mad-tree/tree/e3e5d9602075c4b5d3316973cae0782f97919984",
     "lean": "https://github.com/GhoulRabbit/computable-mad-tree/blob/e3e5d9602075c4b5d3316973cae0782f97919984/lean/README.md",
-    "sha256": "1bba5ea7689e88c62254c75f94c8582d4c2fdf62d0ad213f19f6857c833be82c"
+    "sha256": "1bba5ea7689e88c62254c75f94c8582d4c2fdf62d0ad213f19f6857c833be82c",
+    "display": "3"
   },
   {
     "id": "2",
@@ -3669,7 +3890,8 @@
     "commit": "c1a6e0b72131073cde0bb7a4480727ce952ee5f9",
     "source": "https://github.com/GhoulRabbit/optical-roughness/tree/c1a6e0b72131073cde0bb7a4480727ce952ee5f9",
     "lean": "https://github.com/GhoulRabbit/optical-roughness/blob/c1a6e0b72131073cde0bb7a4480727ce952ee5f9/lean/README.md",
-    "sha256": "6aff0a876d4ad1123d1942402cc37a233857801f9ccd2b6bf2887f97f039cca0"
+    "sha256": "6aff0a876d4ad1123d1942402cc37a233857801f9ccd2b6bf2887f97f039cca0",
+    "display": "2"
   },
   {
     "id": "1",
@@ -3687,6 +3909,7 @@
     "commit": "d8e6ec6e076c200d02e0925abe9d85f39a550c3d",
     "source": "https://github.com/GhoulRabbit/conformal-embeddings-in-all-dimensions/tree/d8e6ec6e076c200d02e0925abe9d85f39a550c3d",
     "lean": "https://github.com/GhoulRabbit/conformal-embeddings-in-all-dimensions/blob/d8e6ec6e076c200d02e0925abe9d85f39a550c3d/README.md",
-    "sha256": "b493e78514797c4da6285c7489bc23503c40466acc9ba567263a90e7ff2c79a6"
+    "sha256": "b493e78514797c4da6285c7489bc23503c40466acc9ba567263a90e7ff2c79a6",
+    "display": "1"
   }
 ]

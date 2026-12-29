@@ -3384,7 +3384,14 @@
     "source": "https://github.com/GhoulRabbit/minimal-kakeya-subsets/tree/f7c744f040b21324f84feff9d11af8fcaf6c29c7",
     "lean": "https://github.com/GhoulRabbit/minimal-kakeya-subsets/blob/f7c744f040b21324f84feff9d11af8fcaf6c29c7/lean/README.md",
     "sha256": "be0bc3551e82e4fc9a2c96034c2eba86cdf472c8c51ddee6109e7d2f4c221f2b",
-    "display": "45"
+    "display": "45",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "d4c9085c923bf5a85c2f92023ed3a09d8d51e3e8",
+      "tagUrl": "https://github.com/GhoulRabbit/minimal-kakeya-subsets/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/minimal-kakeya-subsets/blob/d4c9085c923bf5a85c2f92023ed3a09d8d51e3e8/lean/README.md",
+      "paperCommit": "f7c744f040b21324f84feff9d11af8fcaf6c29c7"
+    }
   },
   {
     "id": "44",
@@ -3953,7 +3960,14 @@
     "source": "https://github.com/GhoulRabbit/abelian-group-epimorphisms/tree/62a0bcedafa72c714fd9fd7f57a020a30b798256",
     "lean": "https://github.com/GhoulRabbit/abelian-group-epimorphisms/blob/62a0bcedafa72c714fd9fd7f57a020a30b798256/lean/README.md",
     "sha256": "96e1fadd01a2e23383ec9e1499c20fc2afbb70d11146ecb0c9ddd5a9f64123ad",
-    "display": "17"
+    "display": "17",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "affa32f4edcda566410f4eee3bce91c276e2cabc",
+      "tagUrl": "https://github.com/GhoulRabbit/abelian-group-epimorphisms/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/abelian-group-epimorphisms/blob/affa32f4edcda566410f4eee3bce91c276e2cabc/lean/README.md",
+      "paperCommit": "62a0bcedafa72c714fd9fd7f57a020a30b798256"
+    }
   },
   {
     "id": "16",
@@ -4017,7 +4031,14 @@
     "source": "https://github.com/GhoulRabbit/finite-range-diagonals/tree/4d48a192c8b87e3e9875ba0775516028ef433525",
     "lean": "https://github.com/GhoulRabbit/finite-range-diagonals/blob/4d48a192c8b87e3e9875ba0775516028ef433525/lean/README.md",
     "sha256": "1ff68df96c0142e95fae23b66b9d8df1409423c7ae5fe6e91bd8c990d1159e91",
-    "display": "14"
+    "display": "14",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "845019d288e938aea9c4bd9a1cc353d04ec035c1",
+      "tagUrl": "https://github.com/GhoulRabbit/finite-range-diagonals/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/finite-range-diagonals/blob/845019d288e938aea9c4bd9a1cc353d04ec035c1/lean/README.md",
+      "paperCommit": "4d48a192c8b87e3e9875ba0775516028ef433525"
+    }
   },
   {
     "id": "13",
@@ -4036,7 +4057,14 @@
     "source": "https://github.com/GhoulRabbit/mixed-quantum-transport-tests/tree/813cf96a571f5794725ac606e85bdd718633cfab",
     "lean": "https://github.com/GhoulRabbit/mixed-quantum-transport-tests/blob/813cf96a571f5794725ac606e85bdd718633cfab/lean/README.md",
     "sha256": "04b1be8225d00a02b167871a74253cb06feb3e9c7e582bcc0a12a45ce9ea409e",
-    "display": "13"
+    "display": "13",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "85b228a02f053947f2f954b2a1e8b4a52965a1cb",
+      "tagUrl": "https://github.com/GhoulRabbit/mixed-quantum-transport-tests/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/mixed-quantum-transport-tests/blob/85b228a02f053947f2f954b2a1e8b4a52965a1cb/lean/README.md",
+      "paperCommit": "813cf96a571f5794725ac606e85bdd718633cfab"
+    }
   },
   {
     "id": "12",
@@ -4301,7 +4329,14 @@
     "source": "https://github.com/GhoulRabbit/optical-roughness/tree/c1a6e0b72131073cde0bb7a4480727ce952ee5f9",
     "lean": "https://github.com/GhoulRabbit/optical-roughness/blob/c1a6e0b72131073cde0bb7a4480727ce952ee5f9/lean/README.md",
     "sha256": "6aff0a876d4ad1123d1942402cc37a233857801f9ccd2b6bf2887f97f039cca0",
-    "display": "2"
+    "display": "2",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "acca539a5dbb440a111f7692642038e33ff25db7",
+      "tagUrl": "https://github.com/GhoulRabbit/optical-roughness/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/optical-roughness/blob/acca539a5dbb440a111f7692642038e33ff25db7/lean/README.md",
+      "paperCommit": "c1a6e0b72131073cde0bb7a4480727ce952ee5f9"
+    }
   },
   {
     "id": "1",

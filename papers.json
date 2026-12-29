@@ -1,6 +1,25 @@
 [
   {
     "author": "Nie, Zirun",
+    "commit": "be4d926f4f8ecc5492f6eaf61c6b57449fc7e03b",
+    "date": "2026-12-29",
+    "id": "186",
+    "lean": null,
+    "pdf": "https://ghoulrabbit.github.io/finite-rational-orthogonality/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/finite-rational-orthogonality",
+    "revision": "2026-12-29",
+    "sha256": "1d6a61f35bb4d17f29cfea1231efd3571a0968ddb411d4a1cdfdb30845c1581f",
+    "source": "https://github.com/GhoulRabbit/finite-rational-orthogonality/tree/be4d926f4f8ecc5492f6eaf61c6b57449fc7e03b",
+    "subject": "geometry",
+    "summary": "For ℓ > 4k, finite sets of distinct rational k-planes in real ℓ-space recover both the measurable independence ratio and the almost everywhere measurable chromatic number. The transfer works for any system of rational linear conditions on XYᵀ.",
+    "title": "Finite orthogonality graphs and transfer for systems of bilinear equations",
+    "url": "https://ghoulrabbit.github.io/finite-rational-orthogonality/",
+    "version": "v1.0",
+    "zh": "有限正交图与双线性方程组的转移定理",
+    "display": "186"
+  },
+  {
+    "author": "Nie, Zirun",
     "commit": "0d258bae4b2abac0e96f21dea3a3a2d6c7911cea",
     "date": "2026-12-29",
     "id": "185",

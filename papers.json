@@ -1,5 +1,23 @@
 [
   {
+    "id": "176",
+    "title": "Prescribed algebraic codegree densities of single hypergraphs",
+    "zh": "单个禁图的指定代数共度图兰密度",
+    "subject": "geometry",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-29",
+    "revision": "2026-12-29",
+    "summary": "For every k ≥ 4, each real algebraic number in [0,1) is the codegree Turán density of a single finite k-uniform hypergraph. An exact transfer combines two finite forbidden families into one forbidden hypergraph.",
+    "url": "https://ghoulrabbit.github.io/algebraic-single-codegree-densities/",
+    "pdf": "https://ghoulrabbit.github.io/algebraic-single-codegree-densities/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/algebraic-single-codegree-densities",
+    "commit": "39f6ad2767a95fffb0e9bb5b18989882467a1e38",
+    "source": "https://github.com/GhoulRabbit/algebraic-single-codegree-densities/tree/39f6ad2767a95fffb0e9bb5b18989882467a1e38",
+    "lean": null,
+    "sha256": "99986f8e393d7982200a5df8482bf32c57b177f5bd18885ada7e6638c17eebfe"
+  },
+  {
     "id": "175",
     "title": "Prescribed algebraic numbers as degree Turán densities",
     "zh": "指定实代数数的最小度图兰密度",

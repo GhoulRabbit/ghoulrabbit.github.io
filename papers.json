@@ -701,6 +701,13 @@
     "lean": "https://github.com/GhoulRabbit/rational-single-codegree-turan/blob/0fd049012b7b2f8a2776d9beb24afab72129a81c/README.md",
     "sha256": "b2f278ae2df54907a078ef8f089c8721360cc1b67abf3f7f46352f80fbcaf71d",
     "display": "149",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "b34d3494699685c6ae1df6703bd3087f6546353e",
+      "tagUrl": "https://github.com/GhoulRabbit/rational-single-codegree-turan/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/rational-single-codegree-turan/blob/b34d3494699685c6ae1df6703bd3087f6546353e/lean/README.md",
+      "paperCommit": "0fd049012b7b2f8a2776d9beb24afab72129a81c"
+    },
     "merged": [
       {
         "id": "147",
@@ -1459,7 +1466,14 @@
     "source": "https://github.com/GhoulRabbit/relative-anti-sidorenko-trees/tree/db23f3e2c8de8885f4acca1b058cdc9d391be4d4",
     "lean": "https://github.com/GhoulRabbit/relative-anti-sidorenko-trees/blob/db23f3e2c8de8885f4acca1b058cdc9d391be4d4/README.md",
     "sha256": "38208fdc98556a1bf4d234ca870d43b3dc064ca79786dae8cdebcfcab0350300",
-    "display": "111"
+    "display": "111",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "46bf3d442becabbd2868dcb20456e9608f15e3f4",
+      "tagUrl": "https://github.com/GhoulRabbit/relative-anti-sidorenko-trees/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/relative-anti-sidorenko-trees/blob/46bf3d442becabbd2868dcb20456e9608f15e3f4/lean/README.md",
+      "paperCommit": "db23f3e2c8de8885f4acca1b058cdc9d391be4d4"
+    }
   },
   {
     "id": "110",
@@ -1998,7 +2012,14 @@
     "source": "https://github.com/GhoulRabbit/counting-representable-matroids/tree/e17b4726bdb458de905e0fe2f70d5f64f8dda79d",
     "lean": "https://github.com/GhoulRabbit/counting-representable-matroids/blob/e17b4726bdb458de905e0fe2f70d5f64f8dda79d/lean/README.md",
     "sha256": "ebf589a4f9ed5526065ce8013f2709f5b2a6b4634e709cd5b4331989ec7d4f5d",
-    "display": "91"
+    "display": "91",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "af641f11af1198b26fe47a560e25ef0a0ab5dd8e",
+      "tagUrl": "https://github.com/GhoulRabbit/counting-representable-matroids/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/counting-representable-matroids/blob/af641f11af1198b26fe47a560e25ef0a0ab5dd8e/lean/README.md",
+      "paperCommit": "e17b4726bdb458de905e0fe2f70d5f64f8dda79d"
+    }
   },
   {
     "id": "90",

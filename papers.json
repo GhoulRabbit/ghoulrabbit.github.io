@@ -1,6 +1,25 @@
 [
   {
     "author": "Nie, Zirun",
+    "commit": "761f385c2020cfb13ae57c50c0c6750430f15ce8",
+    "date": "2026-12-29",
+    "id": "185",
+    "lean": null,
+    "pdf": "https://ghoulrabbit.github.io/square-lattice-self-avoiding-walks/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/square-lattice-self-avoiding-walks",
+    "revision": "2026-12-29",
+    "sha256": "42dd6dd888ef169f4ff99789d1161868f38b52701a075a643c1b384fe822a306",
+    "source": "https://github.com/GhoulRabbit/square-lattice-self-avoiding-walks/tree/761f385c2020cfb13ae57c50c0c6750430f15ce8",
+    "subject": "analysis",
+    "summary": "For a uniform n-step self-avoiding walk on the square lattice the largest endpoint probability is at most n^(-1+o(1)). At prescribed diameter scale R the joint bound is R^(-2+o(1)), even with most increments revealed.",
+    "title": "Endpoint probabilities and critical weights for square-lattice self-avoiding walks",
+    "url": "https://ghoulrabbit.github.io/square-lattice-self-avoiding-walks/",
+    "version": "v1.0",
+    "zh": "方格自避游走的端点概率与临界权重",
+    "display": "185"
+  },
+  {
+    "author": "Nie, Zirun",
     "commit": "be4d926f4f8ecc5492f6eaf61c6b57449fc7e03b",
     "date": "2026-12-29",
     "id": "184",

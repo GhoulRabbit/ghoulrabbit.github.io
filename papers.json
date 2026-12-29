@@ -1837,7 +1837,14 @@
     "source": "https://github.com/GhoulRabbit/delayed-renyi-additivity/tree/aa43a0f96e5a1320532076e2e60203d7ccde6ed6",
     "lean": "https://github.com/GhoulRabbit/delayed-renyi-additivity/blob/aa43a0f96e5a1320532076e2e60203d7ccde6ed6/lean/README.md",
     "sha256": "19610eec9b216a01983d555889a8a77b9f5ad63e0a1361a0d2f9214e882393f2",
-    "display": "94"
+    "display": "94",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "d7706d6e599d2378071be6d7ec84eea90d7e9d91",
+      "tagUrl": "https://github.com/GhoulRabbit/delayed-renyi-additivity/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/delayed-renyi-additivity/blob/d7706d6e599d2378071be6d7ec84eea90d7e9d91/lean/README.md",
+      "paperCommit": "aa43a0f96e5a1320532076e2e60203d7ccde6ed6"
+    }
   },
   {
     "id": "93",
@@ -2529,7 +2536,14 @@
     "source": "https://github.com/GhoulRabbit/borel-pseudointersections/tree/4ff80ec1f4eacab65525f17f5d462feca28a5fb1",
     "lean": "https://github.com/GhoulRabbit/borel-pseudointersections/blob/4ff80ec1f4eacab65525f17f5d462feca28a5fb1/lean/README.md",
     "sha256": "619e13c08f4c8729242fc230dc46d6d7738f9f4fd1c158e059307d2d2ce31c46",
-    "display": "72"
+    "display": "72",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "dcb706e29eaa2e254706af5a8ccfcb08c930ee82",
+      "tagUrl": "https://github.com/GhoulRabbit/borel-pseudointersections/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/borel-pseudointersections/blob/dcb706e29eaa2e254706af5a8ccfcb08c930ee82/lean/README.md",
+      "paperCommit": "4ff80ec1f4eacab65525f17f5d462feca28a5fb1"
+    }
   },
   {
     "id": "61",
@@ -2923,7 +2937,14 @@
     "source": "https://github.com/GhoulRabbit/mixing-free-group-orbits/tree/bab9240a4b0c135fa8a041916bf4098872127762",
     "lean": "https://github.com/GhoulRabbit/mixing-free-group-orbits/blob/bab9240a4b0c135fa8a041916bf4098872127762/lean/README.md",
     "sha256": "1b21d32344e3e2bd9e4754e3d2a68f697fb66b3fe4556f919e4f1298a1e1b6df",
-    "display": "58"
+    "display": "58",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "094290700e34a6c9a147bba94c77d9d84c1ec52a",
+      "tagUrl": "https://github.com/GhoulRabbit/mixing-free-group-orbits/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/mixing-free-group-orbits/blob/094290700e34a6c9a147bba94c77d9d84c1ec52a/lean/README.md",
+      "paperCommit": "bab9240a4b0c135fa8a041916bf4098872127762"
+    }
   },
   {
     "id": "57",
@@ -3056,7 +3077,14 @@
     "source": "https://github.com/GhoulRabbit/generator-cost-hausdorff-spectrum/tree/99811de9410ddce83fa11820b13485a3522f834f",
     "lean": "https://github.com/GhoulRabbit/generator-cost-hausdorff-spectrum/blob/99811de9410ddce83fa11820b13485a3522f834f/lean/README.md",
     "sha256": "fdbdca9261fbf38499e026054ca0a7dbc67942b17071cf7da9311d8c4e2f976b",
-    "display": "51"
+    "display": "51",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "3f3e568ddf9a62f6b64240d0d285f12f4f391eab",
+      "tagUrl": "https://github.com/GhoulRabbit/generator-cost-hausdorff-spectrum/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/generator-cost-hausdorff-spectrum/blob/3f3e568ddf9a62f6b64240d0d285f12f4f391eab/lean/README.md",
+      "paperCommit": "99811de9410ddce83fa11820b13485a3522f834f"
+    }
   },
   {
     "id": "F2",

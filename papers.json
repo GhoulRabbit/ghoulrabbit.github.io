@@ -1709,7 +1709,14 @@
     "source": "https://github.com/GhoulRabbit/three-qubit-erasure/tree/f7b2e2380e6609beb76ad5fbb82247fe27043973",
     "lean": "https://github.com/GhoulRabbit/three-qubit-erasure/blob/f7b2e2380e6609beb76ad5fbb82247fe27043973/lean/README.md",
     "sha256": "cb65fc8925b2fe9221505fe81d8ed3969722f759958aafdfa5cf95dbfa490d03",
-    "display": "75"
+    "display": "75",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "81b92969cc9d07d42152120d14de9404a813fff6",
+      "tagUrl": "https://github.com/GhoulRabbit/three-qubit-erasure/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/three-qubit-erasure/blob/81b92969cc9d07d42152120d14de9404a813fff6/lean/README.md",
+      "paperCommit": "f7b2e2380e6609beb76ad5fbb82247fe27043973"
+    }
   },
   {
     "id": "99",
@@ -2667,7 +2674,14 @@
     "source": "https://github.com/GhoulRabbit/finite-rank-borel-gap/tree/d988b4e4c416ae6454fc0bca7ba12dc04aa1c3ad",
     "lean": "https://github.com/GhoulRabbit/finite-rank-borel-gap/blob/d988b4e4c416ae6454fc0bca7ba12dc04aa1c3ad/lean/README.md",
     "sha256": "b40c05e772294a3089884e3db42c069ffe8f55fc4de4b32caa7bdb6250fc466f",
-    "display": "67"
+    "display": "67",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "3f06702bdcf2c7c6fadbb066ba49e74a0c713936",
+      "tagUrl": "https://github.com/GhoulRabbit/finite-rank-borel-gap/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/finite-rank-borel-gap/blob/3f06702bdcf2c7c6fadbb066ba49e74a0c713936/lean/README.md",
+      "paperCommit": "d988b4e4c416ae6454fc0bca7ba12dc04aa1c3ad"
+    }
   },
   {
     "id": "66",
@@ -3840,7 +3854,14 @@
     "source": "https://github.com/GhoulRabbit/ancilla-stable-transport/tree/78b4ae0bb93a455df383bbcd8ea7f84a86f0bb2a",
     "lean": "https://github.com/GhoulRabbit/ancilla-stable-transport/blob/78b4ae0bb93a455df383bbcd8ea7f84a86f0bb2a/lean/README.md",
     "sha256": "5a0c3f1ec9e36938f688d28e42b7260446e02ef60f6b86f8dda4bca6743e41dc",
-    "display": "10"
+    "display": "10",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "eae771f0e7f3e5242f721df58b4e3e0aa52370ce",
+      "tagUrl": "https://github.com/GhoulRabbit/ancilla-stable-transport/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/ancilla-stable-transport/blob/eae771f0e7f3e5242f721df58b4e3e0aa52370ce/lean/README.md",
+      "paperCommit": "78b4ae0bb93a455df383bbcd8ea7f84a86f0bb2a"
+    }
   },
   {
     "id": "9",
@@ -3961,7 +3982,14 @@
     "source": "https://github.com/GhoulRabbit/renyi-order-window/tree/ba07d5c5eddd07c9281deab0ce591c0488e4a060",
     "lean": "https://github.com/GhoulRabbit/renyi-order-window/blob/ba07d5c5eddd07c9281deab0ce591c0488e4a060/lean/README.md",
     "sha256": "1d45ee5fa53bca223ed9f0420aadd1363dee84457d360b1da84e93c87eaac5ed",
-    "display": "4"
+    "display": "4",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "af14300989f4d29990537107497673408683d3b7",
+      "tagUrl": "https://github.com/GhoulRabbit/renyi-order-window/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/renyi-order-window/blob/af14300989f4d29990537107497673408683d3b7/lean/README.md",
+      "paperCommit": "ba07d5c5eddd07c9281deab0ce591c0488e4a060"
+    }
   },
   {
     "id": "3",

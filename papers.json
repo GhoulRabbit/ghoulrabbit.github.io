@@ -1,5 +1,23 @@
 [
   {
+    "id": "179",
+    "title": "Differential equations and prescribed codegree Turán densities",
+    "zh": "微分方程与指定共度图兰密度",
+    "subject": "geometry",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-29",
+    "revision": "2026-12-29",
+    "summary": "For every k ≥ 3, we realize each number in [0,1) given by a regular rational polynomial boundary value problem as the codegree Turán density of one finite k-graph. Examples include 1/e, π/4 and log 2.",
+    "url": "https://ghoulrabbit.github.io/differential-equations-codegree-turan/",
+    "pdf": "https://ghoulrabbit.github.io/differential-equations-codegree-turan/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/differential-equations-codegree-turan",
+    "commit": "e351dd8d57e28faf9a5c5c60ac275158368e0309",
+    "source": "https://github.com/GhoulRabbit/differential-equations-codegree-turan/tree/e351dd8d57e28faf9a5c5c60ac275158368e0309",
+    "lean": null,
+    "sha256": "a7610b4486a649951e8acb2111dbd47e1e1865343b1bbeaa5e02a1e3b4768c17"
+  },
+  {
     "id": "178",
     "title": "Exact algebraic values in single degree Turán spectra",
     "zh": "单个禁图的最小度图兰密度谱中的精确代数值",

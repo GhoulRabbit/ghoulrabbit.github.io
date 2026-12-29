@@ -1,5 +1,23 @@
 [
   {
+    "id": "180",
+    "title": "Rational Turán densities of single hypergraphs near one",
+    "zh": "靠近一的单个禁图有理图兰密度",
+    "subject": "geometry",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-29",
+    "revision": "2026-12-29",
+    "summary": "For every k ≥ 3, each rational number sufficiently close to one from below is the ordinary Turán density of a single finite k-graph. The same is true of the (k−2)-uniform Turán density.",
+    "url": "https://ghoulrabbit.github.io/rational-single-turan-near-one/",
+    "pdf": "https://ghoulrabbit.github.io/rational-single-turan-near-one/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/rational-single-turan-near-one",
+    "commit": "9d57d7dcccf9b5a61452ed15452bf41d4a728bc4",
+    "source": "https://github.com/GhoulRabbit/rational-single-turan-near-one/tree/9d57d7dcccf9b5a61452ed15452bf41d4a728bc4",
+    "lean": null,
+    "sha256": "eefd5a69b13e5b7e95879000056085ea858a3bfd026a0f65f96b7f9696a3ddf4"
+  },
+  {
     "id": "179",
     "title": "Differential equations and prescribed codegree Turán densities",
     "zh": "微分方程与指定共度图兰密度",

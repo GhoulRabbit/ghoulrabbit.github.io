@@ -3,7 +3,7 @@
     "author": "Nie, Zirun",
     "commit": "7a9c97497cc0b97d501dac83e7e135175164c531",
     "date": "2026-12-29",
-    "id": "184",
+    "id": "185",
     "lean": null,
     "pdf": "https://ghoulrabbit.github.io/jack-measures-row-log-concavity/paper.pdf",
     "repository": "https://github.com/GhoulRabbit/jack-measures-row-log-concavity",
@@ -16,13 +16,13 @@
     "url": "https://ghoulrabbit.github.io/jack-measures-row-log-concavity/",
     "version": "v1.0",
     "zh": "匹配、随机词与 Jack 测度的对数凹性",
-    "display": "184"
+    "display": "185"
   },
   {
     "author": "Nie, Zirun",
     "commit": "99657a8d550464db1858283d9f01a9c4cac54a01",
     "date": "2026-12-29",
-    "id": "183",
+    "id": "184",
     "lean": null,
     "pdf": "https://ghoulrabbit.github.io/alternating-knots-alexander-zero-distribution/paper.pdf",
     "repository": "https://github.com/GhoulRabbit/alternating-knots-alexander-zero-distribution",
@@ -35,13 +35,13 @@
     "url": "https://ghoulrabbit.github.io/alternating-knots-alexander-zero-distribution/",
     "version": "v1.0",
     "zh": "交错结的 Alexander 多项式零点实部在实轴上稠密",
-    "display": "183"
+    "display": "184"
   },
   {
     "author": "Nie, Zirun",
     "commit": "8cff81699568424d0831d2632907b9ea53b15efc",
     "date": "2026-12-29",
-    "id": "182",
+    "id": "183",
     "lean": null,
     "pdf": "https://ghoulrabbit.github.io/tight-tensors-sharp-asymptotic-rank/paper.pdf",
     "repository": "https://github.com/GhoulRabbit/tight-tensors-sharp-asymptotic-rank",
@@ -54,6 +54,25 @@
     "url": "https://ghoulrabbit.github.io/tight-tensors-sharp-asymptotic-rank/",
     "version": "v1.0",
     "zh": "紧张量的最优渐近秩指数",
+    "display": "183"
+  },
+  {
+    "author": "Nie, Zirun",
+    "commit": "a7374c6bb9935a412d6d23dcb56c2de6df3700f1",
+    "date": "2026-12-29",
+    "id": "182",
+    "lean": null,
+    "pdf": "https://ghoulrabbit.github.io/john-stromberg-mixed-cube-exponent/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/john-stromberg-mixed-cube-exponent",
+    "revision": "2026-12-29",
+    "sha256": "e1afd78cf7bdbadec79f131ef25289b8c06886e202306c531fac4298aa9cd385",
+    "source": "https://github.com/GhoulRabbit/john-stromberg-mixed-cube-exponent/tree/a7374c6bb9935a412d6d23dcb56c2de6df3700f1",
+    "subject": "analysis",
+    "summary": "The sharp dimension-free power in the John–Strömberg problem is 6 + 2√6 for dyadic subcubes and their ternary descendants. For unrestricted axis-parallel cubes the lower bound improves Xie’s power 43.",
+    "title": "The John–Strömberg exponent for dyadic cubes and their ternary descendants",
+    "url": "https://ghoulrabbit.github.io/john-stromberg-mixed-cube-exponent/",
+    "version": "v1.0",
+    "zh": "二进立方体及其三进后代的 John–Strömberg 指数",
     "display": "182"
   },
   {

@@ -72,13 +72,6 @@ footer p{display:none}
 @media(max-width:549px){.shell{width:90%}.top{padding:16px 0}.author{font-size:21px;gap:8px}.author img{width:27px;height:27px}.right{gap:14px;font-size:14px}.right a:last-child{padding-left:14px}h1{font-size:36px}.info{font-size:16px}.line{font-size:12.5px;gap:6px}.search{gap:9px;padding:0 10px}.search input{font-size:16px}.access{column-gap:15px;padding:0}.access,.sortline,.sortline button,summary,#area,.check{font-size:13.5px}.sortline{flex-wrap:wrap;gap:8px}.check label{gap:7px}.ver{font-size:12.5px}li{padding:19px 0}summary,details[open] summary{position:static;display:inline-block;margin-top:9px}footer{gap:15px}footer a:last-child{margin-left:0}.original{font-size:16px}}
 @media print{body{border-top:0}.shell{width:100%}.layout{display:block}.top .right,.filters,.sortline,aside,footer,.skip,summary{display:none}h1{font-size:30px}h2{font-size:17px}li{break-inside:avoid;padding:10px 0}}
 
-.archive-list{margin-top:14px;border-top:1px solid var(--line);padding-top:9px;font-size:14px;color:var(--dim)}
-.earlier{margin:5px 0;overflow-wrap:anywhere}
-.earlier:target,.unlisted:target{background:var(--wash);outline:2px solid var(--line)}
-.earlier a{display:inline;margin-right:.55em}
-.earlier .paper-name{color:var(--ink);font-weight:500}
-li:has(.archive-list)>div>details summary{position:static;display:inline-block;margin-top:8px}
-.stable-id{font-variant-numeric:tabular-nums}
 #papers li{overflow-wrap:anywhere}
 .unlisted{display:none}
 .unlisted:target{display:block;padding:1em;margin:1em 0}

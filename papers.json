@@ -3,7 +3,7 @@
     "author": "Nie, Zirun",
     "commit": "7a9c97497cc0b97d501dac83e7e135175164c531",
     "date": "2026-12-29",
-    "id": "189",
+    "id": "184",
     "lean": null,
     "pdf": "https://ghoulrabbit.github.io/jack-measures-row-log-concavity/paper.pdf",
     "repository": "https://github.com/GhoulRabbit/jack-measures-row-log-concavity",
@@ -22,7 +22,7 @@
     "author": "Nie, Zirun",
     "commit": "99657a8d550464db1858283d9f01a9c4cac54a01",
     "date": "2026-12-29",
-    "id": "188",
+    "id": "183",
     "lean": null,
     "pdf": "https://ghoulrabbit.github.io/alternating-knots-alexander-zero-distribution/paper.pdf",
     "repository": "https://github.com/GhoulRabbit/alternating-knots-alexander-zero-distribution",
@@ -41,7 +41,7 @@
     "author": "Nie, Zirun",
     "commit": "8cff81699568424d0831d2632907b9ea53b15efc",
     "date": "2026-12-29",
-    "id": "187",
+    "id": "182",
     "lean": null,
     "pdf": "https://ghoulrabbit.github.io/tight-tensors-sharp-asymptotic-rank/paper.pdf",
     "repository": "https://github.com/GhoulRabbit/tight-tensors-sharp-asymptotic-rank",
@@ -60,7 +60,7 @@
     "author": "Nie, Zirun",
     "commit": "9ef6fe2a00e522656a64003be0b50c1564833e6d",
     "date": "2026-12-29",
-    "id": "185",
+    "id": "181",
     "lean": null,
     "pdf": "https://ghoulrabbit.github.io/modular-categories-finite-link-invariants/paper.pdf",
     "repository": "https://github.com/GhoulRabbit/modular-categories-finite-link-invariants",
@@ -79,7 +79,7 @@
     "author": "Nie, Zirun",
     "commit": "8014b4f0fdc47a5694b1e353fcf5babc48ee3a75",
     "date": "2026-12-29",
-    "id": "184",
+    "id": "180",
     "lean": null,
     "pdf": "https://ghoulrabbit.github.io/finite-turan-spectrum/paper.pdf",
     "repository": "https://github.com/GhoulRabbit/finite-turan-spectrum",
@@ -92,103 +92,10 @@
     "url": "https://ghoulrabbit.github.io/finite-turan-spectrum/",
     "version": "v2.0",
     "zh": "有限禁图族图兰密度的计算刻画",
-    "display": "180",
-    "merged": [
-      {
-        "id": "176",
-        "title": "Prescribed algebraic codegree densities of single hypergraphs",
-        "zh": "单个禁图的指定代数共度图兰密度",
-        "subject": "geometry",
-        "author": "Nie, Zirun",
-        "version": "v2.0",
-        "date": "2026-12-29",
-        "revision": "2026-12-29",
-        "summary": "For every k ≥ 3, each real algebraic number in [0,1) is the codegree Turán density of a single finite k-uniform hypergraph. The triple construction recovers pair symbols from neighborhoods.",
-        "url": "https://ghoulrabbit.github.io/algebraic-single-codegree-densities/",
-        "pdf": "https://ghoulrabbit.github.io/algebraic-single-codegree-densities/paper.pdf",
-        "repository": "https://github.com/GhoulRabbit/algebraic-single-codegree-densities",
-        "commit": "d049945a330e89c0b732396a13cfe8ccd1a0edbc",
-        "source": "https://github.com/GhoulRabbit/algebraic-single-codegree-densities/tree/d049945a330e89c0b732396a13cfe8ccd1a0edbc",
-        "lean": null,
-        "sha256": "48febb362c8c7690ae8a38bee5b425b3fc1f44469b1c56545ada606d2b01b4c0",
-        "canonical": "184",
-        "versions": [
-          {
-            "version": "v1.0",
-            "commit": "39f6ad2767a95fffb0e9bb5b18989882467a1e38",
-            "source": "https://github.com/GhoulRabbit/algebraic-single-codegree-densities/tree/39f6ad2767a95fffb0e9bb5b18989882467a1e38",
-            "tagUrl": "https://github.com/GhoulRabbit/algebraic-single-codegree-densities/tree/v1.0",
-            "sha256": "99986f8e393d7982200a5df8482bf32c57b177f5bd18885ada7e6638c17eebfe"
-          },
-          {
-            "version": "v2.0",
-            "commit": "d049945a330e89c0b732396a13cfe8ccd1a0edbc",
-            "source": "https://github.com/GhoulRabbit/algebraic-single-codegree-densities/tree/d049945a330e89c0b732396a13cfe8ccd1a0edbc",
-            "tagUrl": "https://github.com/GhoulRabbit/algebraic-single-codegree-densities/tree/v2.0",
-            "sha256": "48febb362c8c7690ae8a38bee5b425b3fc1f44469b1c56545ada606d2b01b4c0"
-          }
-        ]
-      },
-      {
-        "id": "179",
-        "title": "Differential equations and prescribed codegree Turán densities",
-        "zh": "微分方程与指定共度图兰密度",
-        "subject": "geometry",
-        "author": "Nie, Zirun",
-        "version": "v1.0",
-        "date": "2026-12-29",
-        "revision": "2026-12-29",
-        "summary": "For every k ≥ 3, we realize each number in [0,1) given by a regular rational polynomial boundary value problem as the codegree Turán density of one finite k-graph. Examples include 1/e, π/4 and log 2.",
-        "url": "https://ghoulrabbit.github.io/differential-equations-codegree-turan/",
-        "pdf": "https://ghoulrabbit.github.io/differential-equations-codegree-turan/paper.pdf",
-        "repository": "https://github.com/GhoulRabbit/differential-equations-codegree-turan",
-        "commit": "e351dd8d57e28faf9a5c5c60ac275158368e0309",
-        "source": "https://github.com/GhoulRabbit/differential-equations-codegree-turan/tree/e351dd8d57e28faf9a5c5c60ac275158368e0309",
-        "lean": null,
-        "sha256": "a7610b4486a649951e8acb2111dbd47e1e1865343b1bbeaa5e02a1e3b4768c17",
-        "canonical": "184",
-        "versions": [
-          {
-            "version": "v1.0",
-            "commit": "e351dd8d57e28faf9a5c5c60ac275158368e0309",
-            "source": "https://github.com/GhoulRabbit/differential-equations-codegree-turan/tree/e351dd8d57e28faf9a5c5c60ac275158368e0309",
-            "tagUrl": "https://github.com/GhoulRabbit/differential-equations-codegree-turan/tree/v1.0",
-            "sha256": "a7610b4486a649951e8acb2111dbd47e1e1865343b1bbeaa5e02a1e3b4768c17"
-          }
-        ]
-      },
-      {
-        "id": "183",
-        "title": "Computing Turán densities under general uniformity conditions",
-        "zh": "一般均匀性条件下图兰密度的计算",
-        "subject": "geometry",
-        "author": "Nie, Zirun",
-        "version": "v1.0",
-        "date": "2026-12-29",
-        "revision": "2026-12-29",
-        "summary": "Every minimum degree Turán density and every Turán density for a system of position restrictions is computable for finite forbidden families. The algorithm maximizes over finite tables of size polynomial in the reciprocal error at fixed uniformity.",
-        "url": "https://ghoulrabbit.github.io/computable-turan-densities/",
-        "pdf": "https://ghoulrabbit.github.io/computable-turan-densities/paper.pdf",
-        "repository": "https://github.com/GhoulRabbit/computable-turan-densities",
-        "commit": "90ff428009c7e812eb19f85832985fc8c6e9b21d",
-        "source": "https://github.com/GhoulRabbit/computable-turan-densities/tree/90ff428009c7e812eb19f85832985fc8c6e9b21d",
-        "lean": null,
-        "sha256": "037d61e7343b5f523be91f182b77a93701aeea3450f3de610a483a4a9a988c76",
-        "canonical": "184",
-        "versions": [
-          {
-            "version": "v1.0",
-            "commit": "90ff428009c7e812eb19f85832985fc8c6e9b21d",
-            "source": "https://github.com/GhoulRabbit/computable-turan-densities/tree/90ff428009c7e812eb19f85832985fc8c6e9b21d",
-            "tagUrl": "https://github.com/GhoulRabbit/computable-turan-densities/tree/v1.0",
-            "sha256": "037d61e7343b5f523be91f182b77a93701aeea3450f3de610a483a4a9a988c76"
-          }
-        ]
-      }
-    ]
+    "display": "180"
   },
   {
-    "id": "182",
+    "id": "179",
     "title": "Prescribing ordinary and uniform Turán densities by computation",
     "zh": "用计算指定普通与均匀图兰密度",
     "subject": "geometry",
@@ -207,7 +114,7 @@
     "display": "179"
   },
   {
-    "id": "181",
+    "id": "178",
     "title": "A right neighborhood of 4∕9 in the closure of the single Turán spectrum",
     "zh": "单个三元禁图图兰密度谱闭包中九分之四的右邻域",
     "subject": "geometry",
@@ -226,7 +133,7 @@
     "display": "178"
   },
   {
-    "id": "180",
+    "id": "177",
     "title": "Algebraic Turán densities of single hypergraphs near one",
     "zh": "靠近一的单个禁图代数图兰密度",
     "subject": "geometry",
@@ -245,7 +152,7 @@
     "display": "177"
   },
   {
-    "id": "178",
+    "id": "176",
     "title": "Exact algebraic values in single degree Turán spectra",
     "zh": "单个禁图的最小度图兰密度谱中的精确代数值",
     "subject": "geometry",
@@ -264,7 +171,7 @@
     "display": "176"
   },
   {
-    "id": "177",
+    "id": "175",
     "title": "Tree suspensions and the failure of transfer for degree Turán densities",
     "zh": "树悬挂后的最小度图兰密度与转移公式的失效",
     "subject": "geometry",
@@ -283,7 +190,7 @@
     "display": "175"
   },
   {
-    "id": "175",
+    "id": "174",
     "title": "Prescribed algebraic numbers as degree Turán densities",
     "zh": "指定实代数数的最小度图兰密度",
     "subject": "geometry",
@@ -302,7 +209,7 @@
     "display": "174"
   },
   {
-    "id": "174",
+    "id": "173",
     "title": "Crossing lemmas for the independent odd crossing number",
     "zh": "独立奇交叉数的交叉引理",
     "subject": "geometry",
@@ -321,7 +228,7 @@
     "display": "173"
   },
   {
-    "id": "173",
+    "id": "172",
     "title": "Crossing numbers of complete split graphs and complete graphs minus a triangle",
     "zh": "完全分裂图与删去三角形三条边的完全图的交叉数",
     "subject": "geometry",
@@ -340,7 +247,7 @@
     "display": "172"
   },
   {
-    "id": "172",
+    "id": "171",
     "title": "Schur unimodality and elementary coefficients for proper circular arc digraphs",
     "zh": "无真包含的圆弧有向图的舒尔单峰性与初等系数",
     "subject": "geometry",
@@ -359,7 +266,7 @@
     "display": "171"
   },
   {
-    "id": "171",
+    "id": "170",
     "title": "Isoperimetry on products of flat two-tori with the line or a circle",
     "zh": "平坦二维环面与直线或圆的直积上的等周问题",
     "subject": "geometry",
@@ -378,7 +285,7 @@
     "display": "170"
   },
   {
-    "id": "170",
+    "id": "169",
     "title": "The complexity of maximal shadows of polytopes",
     "zh": "多面体最大正交投影体积问题的计算复杂性",
     "subject": "geometry",
@@ -397,7 +304,7 @@
     "display": "169"
   },
   {
-    "id": "169",
+    "id": "168",
     "title": "Kernel clustering for variable targets and uncentered inputs",
     "zh": "目标规模可变与输入无中心化约束的核聚类",
     "subject": "analysis",
@@ -416,7 +323,7 @@
     "display": "168"
   },
   {
-    "id": "168",
+    "id": "167",
     "title": "The probability of a universal tensor square",
     "zh": "随机自共轭分拆的张量平方具有全支撑的概率",
     "subject": "groups",
@@ -435,7 +342,7 @@
     "display": "167"
   },
   {
-    "id": "167",
+    "id": "166",
     "title": "The sharp Durfee threshold for universal tensor squares",
     "zh": "张量平方全支撑的精确 Durfee 阈值",
     "subject": "groups",
@@ -454,7 +361,7 @@
     "display": "166"
   },
   {
-    "id": "166",
+    "id": "165",
     "title": "Simultaneously optimal symmetric and exterior squares for symmetric groups",
     "zh": "对称群中同时达到最优支撑的对称平方与外平方",
     "subject": "groups",
@@ -473,7 +380,7 @@
     "display": "165"
   },
   {
-    "id": "165",
+    "id": "164",
     "title": "Counterexamples to the Wang–Xia fourth-order Steklov conjecture in every dimension",
     "zh": "Wang–Xia 四阶 Steklov 猜想在每一维的反例",
     "subject": "geometry",
@@ -492,7 +399,7 @@
     "display": "164"
   },
   {
-    "id": "164",
+    "id": "163",
     "title": "Symmetry types of Kronecker multiplicity spaces under a hook product bound",
     "zh": "最大钩长乘积界下克罗内克重数空间的对称类型",
     "subject": "groups",
@@ -511,7 +418,7 @@
     "display": "163"
   },
   {
-    "id": "163",
+    "id": "162",
     "title": "Tensor squares of alternating groups and split staircase representations",
     "zh": "交错群的张量平方与分裂阶梯形表示",
     "subject": "groups",
@@ -530,7 +437,7 @@
     "display": "162"
   },
   {
-    "id": "162",
+    "id": "161",
     "title": "The refined Saxl conjecture",
     "zh": "精细 Saxl 猜想",
     "subject": "groups",
@@ -549,7 +456,7 @@
     "display": "161"
   },
   {
-    "id": "161",
+    "id": "160",
     "title": "A sharp local boundary area theorem under scalar and mean curvature bounds",
     "zh": "标量曲率与平均曲率下的局部边界面积定理",
     "subject": "geometry",
@@ -568,7 +475,7 @@
     "display": "160"
   },
   {
-    "id": "160",
+    "id": "159",
     "title": "Gaussian communication with a prescribed entanglement spectrum",
     "zh": "给定纠缠谱的高斯信道通信",
     "subject": "quantum",
@@ -587,7 +494,7 @@
     "display": "159"
   },
   {
-    "id": "159",
+    "id": "158",
     "title": "Regularized Gaussian entanglement of formation and thermal Cooper pairs",
     "zh": "正则化高斯形成纠缠与热库珀对",
     "subject": "quantum",
@@ -606,7 +513,7 @@
     "display": "158"
   },
   {
-    "id": "158",
+    "id": "157",
     "title": "Minimum output Rényi entropies of fermionic product channels",
     "zh": "费米乘积信道的最小输出 Rényi 熵",
     "subject": "quantum",
@@ -625,7 +532,7 @@
     "display": "157"
   },
   {
-    "id": "157",
+    "id": "156",
     "title": "Geometric bounds and fusion for the square test in arithmetic tensor geometry",
     "zh": "算术张量几何方形检验的几何界与融合方法",
     "subject": "geometry",
@@ -644,7 +551,7 @@
     "display": "156"
   },
   {
-    "id": "156",
+    "id": "155",
     "title": "Universal Gaussian replacement and quantum Brascamp–Lieb inequalities",
     "zh": "普适高斯替换与量子 Brascamp–Lieb 不等式",
     "subject": "quantum",
@@ -663,7 +570,7 @@
     "display": "155"
   },
   {
-    "id": "155",
+    "id": "154",
     "title": "The sharp position and momentum uncertainty relation at fixed entropy",
     "zh": "给定冯诺依曼熵的位置与动量熵最优界",
     "subject": "quantum",
@@ -682,7 +589,7 @@
     "display": "154"
   },
   {
-    "id": "154",
+    "id": "153",
     "title": "The completely bounded Hausdorff–Young constant",
     "zh": "Hausdorff–Young 不等式的完全有界最优常数",
     "subject": "analysis",
@@ -701,7 +608,7 @@
     "display": "153"
   },
   {
-    "id": "153",
+    "id": "152",
     "title": "Sharp Neumann Riesz means below order one half on arbitrary open sets",
     "zh": "一般开集上低于半阶的诺伊曼里斯平均最优下界",
     "subject": "analysis",
@@ -720,7 +627,7 @@
     "display": "152"
   },
   {
-    "id": "152",
+    "id": "151",
     "title": "Sharp stability for the upper quantum Turán problem",
     "zh": "上量子图兰问题的极值分类与最优稳定性",
     "subject": "quantum",
@@ -739,7 +646,7 @@
     "display": "151"
   },
   {
-    "id": "151",
+    "id": "150",
     "title": "Sharp Neumann eigenvalue ratios in every dimension",
     "zh": "任意维凸域上诺伊曼特征值比的最优上界",
     "subject": "analysis",
@@ -758,7 +665,7 @@
     "display": "150"
   },
   {
-    "id": "150",
+    "id": "149",
     "title": "Rational codegree Turán densities of single hypergraphs",
     "zh": "单个禁图的有理共度图兰密度",
     "subject": "geometry",
@@ -781,47 +688,10 @@
       "tagUrl": "https://github.com/GhoulRabbit/rational-single-codegree-turan/tree/lean-v4.37.1",
       "guide": "https://github.com/GhoulRabbit/rational-single-codegree-turan/blob/b34d3494699685c6ae1df6703bd3087f6546353e/lean/README.md",
       "paperCommit": "0fd049012b7b2f8a2776d9beb24afab72129a81c"
-    },
-    "merged": [
-      {
-        "id": "147",
-        "title": "Single codegree Turán densities of 4-graphs",
-        "zh": "单个四元禁图的共度图兰密度",
-        "subject": "geometry",
-        "author": "Nie, Zirun",
-        "version": "v2.0",
-        "date": "2026-12-27",
-        "revision": "2026-12-27",
-        "summary": "We prove Conjecture 1.2 of Gao, Pikhurko, Rong and Sun in uniformity four. Every rational number in [0,1) is the codegree Turán density of a single finite 4-graph.",
-        "url": "https://ghoulrabbit.github.io/single-codegree-densities-four/",
-        "pdf": "https://ghoulrabbit.github.io/single-codegree-densities-four/paper.pdf",
-        "repository": "https://github.com/GhoulRabbit/single-codegree-densities-four",
-        "commit": "26caa68ebd93531a5c59ae6ea9b6f546b717a400",
-        "source": "https://github.com/GhoulRabbit/single-codegree-densities-four/tree/26caa68ebd93531a5c59ae6ea9b6f546b717a400",
-        "lean": null,
-        "sha256": "2efb4c6ab8958f5bbfe69f032baeab9dd01773504dfe72823a6f0a88a9fa2405",
-        "canonical": "150",
-        "versions": [
-          {
-            "version": "v1.0",
-            "commit": "3c468c30cbb495ed6627047607a50929974d785a",
-            "source": "https://github.com/GhoulRabbit/single-codegree-densities-four/tree/3c468c30cbb495ed6627047607a50929974d785a",
-            "tagUrl": "https://github.com/GhoulRabbit/single-codegree-densities-four/tree/v1.0",
-            "sha256": "0de89f5af022b8cc6e7e950f81fd4902d3beaaa6610024a023eee01b8462e590"
-          },
-          {
-            "version": "v2.0",
-            "commit": "26caa68ebd93531a5c59ae6ea9b6f546b717a400",
-            "source": "https://github.com/GhoulRabbit/single-codegree-densities-four/tree/26caa68ebd93531a5c59ae6ea9b6f546b717a400",
-            "tagUrl": "https://github.com/GhoulRabbit/single-codegree-densities-four/tree/v2.0",
-            "sha256": "2efb4c6ab8958f5bbfe69f032baeab9dd01773504dfe72823a6f0a88a9fa2405"
-          }
-        ]
-      }
-    ]
+    }
   },
   {
-    "id": "149",
+    "id": "148",
     "title": "Small input dimensions for superactivation of zero-error capacities",
     "zh": "零错误容量超激活的最小输入维数与量子码",
     "subject": "quantum",
@@ -840,7 +710,7 @@
     "display": "148"
   },
   {
-    "id": "148",
+    "id": "147",
     "title": "The sharp lower bound for nodal length on surfaces",
     "zh": "曲面上节线长度的最优下界",
     "subject": "analysis",

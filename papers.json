@@ -3,7 +3,7 @@
     "author": "Nie, Zirun",
     "commit": "0d258bae4b2abac0e96f21dea3a3a2d6c7911cea",
     "date": "2026-12-29",
-    "id": "186",
+    "id": "185",
     "lean": null,
     "pdf": "https://ghoulrabbit.github.io/turaev-viro-morita-equivalence/paper.pdf",
     "repository": "https://github.com/GhoulRabbit/turaev-viro-morita-equivalence",
@@ -16,13 +16,13 @@
     "url": "https://ghoulrabbit.github.io/turaev-viro-morita-equivalence/",
     "version": "v1.0",
     "zh": "森田等价与非分圆的图拉耶夫–维罗不变量",
-    "display": "186"
+    "display": "185"
   },
   {
     "author": "Nie, Zirun",
     "commit": "7a9c97497cc0b97d501dac83e7e135175164c531",
     "date": "2026-12-29",
-    "id": "185",
+    "id": "184",
     "lean": null,
     "pdf": "https://ghoulrabbit.github.io/jack-measures-row-log-concavity/paper.pdf",
     "repository": "https://github.com/GhoulRabbit/jack-measures-row-log-concavity",
@@ -35,13 +35,13 @@
     "url": "https://ghoulrabbit.github.io/jack-measures-row-log-concavity/",
     "version": "v1.0",
     "zh": "匹配、随机词与 Jack 测度的对数凹性",
-    "display": "185"
+    "display": "184"
   },
   {
     "author": "Nie, Zirun",
     "commit": "99657a8d550464db1858283d9f01a9c4cac54a01",
     "date": "2026-12-29",
-    "id": "184",
+    "id": "183",
     "lean": null,
     "pdf": "https://ghoulrabbit.github.io/alternating-knots-alexander-zero-distribution/paper.pdf",
     "repository": "https://github.com/GhoulRabbit/alternating-knots-alexander-zero-distribution",
@@ -54,13 +54,13 @@
     "url": "https://ghoulrabbit.github.io/alternating-knots-alexander-zero-distribution/",
     "version": "v1.0",
     "zh": "交错结的 Alexander 多项式零点实部在实轴上稠密",
-    "display": "184"
+    "display": "183"
   },
   {
     "author": "Nie, Zirun",
     "commit": "8cff81699568424d0831d2632907b9ea53b15efc",
     "date": "2026-12-29",
-    "id": "183",
+    "id": "182",
     "lean": null,
     "pdf": "https://ghoulrabbit.github.io/tight-tensors-sharp-asymptotic-rank/paper.pdf",
     "repository": "https://github.com/GhoulRabbit/tight-tensors-sharp-asymptotic-rank",
@@ -73,13 +73,13 @@
     "url": "https://ghoulrabbit.github.io/tight-tensors-sharp-asymptotic-rank/",
     "version": "v1.0",
     "zh": "紧张量的最优渐近秩指数",
-    "display": "183"
+    "display": "182"
   },
   {
     "author": "Nie, Zirun",
     "commit": "a7374c6bb9935a412d6d23dcb56c2de6df3700f1",
     "date": "2026-12-29",
-    "id": "182",
+    "id": "181",
     "lean": null,
     "pdf": "https://ghoulrabbit.github.io/john-stromberg-mixed-cube-exponent/paper.pdf",
     "repository": "https://github.com/GhoulRabbit/john-stromberg-mixed-cube-exponent",
@@ -92,13 +92,13 @@
     "url": "https://ghoulrabbit.github.io/john-stromberg-mixed-cube-exponent/",
     "version": "v1.0",
     "zh": "二进立方体及其三进后代的 John–Strömberg 指数",
-    "display": "182"
+    "display": "181"
   },
   {
     "author": "Nie, Zirun",
     "commit": "9ef6fe2a00e522656a64003be0b50c1564833e6d",
     "date": "2026-12-29",
-    "id": "181",
+    "id": "180",
     "lean": null,
     "pdf": "https://ghoulrabbit.github.io/modular-categories-finite-link-invariants/paper.pdf",
     "repository": "https://github.com/GhoulRabbit/modular-categories-finite-link-invariants",
@@ -111,13 +111,13 @@
     "url": "https://ghoulrabbit.github.io/modular-categories-finite-link-invariants/",
     "version": "v1.0",
     "zh": "任何有限组链环都无法分类模范畴",
-    "display": "181"
+    "display": "180"
   },
   {
     "author": "Nie, Zirun",
     "commit": "8014b4f0fdc47a5694b1e353fcf5babc48ee3a75",
     "date": "2026-12-29",
-    "id": "180",
+    "id": "179",
     "lean": null,
     "pdf": "https://ghoulrabbit.github.io/finite-turan-spectrum/paper.pdf",
     "repository": "https://github.com/GhoulRabbit/finite-turan-spectrum",
@@ -130,10 +130,10 @@
     "url": "https://ghoulrabbit.github.io/finite-turan-spectrum/",
     "version": "v2.0",
     "zh": "有限禁图族图兰密度的计算刻画",
-    "display": "180"
+    "display": "179"
   },
   {
-    "id": "179",
+    "id": "178",
     "title": "Prescribing ordinary and uniform Turán densities by computation",
     "zh": "用计算指定普通与均匀图兰密度",
     "subject": "geometry",
@@ -149,10 +149,10 @@
     "source": "https://github.com/GhoulRabbit/computation-single-turan-spectra/tree/e39d163bf9b4c2d5791351acdf206fe13a8b9f12",
     "lean": null,
     "sha256": "d0f16f18871ef8ceedb2773791a46f4e48d67fe72ed7bd3684f82d333a83398d",
-    "display": "179"
+    "display": "178"
   },
   {
-    "id": "178",
+    "id": "177",
     "title": "A right neighborhood of 4∕9 in the closure of the single Turán spectrum",
     "zh": "单个三元禁图图兰密度谱闭包中九分之四的右邻域",
     "subject": "geometry",
@@ -168,10 +168,10 @@
     "source": "https://github.com/GhoulRabbit/single-turan-four-ninths/tree/0bf45da47808bad388509fe400c59e2712086f9a",
     "lean": null,
     "sha256": "52363a1019d00a9326c751dff526bde5fedef8694d7893b7f92cf1fe7e9e9952",
-    "display": "178"
+    "display": "177"
   },
   {
-    "id": "177",
+    "id": "176",
     "title": "Algebraic Turán densities of single hypergraphs near one",
     "zh": "靠近一的单个禁图代数图兰密度",
     "subject": "geometry",
@@ -187,63 +187,44 @@
     "source": "https://github.com/GhoulRabbit/rational-single-turan-near-one/tree/74199defe64cec1fbbb34328d0c358b0b6635c86",
     "lean": null,
     "sha256": "4007fb81a858a747ab0c930cbf6b397a7c9c3f0eaac47306070008acacd590e8",
-    "display": "177"
-  },
-  {
-    "id": "176",
-    "title": "Exact algebraic values in single degree Turán spectra",
-    "zh": "单个禁图的最小度图兰密度谱中的精确代数值",
-    "subject": "geometry",
-    "author": "Nie, Zirun",
-    "version": "v1.0",
-    "date": "2026-12-29",
-    "revision": "2026-12-29",
-    "summary": "We answer the single-forbidden question of Tang and Zhou for 4 ≤ ℓ < k ≤ 2ℓ, realizing every prescribed real algebraic value in [0,1). For all k > ℓ ≥ 4 we obtain the lower half and a terminal interval.",
-    "url": "https://ghoulrabbit.github.io/exact-single-degree-turan/",
-    "pdf": "https://ghoulrabbit.github.io/exact-single-degree-turan/paper.pdf",
-    "repository": "https://github.com/GhoulRabbit/exact-single-degree-turan",
-    "commit": "d8ce8bfd837883af51d95f4576c44fd930dd50b5",
-    "source": "https://github.com/GhoulRabbit/exact-single-degree-turan/tree/d8ce8bfd837883af51d95f4576c44fd930dd50b5",
-    "lean": null,
-    "sha256": "4a715493f869df5da3e728f0bed3436e5bc1f2a731acec7f07729914e862a4ef",
     "display": "176"
   },
   {
-    "id": "175",
-    "title": "Tree suspensions and the failure of transfer for degree Turán densities",
-    "zh": "树悬挂后的最小度图兰密度与转移公式的失效",
-    "subject": "geometry",
     "author": "Nie, Zirun",
-    "version": "v1.0",
+    "commit": "a6cdb80ede7197aa6b2851170a10b9b8aeb6b41c",
     "date": "2026-12-29",
-    "revision": "2026-12-29",
-    "summary": "We disprove Conjecture 4.1 of Ai, Ding, Liu and Yang. For every fixed number of roots at least two and every fixed tree depth, equal input densities can yield outputs separated by a positive constant. We determine the asymptotic supremum at each attainable input density.",
-    "url": "https://ghoulrabbit.github.io/tree-suspensions-degree-turan/",
-    "pdf": "https://ghoulrabbit.github.io/tree-suspensions-degree-turan/paper.pdf",
-    "repository": "https://github.com/GhoulRabbit/tree-suspensions-degree-turan",
-    "commit": "e045ebea3c8cd37f10c8dfa91fdfcb3fb352142a",
-    "source": "https://github.com/GhoulRabbit/tree-suspensions-degree-turan/tree/e045ebea3c8cd37f10c8dfa91fdfcb3fb352142a",
+    "id": "175",
     "lean": null,
-    "sha256": "a8fec5ba5e7a30e4d7bd750e7ab3b4c4af8ede5bff6c789f484a95c4610fdabf",
+    "pdf": "https://ghoulrabbit.github.io/exact-single-degree-turan/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/exact-single-degree-turan",
+    "revision": "2026-12-29",
+    "sha256": "db6de8793ec10f20258f2219ad09075fa2ef3473a5ef604dc3d6c2f78d4ca7aa",
+    "source": "https://github.com/GhoulRabbit/exact-single-degree-turan/tree/a6cdb80ede7197aa6b2851170a10b9b8aeb6b41c",
+    "subject": "geometry",
+    "summary": "For each real algebraic number α in [0,1) and each pair k > ℓ ≥ 2 except possibly (4,2) and (5,3), there exists a single forbidden k-graph of minimum ℓ-degree Turán density α. A finite family suffices for every pair.",
+    "title": "Prescribed algebraic degree Turán densities for single hypergraphs and finite families",
+    "url": "https://ghoulrabbit.github.io/exact-single-degree-turan/",
+    "version": "v2.0",
+    "zh": "用单个禁图和有限禁族实现指定的最小度图兰密度",
     "display": "175"
   },
   {
-    "id": "174",
-    "title": "Prescribed algebraic numbers as degree Turán densities",
-    "zh": "指定实代数数的最小度图兰密度",
-    "subject": "geometry",
     "author": "Nie, Zirun",
-    "version": "v1.0",
+    "commit": "b7f477db87a849ecd123abe606a2cea611199513",
     "date": "2026-12-29",
-    "revision": "2026-12-28",
-    "summary": "We prove Tang and Zhou’s Conjecture 6.1 for every k > ℓ ≥ 2. Every real algebraic number in [0,1) is the minimum ℓ-degree Turán density of a finite family of k-graphs, including the codegree case.",
-    "url": "https://ghoulrabbit.github.io/algebraic-degree-turan-densities/",
-    "pdf": "https://ghoulrabbit.github.io/algebraic-degree-turan-densities/paper.pdf",
-    "repository": "https://github.com/GhoulRabbit/algebraic-degree-turan-densities",
-    "commit": "fc1678601df23998f4b3ad27ca1a62505f652fab",
-    "source": "https://github.com/GhoulRabbit/algebraic-degree-turan-densities/tree/fc1678601df23998f4b3ad27ca1a62505f652fab",
+    "id": "174",
     "lean": null,
-    "sha256": "dde359383587e3d3995b088936161d48bc573f0b36c934049e540feb0a15954b",
+    "pdf": "https://ghoulrabbit.github.io/tree-suspensions-degree-turan/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/tree-suspensions-degree-turan",
+    "revision": "2026-12-29",
+    "sha256": "886506af29e5046340fc811d20737098056c82d12ed752954e1c9749d690c6c2",
+    "source": "https://github.com/GhoulRabbit/tree-suspensions-degree-turan/tree/b7f477db87a849ecd123abe606a2cea611199513",
+    "subject": "geometry",
+    "summary": "Conjecture 4.1 of Ai, Ding, Liu and Yang fails. Two inputs of minimum ℓ-degree Turán density zero can have tree suspensions whose densities differ by a positive constant.",
+    "title": "Tree suspensions and the failure of transfer for degree Turán densities",
+    "url": "https://ghoulrabbit.github.io/tree-suspensions-degree-turan/",
+    "version": "v1.1",
+    "zh": "树悬挂后的最小度图兰密度与转移公式的失效",
     "display": "174"
   },
   {

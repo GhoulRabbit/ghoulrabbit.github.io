@@ -1861,7 +1861,14 @@
     "source": "https://github.com/GhoulRabbit/splitting-borel-extensions/tree/e91dfe3f22306d63cacddc02312b5b3d1a855c00",
     "lean": "https://github.com/GhoulRabbit/splitting-borel-extensions/blob/e91dfe3f22306d63cacddc02312b5b3d1a855c00/lean/README.md",
     "sha256": "1dfaef01aed964377ba04390b12fc6d1305afff89e5a1d29f2605b2c1fbfc62a",
-    "display": "92"
+    "display": "92",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "551855af3d131b926297feeaef13a4d6e86c6b5c",
+      "tagUrl": "https://github.com/GhoulRabbit/splitting-borel-extensions/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/splitting-borel-extensions/blob/551855af3d131b926297feeaef13a4d6e86c6b5c/lean/README.md",
+      "paperCommit": "e91dfe3f22306d63cacddc02312b5b3d1a855c00"
+    }
   },
   {
     "id": "76",
@@ -2148,7 +2155,14 @@
     "source": "https://github.com/GhoulRabbit/yang-pairing-fixed-order/tree/1ab353b8d39fc35e27b6a8d73d2d4aae59e5e1ca",
     "lean": "https://github.com/GhoulRabbit/yang-pairing-fixed-order/blob/1ab353b8d39fc35e27b6a8d73d2d4aae59e5e1ca/README.md",
     "sha256": "47b5629ecc8d32fdcda962c83add16ac5e852a41ab04992e2479aecfc48fba89",
-    "display": "85"
+    "display": "85",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "4ece08a46c35581eef1a54de09f5b86ccdadc497",
+      "tagUrl": "https://github.com/GhoulRabbit/yang-pairing-fixed-order/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/yang-pairing-fixed-order/blob/4ece08a46c35581eef1a54de09f5b86ccdadc497/lean/README.md",
+      "paperCommit": "1ab353b8d39fc35e27b6a8d73d2d4aae59e5e1ca"
+    }
   },
   {
     "id": "84",
@@ -2193,7 +2207,14 @@
     "source": "https://github.com/GhoulRabbit/minimal-action-centralizers/tree/6fdc81959bc2da32ee71fdeaf1cac22fbaae9fc9",
     "lean": "https://github.com/GhoulRabbit/minimal-action-centralizers/blob/6fdc81959bc2da32ee71fdeaf1cac22fbaae9fc9/lean/README.md",
     "sha256": "d522e23d468b76394261871b70496d4ae0596a74a6a12c9efb541912bb666bb9",
-    "display": "83"
+    "display": "83",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "876e69ee3ad0d05c2e13bf5a4d30644464183b01",
+      "tagUrl": "https://github.com/GhoulRabbit/minimal-action-centralizers/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/minimal-action-centralizers/blob/876e69ee3ad0d05c2e13bf5a4d30644464183b01/lean/README.md",
+      "paperCommit": "6fdc81959bc2da32ee71fdeaf1cac22fbaae9fc9"
+    }
   },
   {
     "id": "74",
@@ -3176,7 +3197,14 @@
     "source": "https://github.com/GhoulRabbit/borel-field-obstruction/tree/6e37470f32205dc3822c42550b8ba41c3797b37c",
     "lean": "https://github.com/GhoulRabbit/borel-field-obstruction/blob/6e37470f32205dc3822c42550b8ba41c3797b37c/lean/README.md",
     "sha256": "539cca2e6f27febb16246566c97b5a094d7f51d93acc7f958c8451950425fc27",
-    "display": "43"
+    "display": "43",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "1add2998b0ad99f0b7300362739a1a411b715a96",
+      "tagUrl": "https://github.com/GhoulRabbit/borel-field-obstruction/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/borel-field-obstruction/blob/1add2998b0ad99f0b7300362739a1a411b715a96/lean/README.md",
+      "paperCommit": "6e37470f32205dc3822c42550b8ba41c3797b37c"
+    }
   },
   {
     "id": "42",

@@ -1,5 +1,23 @@
 [
   {
+    "author": "Nie, Zirun",
+    "commit": "9ef6fe2a00e522656a64003be0b50c1564833e6d",
+    "date": "2026-12-29",
+    "id": "185",
+    "lean": null,
+    "pdf": "https://ghoulrabbit.github.io/modular-categories-finite-link-invariants/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/modular-categories-finite-link-invariants",
+    "revision": "2026-12-29",
+    "sha256": "4cf393616ac640328cfef9f39e67de4835180980cf3d25f1f0e4df719316072c",
+    "source": "https://github.com/GhoulRabbit/modular-categories-finite-link-invariants/tree/9ef6fe2a00e522656a64003be0b50c1564833e6d",
+    "subject": "groups",
+    "summary": "For every n ≥ 6, two inequivalent unitary modular categories first differ on a link with exactly n components. This disproves the finite-link speculation of Bonderson, Delaney, Galindo, Rowell, Tran and Wang.",
+    "title": "No finite set of links classifies modular categories",
+    "url": "https://ghoulrabbit.github.io/modular-categories-finite-link-invariants/",
+    "version": "v1.0",
+    "zh": "任何有限组链环都无法分类模范畴"
+  },
+  {
     "id": "184",
     "title": "A computational characterization of Turán densities of finite families",
     "zh": "有限禁图族图兰密度的计算刻画",

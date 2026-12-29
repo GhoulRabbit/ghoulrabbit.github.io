@@ -1,5 +1,23 @@
 [
   {
+    "id": "178",
+    "title": "Exact algebraic values in single degree Turán spectra",
+    "zh": "单个禁图的最小度图兰密度谱中的精确代数值",
+    "subject": "geometry",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-29",
+    "revision": "2026-12-29",
+    "summary": "We answer the single-forbidden question of Tang and Zhou for 4 ≤ ℓ < k ≤ 2ℓ, realizing every prescribed real algebraic value in [0,1). For all k > ℓ ≥ 4 we obtain the lower half and a terminal interval.",
+    "url": "https://ghoulrabbit.github.io/exact-single-degree-turan/",
+    "pdf": "https://ghoulrabbit.github.io/exact-single-degree-turan/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/exact-single-degree-turan",
+    "commit": "d8ce8bfd837883af51d95f4576c44fd930dd50b5",
+    "source": "https://github.com/GhoulRabbit/exact-single-degree-turan/tree/d8ce8bfd837883af51d95f4576c44fd930dd50b5",
+    "lean": null,
+    "sha256": "4a715493f869df5da3e728f0bed3436e5bc1f2a731acec7f07729914e862a4ef"
+  },
+  {
     "id": "177",
     "title": "Tree suspensions and the failure of transfer for degree Turán densities",
     "zh": "树悬挂后的最小度图兰密度与转移公式的失效",

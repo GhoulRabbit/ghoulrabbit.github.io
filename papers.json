@@ -1934,7 +1934,14 @@
     "source": "https://github.com/GhoulRabbit/secant-polygon-approximation/tree/0d88276c26d51603c66625e136a9bb5ec637a260",
     "lean": "https://github.com/GhoulRabbit/secant-polygon-approximation/blob/0d88276c26d51603c66625e136a9bb5ec637a260/lean/README.md",
     "sha256": "52bfe17fa25ece81c9368a637bff2c4680a9dbb039a062869d801783c39a6520",
-    "display": "38"
+    "display": "38",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "ebb6e5854fa8a91c5a7478e34656360991d1f2aa",
+      "tagUrl": "https://github.com/GhoulRabbit/secant-polygon-approximation/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/secant-polygon-approximation/blob/ebb6e5854fa8a91c5a7478e34656360991d1f2aa/lean/README.md",
+      "paperCommit": "0d88276c26d51603c66625e136a9bb5ec637a260"
+    }
   },
   {
     "id": "F20",
@@ -2088,7 +2095,14 @@
     "source": "https://github.com/GhoulRabbit/rank-two-quantum-walks/tree/9f985cf987a60c602dddc1b8651b1475e66f0210",
     "lean": "https://github.com/GhoulRabbit/rank-two-quantum-walks/blob/9f985cf987a60c602dddc1b8651b1475e66f0210/README.md",
     "sha256": "d53a4eb8a498a1a90e6a1491b045a2a7fa9f6ae3fc1d25f5bf033ec0dfa6f7f8",
-    "display": "88"
+    "display": "88",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "6911b9675d7c4c65ee0295caf8cb41d2bcdab641",
+      "tagUrl": "https://github.com/GhoulRabbit/rank-two-quantum-walks/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/rank-two-quantum-walks/blob/6911b9675d7c4c65ee0295caf8cb41d2bcdab641/lean/README.md",
+      "paperCommit": "9f985cf987a60c602dddc1b8651b1475e66f0210"
+    }
   },
   {
     "id": "F17",
@@ -2389,7 +2403,14 @@
     "source": "https://github.com/GhoulRabbit/local-hypercontractivity/tree/4efc8b57e00b6a3b4b9610987a4267591b1f8cd7",
     "lean": "https://github.com/GhoulRabbit/local-hypercontractivity/blob/4efc8b57e00b6a3b4b9610987a4267591b1f8cd7/lean/README.md",
     "sha256": "2e466b7bc39ae034fae013b94a791ad8e6eae0690ca4a7c3f01d371f8861f3a6",
-    "display": "82"
+    "display": "82",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "3dd203a6ab6088f3c587b891d1f3deb2138e120d",
+      "tagUrl": "https://github.com/GhoulRabbit/local-hypercontractivity/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/local-hypercontractivity/blob/3dd203a6ab6088f3c587b891d1f3deb2138e120d/lean/README.md",
+      "paperCommit": "4efc8b57e00b6a3b4b9610987a4267591b1f8cd7"
+    }
   },
   {
     "id": "81",
@@ -2963,7 +2984,14 @@
     "source": "https://github.com/GhoulRabbit/co-hopfian-abelian-groups/tree/7057264dba1084e7d7c9229ea66b70a897bd6b74",
     "lean": "https://github.com/GhoulRabbit/co-hopfian-abelian-groups/blob/7057264dba1084e7d7c9229ea66b70a897bd6b74/lean/README.md",
     "sha256": "bfe13c726146bd2a9008971a66cf0184d86240773b5c2d21d014b9cd1a4a0142",
-    "display": "57"
+    "display": "57",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "d4c24f21a2edc79d239f5fe52d01edc745b975ca",
+      "tagUrl": "https://github.com/GhoulRabbit/co-hopfian-abelian-groups/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/co-hopfian-abelian-groups/blob/d4c24f21a2edc79d239f5fe52d01edc745b975ca/lean/README.md",
+      "paperCommit": "7057264dba1084e7d7c9229ea66b70a897bd6b74"
+    }
   },
   {
     "id": "56",
@@ -3217,7 +3245,14 @@
     "source": "https://github.com/GhoulRabbit/one-way-injections/tree/4866c6da34956da101c57a7312b748f000526d4f",
     "lean": "https://github.com/GhoulRabbit/one-way-injections/blob/4866c6da34956da101c57a7312b748f000526d4f/lean/README.md",
     "sha256": "9d135832c4565a5ac16c859ee4c1b9f2b841beb9dc84c81600dc99e827c8b71a",
-    "display": "46"
+    "display": "46",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "8c3ee9c03fb38d5607ca8284b9af54d304f9c031",
+      "tagUrl": "https://github.com/GhoulRabbit/one-way-injections/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/one-way-injections/blob/8c3ee9c03fb38d5607ca8284b9af54d304f9c031/lean/README.md",
+      "paperCommit": "4866c6da34956da101c57a7312b748f000526d4f"
+    }
   },
   {
     "id": "45",
@@ -3528,7 +3563,14 @@
     "source": "https://github.com/GhoulRabbit/eulerian-cycle-rank/tree/621c6ff1b0fbc31a6e663bb462c6a17361b374f5",
     "lean": "https://github.com/GhoulRabbit/eulerian-cycle-rank/blob/621c6ff1b0fbc31a6e663bb462c6a17361b374f5/lean/README.md",
     "sha256": "65a41bd8f7567017f88d17176b1b81f170a50bda7d8d7f21c4a89ee9ddc4833b",
-    "display": "29"
+    "display": "29",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "64daf93ad02a6bb3d8db1421f8e921a88d938ea2",
+      "tagUrl": "https://github.com/GhoulRabbit/eulerian-cycle-rank/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/eulerian-cycle-rank/blob/64daf93ad02a6bb3d8db1421f8e921a88d938ea2/lean/README.md",
+      "paperCommit": "621c6ff1b0fbc31a6e663bb462c6a17361b374f5"
+    }
   },
   {
     "id": "28",
@@ -3744,7 +3786,14 @@
     "source": "https://github.com/GhoulRabbit/nilpotent-group-quotients/tree/00531c859d822e1178f9aa3cd0a159a0a7393526",
     "lean": "https://github.com/GhoulRabbit/nilpotent-group-quotients/blob/00531c859d822e1178f9aa3cd0a159a0a7393526/lean/README.md",
     "sha256": "566c55403e03819ce90d24f4067e2d0c7da5132e450c9f73af874d1fed8e5b99",
-    "display": "18"
+    "display": "18",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "e79adbb48d18cfa5aaaa8773d4ec8decf4996f68",
+      "tagUrl": "https://github.com/GhoulRabbit/nilpotent-group-quotients/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/nilpotent-group-quotients/blob/e79adbb48d18cfa5aaaa8773d4ec8decf4996f68/lean/README.md",
+      "paperCommit": "00531c859d822e1178f9aa3cd0a159a0a7393526"
+    }
   },
   {
     "id": "17",
@@ -3782,7 +3831,14 @@
     "source": "https://github.com/GhoulRabbit/profinite-integer-dimensions/tree/68a44651f5fa2b33e8cb607928f44652672183fd",
     "lean": "https://github.com/GhoulRabbit/profinite-integer-dimensions/blob/68a44651f5fa2b33e8cb607928f44652672183fd/lean/README.md",
     "sha256": "d921021deb6bdef8260d3a075b24d9b0c9c1e02131907321323fc9056dd2a90b",
-    "display": "16"
+    "display": "16",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "fa31f077e17e47073a0a130c7857eeef5e97569a",
+      "tagUrl": "https://github.com/GhoulRabbit/profinite-integer-dimensions/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/profinite-integer-dimensions/blob/fa31f077e17e47073a0a130c7857eeef5e97569a/lean/README.md",
+      "paperCommit": "68a44651f5fa2b33e8cb607928f44652672183fd"
+    }
   },
   {
     "id": "15",
@@ -3858,7 +3914,14 @@
     "source": "https://github.com/GhoulRabbit/coanalytic-tree-separators/tree/9ce1ab67babc77d6465103d3d9a26409ac0dbe13",
     "lean": "https://github.com/GhoulRabbit/coanalytic-tree-separators/blob/9ce1ab67babc77d6465103d3d9a26409ac0dbe13/lean/README.md",
     "sha256": "235d70e7c66e66908fa7bbbd5ac64e0e8ccd8407718aed64c12335da62e14f9d",
-    "display": "12"
+    "display": "12",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "346b614b8d78e0afcba5c2b2b858b7f8dabe253b",
+      "tagUrl": "https://github.com/GhoulRabbit/coanalytic-tree-separators/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/coanalytic-tree-separators/blob/346b614b8d78e0afcba5c2b2b858b7f8dabe253b/lean/README.md",
+      "paperCommit": "9ce1ab67babc77d6465103d3d9a26409ac0dbe13"
+    }
   },
   {
     "id": "11",
@@ -4050,7 +4113,14 @@
     "source": "https://github.com/GhoulRabbit/computable-mad-tree/tree/e3e5d9602075c4b5d3316973cae0782f97919984",
     "lean": "https://github.com/GhoulRabbit/computable-mad-tree/blob/e3e5d9602075c4b5d3316973cae0782f97919984/lean/README.md",
     "sha256": "1bba5ea7689e88c62254c75f94c8582d4c2fdf62d0ad213f19f6857c833be82c",
-    "display": "3"
+    "display": "3",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "f608ad301cd04c499ab628288e3ec574c43f3fc7",
+      "tagUrl": "https://github.com/GhoulRabbit/computable-mad-tree/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/computable-mad-tree/blob/f608ad301cd04c499ab628288e3ec574c43f3fc7/lean/README.md",
+      "paperCommit": "e3e5d9602075c4b5d3316973cae0782f97919984"
+    }
   },
   {
     "id": "2",

@@ -1792,7 +1792,14 @@
     "source": "https://github.com/GhoulRabbit/bosonic-schatten-norms/tree/429cd82e2a8177f6417955c05974b8990b3845b2",
     "lean": "https://github.com/GhoulRabbit/bosonic-schatten-norms/blob/429cd82e2a8177f6417955c05974b8990b3845b2/lean/README.md",
     "sha256": "7210138749454af3eb3448f5517bd910f3cd33d013559886b3f2b5f434129410",
-    "display": "97"
+    "display": "97",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "da47b532f07a89ba7b4250d5812a8300e0327ae0",
+      "tagUrl": "https://github.com/GhoulRabbit/bosonic-schatten-norms/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/bosonic-schatten-norms/blob/da47b532f07a89ba7b4250d5812a8300e0327ae0/lean/README.md",
+      "paperCommit": "429cd82e2a8177f6417955c05974b8990b3845b2"
+    }
   },
   {
     "id": "96",
@@ -4004,7 +4011,14 @@
     "source": "https://github.com/GhoulRabbit/bounded-directed-spheres/tree/34b3d831c5cfad5cf47e89818af0a012fb959415",
     "lean": "https://github.com/GhoulRabbit/bounded-directed-spheres/blob/34b3d831c5cfad5cf47e89818af0a012fb959415/lean/README.md",
     "sha256": "92b8b24da70dc9f1522b9b053b77e46abdadb8e223a851836cd40aa5a17006a2",
-    "display": "9"
+    "display": "9",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "e032e00bef7d77711088dc1209eb5092c540724a",
+      "tagUrl": "https://github.com/GhoulRabbit/bounded-directed-spheres/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/bounded-directed-spheres/blob/e032e00bef7d77711088dc1209eb5092c540724a/lean/README.md",
+      "paperCommit": "34b3d831c5cfad5cf47e89818af0a012fb959415"
+    }
   },
   {
     "id": "8",
@@ -4068,7 +4082,14 @@
     "source": "https://github.com/GhoulRabbit/cofinal-schnorr-tests/tree/13e9418580dc4910563bdcd272e5a583bbd18c47",
     "lean": "https://github.com/GhoulRabbit/cofinal-schnorr-tests/blob/13e9418580dc4910563bdcd272e5a583bbd18c47/lean/README.md",
     "sha256": "374749fde9175ced343ec389dca32247300712f13b33f270cd78fffe28287aec",
-    "display": "6"
+    "display": "6",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "9d9139af0f72886c1b0d544e559fefa3f5551a10",
+      "tagUrl": "https://github.com/GhoulRabbit/cofinal-schnorr-tests/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/cofinal-schnorr-tests/blob/9d9139af0f72886c1b0d544e559fefa3f5551a10/lean/README.md",
+      "paperCommit": "13e9418580dc4910563bdcd272e5a583bbd18c47"
+    }
   },
   {
     "id": "5",
@@ -4087,7 +4108,14 @@
     "source": "https://github.com/GhoulRabbit/maximal-computable-towers/tree/4390c4129b34529151c18728738bddb86ce3938e",
     "lean": "https://github.com/GhoulRabbit/maximal-computable-towers/blob/4390c4129b34529151c18728738bddb86ce3938e/lean/README.md",
     "sha256": "e3ffb289f82756564085b5200367b81bfe1951cb6f9818c47033c70fdee93e9e",
-    "display": "5"
+    "display": "5",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "aae5fda815c4ba63ec6c9d6ea63f9d447af42608",
+      "tagUrl": "https://github.com/GhoulRabbit/maximal-computable-towers/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/maximal-computable-towers/blob/aae5fda815c4ba63ec6c9d6ea63f9d447af42608/lean/README.md",
+      "paperCommit": "4390c4129b34529151c18728738bddb86ce3938e"
+    }
   },
   {
     "id": "4",

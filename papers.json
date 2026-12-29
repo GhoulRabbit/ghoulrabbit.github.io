@@ -5,17 +5,17 @@
     "zh": "单个禁图的指定代数共度图兰密度",
     "subject": "geometry",
     "author": "Nie, Zirun",
-    "version": "v1.0",
+    "version": "v2.0",
     "date": "2026-12-29",
     "revision": "2026-12-29",
-    "summary": "For every k ≥ 4, each real algebraic number in [0,1) is the codegree Turán density of a single finite k-uniform hypergraph. An exact transfer combines two finite forbidden families into one forbidden hypergraph.",
+    "summary": "For every k ≥ 3, each real algebraic number in [0,1) is the codegree Turán density of a single finite k-uniform hypergraph. The triple construction recovers pair symbols from neighborhoods.",
     "url": "https://ghoulrabbit.github.io/algebraic-single-codegree-densities/",
     "pdf": "https://ghoulrabbit.github.io/algebraic-single-codegree-densities/paper.pdf",
     "repository": "https://github.com/GhoulRabbit/algebraic-single-codegree-densities",
-    "commit": "39f6ad2767a95fffb0e9bb5b18989882467a1e38",
-    "source": "https://github.com/GhoulRabbit/algebraic-single-codegree-densities/tree/39f6ad2767a95fffb0e9bb5b18989882467a1e38",
+    "commit": "d049945a330e89c0b732396a13cfe8ccd1a0edbc",
+    "source": "https://github.com/GhoulRabbit/algebraic-single-codegree-densities/tree/d049945a330e89c0b732396a13cfe8ccd1a0edbc",
     "lean": null,
-    "sha256": "99986f8e393d7982200a5df8482bf32c57b177f5bd18885ada7e6638c17eebfe"
+    "sha256": "48febb362c8c7690ae8a38bee5b425b3fc1f44469b1c56545ada606d2b01b4c0"
   },
   {
     "id": "175",

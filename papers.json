@@ -1,5 +1,23 @@
 [
   {
+    "id": "177",
+    "title": "Tree suspensions and the failure of transfer for degree Turán densities",
+    "zh": "树悬挂后的最小度图兰密度与转移公式的失效",
+    "subject": "geometry",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-29",
+    "revision": "2026-12-29",
+    "summary": "We disprove Conjecture 4.1 of Ai, Ding, Liu and Yang. For every fixed number of roots at least two and every fixed tree depth, equal input densities can yield outputs separated by a positive constant. We determine the asymptotic supremum at each attainable input density.",
+    "url": "https://ghoulrabbit.github.io/tree-suspensions-degree-turan/",
+    "pdf": "https://ghoulrabbit.github.io/tree-suspensions-degree-turan/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/tree-suspensions-degree-turan",
+    "commit": "e045ebea3c8cd37f10c8dfa91fdfcb3fb352142a",
+    "source": "https://github.com/GhoulRabbit/tree-suspensions-degree-turan/tree/e045ebea3c8cd37f10c8dfa91fdfcb3fb352142a",
+    "lean": null,
+    "sha256": "a8fec5ba5e7a30e4d7bd750e7ab3b4c4af8ede5bff6c789f484a95c4610fdabf"
+  },
+  {
     "id": "176",
     "title": "Prescribed algebraic codegree densities of single hypergraphs",
     "zh": "单个禁图的指定代数共度图兰密度",

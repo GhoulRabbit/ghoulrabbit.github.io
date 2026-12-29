@@ -1,5 +1,23 @@
 [
   {
+    "id": "183",
+    "title": "Computing Turán densities under general uniformity conditions",
+    "zh": "一般均匀性条件下图兰密度的计算",
+    "subject": "geometry",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-29",
+    "revision": "2026-12-29",
+    "summary": "Every minimum degree Turán density and every Turán density for a system of position restrictions is computable for finite forbidden families. The algorithm maximizes over finite tables of size polynomial in the reciprocal error at fixed uniformity.",
+    "url": "https://ghoulrabbit.github.io/computable-turan-densities/",
+    "pdf": "https://ghoulrabbit.github.io/computable-turan-densities/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/computable-turan-densities",
+    "commit": "90ff428009c7e812eb19f85832985fc8c6e9b21d",
+    "source": "https://github.com/GhoulRabbit/computable-turan-densities/tree/90ff428009c7e812eb19f85832985fc8c6e9b21d",
+    "lean": null,
+    "sha256": "037d61e7343b5f523be91f182b77a93701aeea3450f3de610a483a4a9a988c76"
+  },
+  {
     "id": "182",
     "title": "Prescribing ordinary and uniform Turán densities by computation",
     "zh": "用计算指定普通与均匀图兰密度",

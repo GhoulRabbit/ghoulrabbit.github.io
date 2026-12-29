@@ -1,5 +1,23 @@
 [
   {
+    "id": "182",
+    "title": "Prescribing ordinary and uniform Turán densities by computation",
+    "zh": "用计算指定普通与均匀图兰密度",
+    "subject": "geometry",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-29",
+    "revision": "2026-12-29",
+    "summary": "For every k ≥ 3, all polynomial-time computable reals sufficiently close to one from below occur as ordinary and (k−2)-uniform Turán densities, each for a single forbidden k-graph. Rationality and algebraicity are Σ⁰₂-complete for both densities.",
+    "url": "https://ghoulrabbit.github.io/computation-single-turan-spectra/",
+    "pdf": "https://ghoulrabbit.github.io/computation-single-turan-spectra/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/computation-single-turan-spectra",
+    "commit": "aea7bce375d5fd1ccd1dcd993b62db33457105ab",
+    "source": "https://github.com/GhoulRabbit/computation-single-turan-spectra/tree/aea7bce375d5fd1ccd1dcd993b62db33457105ab",
+    "lean": null,
+    "sha256": "27f2040b472535a351fc51e0689898cefe545cd84dffc3f298f9c4f0f165a969"
+  },
+  {
     "id": "181",
     "title": "A right neighborhood of 4∕9 in the closure of the single Turán spectrum",
     "zh": "单个三元禁图图兰密度谱闭包中九分之四的右邻域",

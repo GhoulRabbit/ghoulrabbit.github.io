@@ -1856,7 +1856,14 @@
     "source": "https://github.com/GhoulRabbit/compact-abelian-extensions/tree/711739f110b4f7cf8f0aeb13a242dcb2f4e6747a",
     "lean": "https://github.com/GhoulRabbit/compact-abelian-extensions/blob/711739f110b4f7cf8f0aeb13a242dcb2f4e6747a/lean/README.md",
     "sha256": "c7d87d7eb92e060f357440c93ed1d58821fb0c641a13fe6544fa7ec9a2c8ac79",
-    "display": "93"
+    "display": "93",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "0a35ca78c8465f1e54e7290f30b127016ed6cc2a",
+      "tagUrl": "https://github.com/GhoulRabbit/compact-abelian-extensions/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/compact-abelian-extensions/blob/0a35ca78c8465f1e54e7290f30b127016ed6cc2a/lean/README.md",
+      "paperCommit": "711739f110b4f7cf8f0aeb13a242dcb2f4e6747a"
+    }
   },
   {
     "id": "92",
@@ -2273,7 +2280,14 @@
     "source": "https://github.com/GhoulRabbit/separated-quantum-depolarization/tree/e2df6708824bfe28f92a2930139371f4d48067ff",
     "lean": "https://github.com/GhoulRabbit/separated-quantum-depolarization/blob/e2df6708824bfe28f92a2930139371f4d48067ff/lean/README.md",
     "sha256": "5905645b7598eb10e522c2ca42cfaebdff7883355a069af75ad344b75ffebed3",
-    "display": "69"
+    "display": "69",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "8b3b3d64341eab0c0829d8f2e99082bc1175da0a",
+      "tagUrl": "https://github.com/GhoulRabbit/separated-quantum-depolarization/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/separated-quantum-depolarization/blob/8b3b3d64341eab0c0829d8f2e99082bc1175da0a/lean/README.md",
+      "paperCommit": "e2df6708824bfe28f92a2930139371f4d48067ff"
+    }
   },
   {
     "id": "F14",

@@ -1,6 +1,25 @@
 [
   {
     "author": "Nie, Zirun",
+    "commit": "1fc4543941871f207ce0d02dc7b360e555170ddb",
+    "date": "2026-12-29",
+    "id": "187",
+    "lean": null,
+    "pdf": "https://ghoulrabbit.github.io/aldous-percus-cubic-law-symmetric-tours/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/aldous-percus-cubic-law-symmetric-tours",
+    "revision": "2026-12-29",
+    "sha256": "893f12e91d19db6a4d415ee6394571b3af41a97f2e886ad9d44d3165f07707ef",
+    "source": "https://github.com/GhoulRabbit/aldous-percus-cubic-law-symmetric-tours/tree/1fc4543941871f207ce0d02dc7b360e555170ddb",
+    "subject": "analysis",
+    "summary": "The Aldous–Percus cubic law holds for symmetric random-link tours, perfect matchings and all fixed regular degrees in every positive pseudo-dimension. The entire excess curve also has a high-dimensional Euclidean limit.",
+    "title": "Cubic scaling of near-optimal tours and regular factors in mean field and high dimensions",
+    "url": "https://ghoulrabbit.github.io/aldous-percus-cubic-law-symmetric-tours/",
+    "version": "v1.0",
+    "zh": "平均场和高维模型中近优巡回与正则因子的三次律",
+    "display": "187"
+  },
+  {
+    "author": "Nie, Zirun",
     "commit": "d58a59554fdfc443d23ea3b6379b604aa7485024",
     "date": "2026-12-29",
     "id": "186",

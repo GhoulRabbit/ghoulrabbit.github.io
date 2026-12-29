@@ -2001,7 +2001,14 @@
     "source": "https://github.com/GhoulRabbit/balanced-quantum-entropy-lifts/tree/932688fb11df2189246a4a79a4e09198dbe1fcdc",
     "lean": "https://github.com/GhoulRabbit/balanced-quantum-entropy-lifts/blob/932688fb11df2189246a4a79a4e09198dbe1fcdc/lean/README.md",
     "sha256": "7e385b5364765c307aac7a9a82827c78f1a20d54790e04b19476c14123c250f2",
-    "display": "90"
+    "display": "90",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "78bac9df9403b7f9dd61a1f777216be3a52b05d3",
+      "tagUrl": "https://github.com/GhoulRabbit/balanced-quantum-entropy-lifts/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/balanced-quantum-entropy-lifts/blob/78bac9df9403b7f9dd61a1f777216be3a52b05d3/lean/README.md",
+      "paperCommit": "932688fb11df2189246a4a79a4e09198dbe1fcdc"
+    }
   },
   {
     "id": "89",
@@ -2020,7 +2027,14 @@
     "source": "https://github.com/GhoulRabbit/genuinely-unextendible-tile-bases/tree/7ef3e879f5f36a82789b946c66945ee6fc0edd19",
     "lean": "https://github.com/GhoulRabbit/genuinely-unextendible-tile-bases/blob/7ef3e879f5f36a82789b946c66945ee6fc0edd19/lean/README.md",
     "sha256": "8e5b83e530a1321d591ebbfc3bc4c1ca6f142659ee54d6f23975db6466f43f6d",
-    "display": "89"
+    "display": "89",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "0717ed9b90ee5ed680133285f7b36c682677c2d6",
+      "tagUrl": "https://github.com/GhoulRabbit/genuinely-unextendible-tile-bases/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/genuinely-unextendible-tile-bases/blob/0717ed9b90ee5ed680133285f7b36c682677c2d6/lean/README.md",
+      "paperCommit": "7ef3e879f5f36a82789b946c66945ee6fc0edd19"
+    }
   },
   {
     "id": "88",
@@ -2153,7 +2167,14 @@
     "source": "https://github.com/GhoulRabbit/wigner-husimi-local/tree/2388c95095a6b09f942d5648fa351491533f6113",
     "lean": "https://github.com/GhoulRabbit/wigner-husimi-local/blob/2388c95095a6b09f942d5648fa351491533f6113/lean/README.md",
     "sha256": "84ac8698b39958cb3d5506fdc955fb93201f1194318599ea97a3be2dd7c8e4cf",
-    "display": "84"
+    "display": "84",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "48b330e8942e4b258ba6d02793a571d993d19b97",
+      "tagUrl": "https://github.com/GhoulRabbit/wigner-husimi-local/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/wigner-husimi-local/blob/48b330e8942e4b258ba6d02793a571d993d19b97/lean/README.md",
+      "paperCommit": "2388c95095a6b09f942d5648fa351491533f6113"
+    }
   },
   {
     "id": "83",
@@ -2381,7 +2402,14 @@
     "source": "https://github.com/GhoulRabbit/ceer-diagonal-degrees/tree/9677ba92f1f3e8f2d75f105057b5ad4f93efd9ff",
     "lean": "https://github.com/GhoulRabbit/ceer-diagonal-degrees/blob/9677ba92f1f3e8f2d75f105057b5ad4f93efd9ff/lean/README.md",
     "sha256": "0555f926ef6d42715d29e937488d21483d6af7cec37abbf2667858a6d3e23712",
-    "display": "78"
+    "display": "78",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "863958d4886dbbeb6dd6d907ca6bdb1ba0cb8d94",
+      "tagUrl": "https://github.com/GhoulRabbit/ceer-diagonal-degrees/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/ceer-diagonal-degrees/blob/863958d4886dbbeb6dd6d907ca6bdb1ba0cb8d94/lean/README.md",
+      "paperCommit": "9677ba92f1f3e8f2d75f105057b5ad4f93efd9ff"
+    }
   },
   {
     "id": "77",
@@ -2457,7 +2485,14 @@
     "source": "https://github.com/GhoulRabbit/curvature-zero-embedding/tree/4327db9ddc41cdd5b4f2ec42e14c25de732d1647",
     "lean": "https://github.com/GhoulRabbit/curvature-zero-embedding/blob/4327db9ddc41cdd5b4f2ec42e14c25de732d1647/lean/README.md",
     "sha256": "54b4ab7ae1a6b89501e0547e86cfb6d1235a12eade1c2bc88d9fd54a716ec792",
-    "display": "61"
+    "display": "61",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "67457ab8fb8d7fb9cbfac7a4c1b57e943eb987cd",
+      "tagUrl": "https://github.com/GhoulRabbit/curvature-zero-embedding/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/curvature-zero-embedding/blob/67457ab8fb8d7fb9cbfac7a4c1b57e943eb987cd/lean/README.md",
+      "paperCommit": "4327db9ddc41cdd5b4f2ec42e14c25de732d1647"
+    }
   },
   {
     "id": "F9",
@@ -3540,7 +3575,14 @@
     "source": "https://github.com/GhoulRabbit/borel-hahn-closures/tree/5cf9d9773314a910e06485c2468dd93b595a4d00",
     "lean": "https://github.com/GhoulRabbit/borel-hahn-closures/blob/5cf9d9773314a910e06485c2468dd93b595a4d00/lean/README.md",
     "sha256": "bcb2516653105cbf37131ec7bb002823f6ae909e80c45c01b612c7ae7f1225c1",
-    "display": "21"
+    "display": "21",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "43fb3bf203854cd9af38908bc5eee16c0aa6594d",
+      "tagUrl": "https://github.com/GhoulRabbit/borel-hahn-closures/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/borel-hahn-closures/blob/43fb3bf203854cd9af38908bc5eee16c0aa6594d/lean/README.md",
+      "paperCommit": "5cf9d9773314a910e06485c2468dd93b595a4d00"
+    }
   },
   {
     "id": "20",
@@ -3787,7 +3829,14 @@
     "source": "https://github.com/GhoulRabbit/roots-measure-automorphisms/tree/f5314808b45209d7ee20f30f59d5cd21e78d6083",
     "lean": "https://github.com/GhoulRabbit/roots-measure-automorphisms/blob/f5314808b45209d7ee20f30f59d5cd21e78d6083/README.md",
     "sha256": "a7605a86cd05d8e7b6a1f6f14ed848cf6b7d4c9c3780514685a2be373ae6be76",
-    "display": "8"
+    "display": "8",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "f5768fa4c530664e7756199526e486a2bebbb5bd",
+      "tagUrl": "https://github.com/GhoulRabbit/roots-measure-automorphisms/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/roots-measure-automorphisms/blob/f5768fa4c530664e7756199526e486a2bebbb5bd/lean/README.md",
+      "paperCommit": "f5314808b45209d7ee20f30f59d5cd21e78d6083"
+    }
   },
   {
     "id": "7",

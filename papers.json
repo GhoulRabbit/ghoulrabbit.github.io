@@ -1,6 +1,25 @@
 [
   {
     "author": "Nie, Zirun",
+    "commit": "0d258bae4b2abac0e96f21dea3a3a2d6c7911cea",
+    "date": "2026-12-29",
+    "id": "186",
+    "lean": null,
+    "pdf": "https://ghoulrabbit.github.io/turaev-viro-morita-equivalence/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/turaev-viro-morita-equivalence",
+    "revision": "2026-12-29",
+    "sha256": "c4a4e34ba95bbdd90876bf2aa1ab733dd59b52e7cee4ae811d76c7047ccc622a",
+    "source": "https://github.com/GhoulRabbit/turaev-viro-morita-equivalence/tree/0d258bae4b2abac0e96f21dea3a3a2d6c7911cea",
+    "subject": "groups",
+    "summary": "Numerical Turaev–Viro invariants classify complex spherical fusion categories up to ordinary Morita equivalence. A single value on a surgery on the figure-eight knot generates a noncyclotomic splitting field with Galois group S₃.",
+    "title": "Morita equivalence and noncyclotomic Turaev–Viro invariants",
+    "url": "https://ghoulrabbit.github.io/turaev-viro-morita-equivalence/",
+    "version": "v1.0",
+    "zh": "森田等价与非分圆的图拉耶夫–维罗不变量",
+    "display": "186"
+  },
+  {
+    "author": "Nie, Zirun",
     "commit": "7a9c97497cc0b97d501dac83e7e135175164c531",
     "date": "2026-12-29",
     "id": "185",

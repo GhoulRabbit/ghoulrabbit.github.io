@@ -1801,7 +1801,14 @@
     "source": "https://github.com/GhoulRabbit/real-extension-splitting/tree/20cc175c15d26201c299b46cb4f845ec58f43fa5",
     "lean": "https://github.com/GhoulRabbit/real-extension-splitting/blob/20cc175c15d26201c299b46cb4f845ec58f43fa5/lean/README.md",
     "sha256": "739f00dd5f5b431a82bfc56e4c425c15496d4cb862e217b336d499671f61af11",
-    "display": "95"
+    "display": "95",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "f9cbb27dedfd246fa0af83a1b71853fbbb1291ce",
+      "tagUrl": "https://github.com/GhoulRabbit/real-extension-splitting/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/real-extension-splitting/blob/f9cbb27dedfd246fa0af83a1b71853fbbb1291ce/lean/README.md",
+      "paperCommit": "20cc175c15d26201c299b46cb4f845ec58f43fa5"
+    }
   },
   {
     "id": "94",

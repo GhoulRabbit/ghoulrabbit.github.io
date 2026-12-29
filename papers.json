@@ -2462,7 +2462,14 @@
     "source": "https://github.com/GhoulRabbit/finite-generation-rooted-trees/tree/8f6b76054cbfa02d2d24212085d41a90b28ca7c1",
     "lean": "https://github.com/GhoulRabbit/finite-generation-rooted-trees/blob/8f6b76054cbfa02d2d24212085d41a90b28ca7c1/lean/README.md",
     "sha256": "638fed54e0b4c74b8ec2bf0ceb8ecc3346bd888b3ab9a0feb45fe5f282b03ef7",
-    "display": "80"
+    "display": "80",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "eb44b3eb3e4bfbf67dba5b8581bc504f96ef272b",
+      "tagUrl": "https://github.com/GhoulRabbit/finite-generation-rooted-trees/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/finite-generation-rooted-trees/blob/eb44b3eb3e4bfbf67dba5b8581bc504f96ef272b/lean/README.md",
+      "paperCommit": "8f6b76054cbfa02d2d24212085d41a90b28ca7c1"
+    }
   },
   {
     "id": "79",
@@ -2481,7 +2488,14 @@
     "source": "https://github.com/GhoulRabbit/random-pairs-rooted-trees/tree/0ffe55b813719ac6c7a2f087581d72c90238053e",
     "lean": "https://github.com/GhoulRabbit/random-pairs-rooted-trees/blob/0ffe55b813719ac6c7a2f087581d72c90238053e/lean/README.md",
     "sha256": "99629f774af16f016f8a949709f189db712d6e948320088a659f475de4887a78",
-    "display": "79"
+    "display": "79",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "db73034bc36071d4c514be817b321045f3afbd8b",
+      "tagUrl": "https://github.com/GhoulRabbit/random-pairs-rooted-trees/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/random-pairs-rooted-trees/blob/db73034bc36071d4c514be817b321045f3afbd8b/lean/README.md",
+      "paperCommit": "0ffe55b813719ac6c7a2f087581d72c90238053e"
+    }
   },
   {
     "id": "78",
@@ -3031,7 +3045,14 @@
     "source": "https://github.com/GhoulRabbit/two-generators-weakly-branch/tree/c822e80bde9069d82335837124c11a2e2b097a10",
     "lean": "https://github.com/GhoulRabbit/two-generators-weakly-branch/blob/c822e80bde9069d82335837124c11a2e2b097a10/lean/README.md",
     "sha256": "2ed95d0333c76cf93b4879153e6a32ed1f1f1a16159fe1402e8108dfbd0e6430",
-    "display": "56"
+    "display": "56",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "5e447f8ae41adbc9ce8ced77022fabccdc25366e",
+      "tagUrl": "https://github.com/GhoulRabbit/two-generators-weakly-branch/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/two-generators-weakly-branch/blob/5e447f8ae41adbc9ce8ced77022fabccdc25366e/lean/README.md",
+      "paperCommit": "c822e80bde9069d82335837124c11a2e2b097a10"
+    }
   },
   {
     "id": "55",
@@ -3088,7 +3109,14 @@
     "source": "https://github.com/GhoulRabbit/finite-type-stabilizer-abelianizations/tree/0a04512e270cb09235c6ead92b0ca5f11a6b7c58",
     "lean": "https://github.com/GhoulRabbit/finite-type-stabilizer-abelianizations/blob/0a04512e270cb09235c6ead92b0ca5f11a6b7c58/lean/README.md",
     "sha256": "750f5ed2fc669772a8f6e5878524e6d3d737fc9c036f78de9020bf8ecb8d6fed",
-    "display": "53"
+    "display": "53",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "e58d9f780fb1be160d9dd03e7da49e0317bb0ae0",
+      "tagUrl": "https://github.com/GhoulRabbit/finite-type-stabilizer-abelianizations/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/finite-type-stabilizer-abelianizations/blob/e58d9f780fb1be160d9dd03e7da49e0317bb0ae0/lean/README.md",
+      "paperCommit": "0a04512e270cb09235c6ead92b0ca5f11a6b7c58"
+    }
   },
   {
     "id": "52",
@@ -3107,7 +3135,14 @@
     "source": "https://github.com/GhoulRabbit/branch-groups-filtrations/tree/d17ef85a39920cc19ef46e987b3e4a1471c635b1",
     "lean": "https://github.com/GhoulRabbit/branch-groups-filtrations/blob/d17ef85a39920cc19ef46e987b3e4a1471c635b1/lean/README.md",
     "sha256": "fb2a43ccb1d9a4b25100685dee166c535567cc517cd2005d64050b54abd4fc4e",
-    "display": "52"
+    "display": "52",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "055ff1e12ce6d2f221cd4df91a4ddee48cc43611",
+      "tagUrl": "https://github.com/GhoulRabbit/branch-groups-filtrations/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/branch-groups-filtrations/blob/055ff1e12ce6d2f221cd4df91a4ddee48cc43611/lean/README.md",
+      "paperCommit": "d17ef85a39920cc19ef46e987b3e4a1471c635b1"
+    }
   },
   {
     "id": "51",
@@ -3394,7 +3429,14 @@
     "source": "https://github.com/GhoulRabbit/compatible-normal-series/tree/c2b8cd0efac4fa6e5b0945fab277bd2fcfa7e653",
     "lean": "https://github.com/GhoulRabbit/compatible-normal-series/blob/c2b8cd0efac4fa6e5b0945fab277bd2fcfa7e653/README.md",
     "sha256": "f6a66b539c9cf6fcf1921882123499e97944706c710761c60e33dd01b885f445",
-    "display": "40"
+    "display": "40",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "46663b5ce2459de33265255d2916054c5ef2fbcb",
+      "tagUrl": "https://github.com/GhoulRabbit/compatible-normal-series/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/compatible-normal-series/blob/46663b5ce2459de33265255d2916054c5ef2fbcb/lean/README.md",
+      "paperCommit": "c2b8cd0efac4fa6e5b0945fab277bd2fcfa7e653"
+    }
   },
   {
     "id": "39",
@@ -3546,7 +3588,14 @@
     "source": "https://github.com/GhoulRabbit/omega-stability-colored-successor/tree/8e1a6cb2f133056ea345af1c94b7ab029a30d77c",
     "lean": "https://github.com/GhoulRabbit/omega-stability-colored-successor/blob/8e1a6cb2f133056ea345af1c94b7ab029a30d77c/lean/README.md",
     "sha256": "b9113eded7813ec9b0d4ecfdbd35db939aeb5441480f8014921379606e6fd9bc",
-    "display": "31"
+    "display": "31",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "0ec298ce98e6a94dd54922c2edaf5332194ab972",
+      "tagUrl": "https://github.com/GhoulRabbit/omega-stability-colored-successor/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/omega-stability-colored-successor/blob/0ec298ce98e6a94dd54922c2edaf5332194ab972/lean/README.md",
+      "paperCommit": "8e1a6cb2f133056ea345af1c94b7ab029a30d77c"
+    }
   },
   {
     "id": "30",
@@ -3731,7 +3780,14 @@
     "source": "https://github.com/GhoulRabbit/matchings-rotation-factors/tree/2a866669c3cfc6913e235a0938e4d6fe1ac57b36",
     "lean": "https://github.com/GhoulRabbit/matchings-rotation-factors/blob/2a866669c3cfc6913e235a0938e4d6fe1ac57b36/lean/README.md",
     "sha256": "aa029be1b884934af94b0d0cdc91bac454e0308213d311a5d768632d9258a8c0",
-    "display": "22"
+    "display": "22",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "8fbdaf62582c1dc13155c51386e12d1a03c8e1d9",
+      "tagUrl": "https://github.com/GhoulRabbit/matchings-rotation-factors/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/matchings-rotation-factors/blob/8fbdaf62582c1dc13155c51386e12d1a03c8e1d9/lean/README.md",
+      "paperCommit": "2a866669c3cfc6913e235a0938e4d6fe1ac57b36"
+    }
   },
   {
     "id": "21",

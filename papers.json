@@ -1,6 +1,25 @@
 [
   {
     "author": "Nie, Zirun",
+    "commit": "6ff3af9f067e380f965f34ee3d57a52573063a20",
+    "date": "2026-12-30",
+    "id": "189",
+    "lean": null,
+    "pdf": "https://ghoulrabbit.github.io/riesz-transform-maximum-principle/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/riesz-transform-maximum-principle",
+    "revision": "2026-12-29",
+    "sha256": "f58b56a993bec021e1351654287567200e8e64ef21d123d1f6c2e9e170bc9402",
+    "source": "https://github.com/GhoulRabbit/riesz-transform-maximum-principle/tree/6ff3af9f067e380f965f34ee3d57a52573063a20",
+    "subject": "analysis",
+    "summary": "The order-one Riesz transform satisfies the Eiderman–Nazarov maximum principle with a dimension-free constant. For 0 < s < 1 the optimal order is 1/(1-s). Below codimension one every nonzero proper projection fails.",
+    "title": "The maximum principle for Riesz transforms and its failure under projection",
+    "url": "https://ghoulrabbit.github.io/riesz-transform-maximum-principle/",
+    "version": "v1.0",
+    "zh": "里斯变换的最大值原理及其在投影下的失效",
+    "display": "189"
+  },
+  {
+    "author": "Nie, Zirun",
     "commit": "13aaa31fedf96400e901328ab8b5e6b3a53c2b7e",
     "date": "2026-12-29",
     "id": "188",

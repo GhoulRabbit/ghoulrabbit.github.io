@@ -16,7 +16,7 @@
     "url": "https://ghoulrabbit.github.io/tight-tensors-sharp-asymptotic-rank/",
     "version": "v1.0",
     "zh": "紧张量的最优渐近秩指数",
-    "display": "185"
+    "display": "182"
   },
   {
     "author": "Nie, Zirun",
@@ -35,45 +35,119 @@
     "url": "https://ghoulrabbit.github.io/modular-categories-finite-link-invariants/",
     "version": "v1.0",
     "zh": "任何有限组链环都无法分类模范畴",
-    "display": "184"
+    "display": "181"
   },
   {
-    "id": "184",
-    "title": "A computational characterization of Turán densities of finite families",
-    "zh": "有限禁图族图兰密度的计算刻画",
-    "subject": "geometry",
     "author": "Nie, Zirun",
-    "version": "v1.0",
+    "commit": "8014b4f0fdc47a5694b1e353fcf5babc48ee3a75",
     "date": "2026-12-29",
-    "revision": "2026-12-29",
-    "summary": "Over all uniformities, single codegree Turán densities coincide with the reals in [0,1) admitting nondeterministic lower approximation in single exponential time. The same set occurs for finite families and all position restrictions.",
-    "url": "https://ghoulrabbit.github.io/finite-turan-spectrum/",
+    "id": "184",
+    "lean": null,
     "pdf": "https://ghoulrabbit.github.io/finite-turan-spectrum/paper.pdf",
     "repository": "https://github.com/GhoulRabbit/finite-turan-spectrum",
-    "commit": "b24e4014104a973947251d2653bd7d2f46241f40",
-    "source": "https://github.com/GhoulRabbit/finite-turan-spectrum/tree/b24e4014104a973947251d2653bd7d2f46241f40",
-    "lean": null,
-    "sha256": "2a8c29a8404b397d75b907a98ff0adf4d251470c07856fdf3eb0520b57ec0f56",
-    "display": "183"
-  },
-  {
-    "id": "183",
-    "title": "Computing Turán densities under general uniformity conditions",
-    "zh": "一般均匀性条件下图兰密度的计算",
-    "subject": "geometry",
-    "author": "Nie, Zirun",
-    "version": "v1.0",
-    "date": "2026-12-29",
     "revision": "2026-12-29",
-    "summary": "Every minimum degree Turán density and every Turán density for a system of position restrictions is computable for finite forbidden families. The algorithm maximizes over finite tables of size polynomial in the reciprocal error at fixed uniformity.",
-    "url": "https://ghoulrabbit.github.io/computable-turan-densities/",
-    "pdf": "https://ghoulrabbit.github.io/computable-turan-densities/paper.pdf",
-    "repository": "https://github.com/GhoulRabbit/computable-turan-densities",
-    "commit": "90ff428009c7e812eb19f85832985fc8c6e9b21d",
-    "source": "https://github.com/GhoulRabbit/computable-turan-densities/tree/90ff428009c7e812eb19f85832985fc8c6e9b21d",
-    "lean": null,
-    "sha256": "037d61e7343b5f523be91f182b77a93701aeea3450f3de610a483a4a9a988c76",
-    "display": "182"
+    "sha256": "4a86b618ba4e8b99589d1dff13568e3bbc719c6dd96820dc76ad6c3f05b7c902",
+    "source": "https://github.com/GhoulRabbit/finite-turan-spectrum/tree/8014b4f0fdc47a5694b1e353fcf5babc48ee3a75",
+    "subject": "geometry",
+    "summary": "As the uniformity varies, single forbidden hypergraphs have exactly the codegree Turán densities admitting nondeterministic lower approximation in exponential time. For k ≥ 3, time exponent c < k − 1 suffices.",
+    "title": "A computational characterization of Turán densities of finite families",
+    "url": "https://ghoulrabbit.github.io/finite-turan-spectrum/",
+    "version": "v2.0",
+    "zh": "有限禁图族图兰密度的计算刻画",
+    "display": "180",
+    "merged": [
+      {
+        "id": "176",
+        "title": "Prescribed algebraic codegree densities of single hypergraphs",
+        "zh": "单个禁图的指定代数共度图兰密度",
+        "subject": "geometry",
+        "author": "Nie, Zirun",
+        "version": "v2.0",
+        "date": "2026-12-29",
+        "revision": "2026-12-29",
+        "summary": "For every k ≥ 3, each real algebraic number in [0,1) is the codegree Turán density of a single finite k-uniform hypergraph. The triple construction recovers pair symbols from neighborhoods.",
+        "url": "https://ghoulrabbit.github.io/algebraic-single-codegree-densities/",
+        "pdf": "https://ghoulrabbit.github.io/algebraic-single-codegree-densities/paper.pdf",
+        "repository": "https://github.com/GhoulRabbit/algebraic-single-codegree-densities",
+        "commit": "d049945a330e89c0b732396a13cfe8ccd1a0edbc",
+        "source": "https://github.com/GhoulRabbit/algebraic-single-codegree-densities/tree/d049945a330e89c0b732396a13cfe8ccd1a0edbc",
+        "lean": null,
+        "sha256": "48febb362c8c7690ae8a38bee5b425b3fc1f44469b1c56545ada606d2b01b4c0",
+        "canonical": "184",
+        "versions": [
+          {
+            "version": "v1.0",
+            "commit": "39f6ad2767a95fffb0e9bb5b18989882467a1e38",
+            "source": "https://github.com/GhoulRabbit/algebraic-single-codegree-densities/tree/39f6ad2767a95fffb0e9bb5b18989882467a1e38",
+            "tagUrl": "https://github.com/GhoulRabbit/algebraic-single-codegree-densities/tree/v1.0",
+            "sha256": "99986f8e393d7982200a5df8482bf32c57b177f5bd18885ada7e6638c17eebfe"
+          },
+          {
+            "version": "v2.0",
+            "commit": "d049945a330e89c0b732396a13cfe8ccd1a0edbc",
+            "source": "https://github.com/GhoulRabbit/algebraic-single-codegree-densities/tree/d049945a330e89c0b732396a13cfe8ccd1a0edbc",
+            "tagUrl": "https://github.com/GhoulRabbit/algebraic-single-codegree-densities/tree/v2.0",
+            "sha256": "48febb362c8c7690ae8a38bee5b425b3fc1f44469b1c56545ada606d2b01b4c0"
+          }
+        ]
+      },
+      {
+        "id": "179",
+        "title": "Differential equations and prescribed codegree Turán densities",
+        "zh": "微分方程与指定共度图兰密度",
+        "subject": "geometry",
+        "author": "Nie, Zirun",
+        "version": "v1.0",
+        "date": "2026-12-29",
+        "revision": "2026-12-29",
+        "summary": "For every k ≥ 3, we realize each number in [0,1) given by a regular rational polynomial boundary value problem as the codegree Turán density of one finite k-graph. Examples include 1/e, π/4 and log 2.",
+        "url": "https://ghoulrabbit.github.io/differential-equations-codegree-turan/",
+        "pdf": "https://ghoulrabbit.github.io/differential-equations-codegree-turan/paper.pdf",
+        "repository": "https://github.com/GhoulRabbit/differential-equations-codegree-turan",
+        "commit": "e351dd8d57e28faf9a5c5c60ac275158368e0309",
+        "source": "https://github.com/GhoulRabbit/differential-equations-codegree-turan/tree/e351dd8d57e28faf9a5c5c60ac275158368e0309",
+        "lean": null,
+        "sha256": "a7610b4486a649951e8acb2111dbd47e1e1865343b1bbeaa5e02a1e3b4768c17",
+        "canonical": "184",
+        "versions": [
+          {
+            "version": "v1.0",
+            "commit": "e351dd8d57e28faf9a5c5c60ac275158368e0309",
+            "source": "https://github.com/GhoulRabbit/differential-equations-codegree-turan/tree/e351dd8d57e28faf9a5c5c60ac275158368e0309",
+            "tagUrl": "https://github.com/GhoulRabbit/differential-equations-codegree-turan/tree/v1.0",
+            "sha256": "a7610b4486a649951e8acb2111dbd47e1e1865343b1bbeaa5e02a1e3b4768c17"
+          }
+        ]
+      },
+      {
+        "id": "183",
+        "title": "Computing Turán densities under general uniformity conditions",
+        "zh": "一般均匀性条件下图兰密度的计算",
+        "subject": "geometry",
+        "author": "Nie, Zirun",
+        "version": "v1.0",
+        "date": "2026-12-29",
+        "revision": "2026-12-29",
+        "summary": "Every minimum degree Turán density and every Turán density for a system of position restrictions is computable for finite forbidden families. The algorithm maximizes over finite tables of size polynomial in the reciprocal error at fixed uniformity.",
+        "url": "https://ghoulrabbit.github.io/computable-turan-densities/",
+        "pdf": "https://ghoulrabbit.github.io/computable-turan-densities/paper.pdf",
+        "repository": "https://github.com/GhoulRabbit/computable-turan-densities",
+        "commit": "90ff428009c7e812eb19f85832985fc8c6e9b21d",
+        "source": "https://github.com/GhoulRabbit/computable-turan-densities/tree/90ff428009c7e812eb19f85832985fc8c6e9b21d",
+        "lean": null,
+        "sha256": "037d61e7343b5f523be91f182b77a93701aeea3450f3de610a483a4a9a988c76",
+        "canonical": "184",
+        "versions": [
+          {
+            "version": "v1.0",
+            "commit": "90ff428009c7e812eb19f85832985fc8c6e9b21d",
+            "source": "https://github.com/GhoulRabbit/computable-turan-densities/tree/90ff428009c7e812eb19f85832985fc8c6e9b21d",
+            "tagUrl": "https://github.com/GhoulRabbit/computable-turan-densities/tree/v1.0",
+            "sha256": "037d61e7343b5f523be91f182b77a93701aeea3450f3de610a483a4a9a988c76"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "182",
@@ -92,7 +166,7 @@
     "source": "https://github.com/GhoulRabbit/computation-single-turan-spectra/tree/e39d163bf9b4c2d5791351acdf206fe13a8b9f12",
     "lean": null,
     "sha256": "d0f16f18871ef8ceedb2773791a46f4e48d67fe72ed7bd3684f82d333a83398d",
-    "display": "181"
+    "display": "179"
   },
   {
     "id": "181",
@@ -111,7 +185,7 @@
     "source": "https://github.com/GhoulRabbit/single-turan-four-ninths/tree/0bf45da47808bad388509fe400c59e2712086f9a",
     "lean": null,
     "sha256": "52363a1019d00a9326c751dff526bde5fedef8694d7893b7f92cf1fe7e9e9952",
-    "display": "180"
+    "display": "178"
   },
   {
     "id": "180",
@@ -130,26 +204,7 @@
     "source": "https://github.com/GhoulRabbit/rational-single-turan-near-one/tree/74199defe64cec1fbbb34328d0c358b0b6635c86",
     "lean": null,
     "sha256": "4007fb81a858a747ab0c930cbf6b397a7c9c3f0eaac47306070008acacd590e8",
-    "display": "179"
-  },
-  {
-    "id": "179",
-    "title": "Differential equations and prescribed codegree Turán densities",
-    "zh": "微分方程与指定共度图兰密度",
-    "subject": "geometry",
-    "author": "Nie, Zirun",
-    "version": "v1.0",
-    "date": "2026-12-29",
-    "revision": "2026-12-29",
-    "summary": "For every k ≥ 3, we realize each number in [0,1) given by a regular rational polynomial boundary value problem as the codegree Turán density of one finite k-graph. Examples include 1/e, π/4 and log 2.",
-    "url": "https://ghoulrabbit.github.io/differential-equations-codegree-turan/",
-    "pdf": "https://ghoulrabbit.github.io/differential-equations-codegree-turan/paper.pdf",
-    "repository": "https://github.com/GhoulRabbit/differential-equations-codegree-turan",
-    "commit": "e351dd8d57e28faf9a5c5c60ac275158368e0309",
-    "source": "https://github.com/GhoulRabbit/differential-equations-codegree-turan/tree/e351dd8d57e28faf9a5c5c60ac275158368e0309",
-    "lean": null,
-    "sha256": "a7610b4486a649951e8acb2111dbd47e1e1865343b1bbeaa5e02a1e3b4768c17",
-    "display": "178"
+    "display": "177"
   },
   {
     "id": "178",
@@ -168,7 +223,7 @@
     "source": "https://github.com/GhoulRabbit/exact-single-degree-turan/tree/d8ce8bfd837883af51d95f4576c44fd930dd50b5",
     "lean": null,
     "sha256": "4a715493f869df5da3e728f0bed3436e5bc1f2a731acec7f07729914e862a4ef",
-    "display": "177"
+    "display": "176"
   },
   {
     "id": "177",
@@ -187,25 +242,6 @@
     "source": "https://github.com/GhoulRabbit/tree-suspensions-degree-turan/tree/e045ebea3c8cd37f10c8dfa91fdfcb3fb352142a",
     "lean": null,
     "sha256": "a8fec5ba5e7a30e4d7bd750e7ab3b4c4af8ede5bff6c789f484a95c4610fdabf",
-    "display": "176"
-  },
-  {
-    "id": "176",
-    "title": "Prescribed algebraic codegree densities of single hypergraphs",
-    "zh": "单个禁图的指定代数共度图兰密度",
-    "subject": "geometry",
-    "author": "Nie, Zirun",
-    "version": "v2.0",
-    "date": "2026-12-29",
-    "revision": "2026-12-29",
-    "summary": "For every k ≥ 3, each real algebraic number in [0,1) is the codegree Turán density of a single finite k-uniform hypergraph. The triple construction recovers pair symbols from neighborhoods.",
-    "url": "https://ghoulrabbit.github.io/algebraic-single-codegree-densities/",
-    "pdf": "https://ghoulrabbit.github.io/algebraic-single-codegree-densities/paper.pdf",
-    "repository": "https://github.com/GhoulRabbit/algebraic-single-codegree-densities",
-    "commit": "d049945a330e89c0b732396a13cfe8ccd1a0edbc",
-    "source": "https://github.com/GhoulRabbit/algebraic-single-codegree-densities/tree/d049945a330e89c0b732396a13cfe8ccd1a0edbc",
-    "lean": null,
-    "sha256": "48febb362c8c7690ae8a38bee5b425b3fc1f44469b1c56545ada606d2b01b4c0",
     "display": "175"
   },
   {

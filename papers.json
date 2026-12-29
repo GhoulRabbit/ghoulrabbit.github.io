@@ -1474,7 +1474,14 @@
     "source": "https://github.com/GhoulRabbit/w-state-bond-dimension/tree/5a7151c62ff9a55727393d91ae9daa32a5d28cec",
     "lean": "https://github.com/GhoulRabbit/w-state-bond-dimension/blob/5a7151c62ff9a55727393d91ae9daa32a5d28cec/README.md",
     "sha256": "f6cb80c9c8acada1b41d3050e68afac4e6df37baef44958a06f7cdda65f43b46",
-    "display": "112"
+    "display": "112",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "de2e459643e7246bc6ab9fab688f1b57879af237",
+      "tagUrl": "https://github.com/GhoulRabbit/w-state-bond-dimension/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/w-state-bond-dimension/blob/de2e459643e7246bc6ab9fab688f1b57879af237/lean/README.md",
+      "paperCommit": "5a7151c62ff9a55727393d91ae9daa32a5d28cec"
+    }
   },
   {
     "id": "111",
@@ -1979,7 +1986,14 @@
     "source": "https://github.com/GhoulRabbit/minimal-conjugacy-infinite-torus/tree/89674071102db76c27b2a2b5d53bfd3994e8b098",
     "lean": "https://github.com/GhoulRabbit/minimal-conjugacy-infinite-torus/blob/89674071102db76c27b2a2b5d53bfd3994e8b098/lean/README.md",
     "sha256": "97e405be26feeec88d55c11ee8791787af8df18c6253b01e779026337037d915",
-    "display": "76"
+    "display": "76",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "fc9867fbf18198658565ff3f11208e2518f774a2",
+      "tagUrl": "https://github.com/GhoulRabbit/minimal-conjugacy-infinite-torus/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/minimal-conjugacy-infinite-torus/blob/fc9867fbf18198658565ff3f11208e2518f774a2/lean/README.md",
+      "paperCommit": "89674071102db76c27b2a2b5d53bfd3994e8b098"
+    }
   },
   {
     "id": "38",
@@ -2346,7 +2360,14 @@
     "source": "https://github.com/GhoulRabbit/quantum-erasure-hypercontractivity/tree/65216130a0c04e816327a94b0f8459c042c9611f",
     "lean": "https://github.com/GhoulRabbit/quantum-erasure-hypercontractivity/blob/65216130a0c04e816327a94b0f8459c042c9611f/lean/README.md",
     "sha256": "a8144c726075f33ba1e3092494f4015c8dc5727cdb0549b3f62531affb4739b4",
-    "display": "74"
+    "display": "74",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "389f2d7612a5fd77229b8d510185b4b7a51786bd",
+      "tagUrl": "https://github.com/GhoulRabbit/quantum-erasure-hypercontractivity/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/quantum-erasure-hypercontractivity/blob/389f2d7612a5fd77229b8d510185b4b7a51786bd/lean/README.md",
+      "paperCommit": "65216130a0c04e816327a94b0f8459c042c9611f"
+    }
   },
   {
     "id": "69",
@@ -2789,7 +2810,14 @@
     "source": "https://github.com/GhoulRabbit/fixed-field-bases/tree/bac479e26552ea0b784cf393cc0bfdc2c0570eb6",
     "lean": "https://github.com/GhoulRabbit/fixed-field-bases/blob/bac479e26552ea0b784cf393cc0bfdc2c0570eb6/lean/README.md",
     "sha256": "2c48479fd2de7b48043c5199f3d2960c3eb1e385ecd7270ff632802660f1ad05",
-    "display": "68"
+    "display": "68",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "ad981e8e415bd3c0d5762bcfc72cfe6e1051a55d",
+      "tagUrl": "https://github.com/GhoulRabbit/fixed-field-bases/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/fixed-field-bases/blob/ad981e8e415bd3c0d5762bcfc72cfe6e1051a55d/lean/README.md",
+      "paperCommit": "bac479e26552ea0b784cf393cc0bfdc2c0570eb6"
+    }
   },
   {
     "id": "67",
@@ -2860,7 +2888,14 @@
     "source": "https://github.com/GhoulRabbit/sjt-lr-separation/tree/5d4eca0999f208f49ad5c97c152ae97205a601da",
     "lean": "https://github.com/GhoulRabbit/sjt-lr-separation/blob/5d4eca0999f208f49ad5c97c152ae97205a601da/lean/README.md",
     "sha256": "9538390b1330effdef429d530075555ef630986d0321f838ab829783f7115d59",
-    "display": "65"
+    "display": "65",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "a16716803627d9711f4505f6e07388ab2bbba35a",
+      "tagUrl": "https://github.com/GhoulRabbit/sjt-lr-separation/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/sjt-lr-separation/blob/a16716803627d9711f4505f6e07388ab2bbba35a/lean/README.md",
+      "paperCommit": "5d4eca0999f208f49ad5c97c152ae97205a601da"
+    }
   },
   {
     "id": "F6",

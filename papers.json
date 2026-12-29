@@ -567,7 +567,14 @@
     "source": "https://github.com/GhoulRabbit/arithmetic-tensor-square-test/tree/08dc66aadec5d273dcab9a9cf437753081952ed2",
     "lean": "https://github.com/GhoulRabbit/arithmetic-tensor-square-test/blob/08dc66aadec5d273dcab9a9cf437753081952ed2/README.md",
     "sha256": "e2499b601c0611a01c4ee32dcd55ef7c17ef8829b1fd1cef632c7ac8fa93d9e8",
-    "display": "156"
+    "display": "156",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "96d48ed3f9c6062653687dc22b1a2151a468df2b",
+      "tagUrl": "https://github.com/GhoulRabbit/arithmetic-tensor-square-test/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/arithmetic-tensor-square-test/blob/96d48ed3f9c6062653687dc22b1a2151a468df2b/lean/README.md",
+      "paperCommit": "08dc66aadec5d273dcab9a9cf437753081952ed2"
+    }
   },
   {
     "id": "155",
@@ -2136,7 +2143,14 @@
     "source": "https://github.com/GhoulRabbit/schmidt-ordering-one-bit/tree/592dcad800c7d0ba58fefb619da6f1d8b10716bc",
     "lean": "https://github.com/GhoulRabbit/schmidt-ordering-one-bit/blob/592dcad800c7d0ba58fefb619da6f1d8b10716bc/lean/README.md",
     "sha256": "880849954a5f4aad2ffb5aa04a262b4011cc8579271bd92348bc16f237d482ad",
-    "display": "86"
+    "display": "86",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "4ef2850de1ce87ada6cae1af49e33a0b02cc5f06",
+      "tagUrl": "https://github.com/GhoulRabbit/schmidt-ordering-one-bit/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/schmidt-ordering-one-bit/blob/4ef2850de1ce87ada6cae1af49e33a0b02cc5f06/lean/README.md",
+      "paperCommit": "592dcad800c7d0ba58fefb619da6f1d8b10716bc"
+    }
   },
   {
     "id": "85",
@@ -2366,7 +2380,14 @@
     "source": "https://github.com/GhoulRabbit/finite-quotient-degrees/tree/f633613647f4fbdd2919889d2e53567d4754b295",
     "lean": "https://github.com/GhoulRabbit/finite-quotient-degrees/blob/f633613647f4fbdd2919889d2e53567d4754b295/lean/README.md",
     "sha256": "7256e4aa180ec8189f2759aacd24d043b94a9a041af9e9ade3e161b453503e4e",
-    "display": "81"
+    "display": "81",
+    "leanRelease": {
+      "tag": "lean-v4.37.1",
+      "commit": "8abf0c38480a6b83fa9ba588308812baea6aabb1",
+      "tagUrl": "https://github.com/GhoulRabbit/finite-quotient-degrees/tree/lean-v4.37.1",
+      "guide": "https://github.com/GhoulRabbit/finite-quotient-degrees/blob/8abf0c38480a6b83fa9ba588308812baea6aabb1/lean/README.md",
+      "paperCommit": "f633613647f4fbdd2919889d2e53567d4754b295"
+    }
   },
   {
     "id": "80",

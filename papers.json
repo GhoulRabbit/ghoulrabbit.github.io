@@ -1,5 +1,23 @@
 [
   {
+    "id": "181",
+    "title": "A right neighborhood of 4∕9 in the closure of the single Turán spectrum",
+    "zh": "单个三元禁图图兰密度谱闭包中九分之四的右邻域",
+    "subject": "geometry",
+    "author": "Nie, Zirun",
+    "version": "v1.0",
+    "date": "2026-12-29",
+    "revision": "2026-12-29",
+    "summary": "The closure of the Turán densities of single finite 3-graphs contains [4/9, 4/9 + ε] for some ε > 0. This answers both questions of Wanfang Chen and Xizhi Liu on the local spectrum above 4/9.",
+    "url": "https://ghoulrabbit.github.io/single-turan-four-ninths/",
+    "pdf": "https://ghoulrabbit.github.io/single-turan-four-ninths/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/single-turan-four-ninths",
+    "commit": "7ecf4692f4b9a00675764cf07ca06fa9a34b11e2",
+    "source": "https://github.com/GhoulRabbit/single-turan-four-ninths/tree/7ecf4692f4b9a00675764cf07ca06fa9a34b11e2",
+    "lean": null,
+    "sha256": "202af88f98964d49f20e161f73ad51abf82411b38ede8f4a8a65c8da53b21919"
+  },
+  {
     "id": "180",
     "title": "Rational Turán densities of single hypergraphs near one",
     "zh": "靠近一的单个禁图有理图兰密度",

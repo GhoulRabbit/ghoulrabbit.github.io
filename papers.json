@@ -1,6 +1,25 @@
 [
   {
     "author": "Nie, Zirun",
+    "commit": "c3a0775aba958138199f1f779198bac87b515899",
+    "date": "2026-12-31",
+    "id": "210",
+    "lean": null,
+    "pdf": "https://ghoulrabbit.github.io/trilinear-forms-effective-rank/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/trilinear-forms-effective-rank",
+    "revision": "2026-12-31",
+    "sha256": "0c25648e39002082cb6c54e3a2f0ca53e5db8c8432ab9173ba8f6869b951ab98",
+    "source": "https://github.com/GhoulRabbit/trilinear-forms-effective-rank/tree/c3a0775aba958138199f1f779198bac87b515899",
+    "subject": "analysis",
+    "summary": "For large d, every real d × d × d tensor has spectral norm at least 1.13739/d times its Frobenius norm. The normalized gap is at least cη/(1 + log(d/r)) for (2 + η) log₂ d ≤ r ≤ d. We obtain matching bounds for the mean anticommutator error at fixed effective rank.",
+    "title": "Anticommutation at fixed effective rank and gaps for real trilinear forms",
+    "url": "https://ghoulrabbit.github.io/trilinear-forms-effective-rank/",
+    "version": "v1.0",
+    "zh": "固定有效秩下的反对易关系与实三线性型间隙",
+    "display": "210"
+  },
+  {
+    "author": "Nie, Zirun",
     "commit": "d568c01a5690c3c887d68674f24c38fe597c33d7",
     "date": "2026-12-31",
     "id": "209",

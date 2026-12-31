@@ -1,6 +1,25 @@
 [
   {
     "author": "Nie, Zirun",
+    "commit": "9d53e33cba84ededcd38e4277453eb3958b51ccf",
+    "date": "2026-12-31",
+    "id": "205",
+    "lean": null,
+    "pdf": "https://ghoulrabbit.github.io/gaussian-affinity-total-variation/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/gaussian-affinity-total-variation",
+    "revision": "2026-12-31",
+    "sha256": "e315c29a2c12cf193392fb635d50f1f228911f2331e3de8e2bcd8b210df510bf",
+    "source": "https://github.com/GhoulRabbit/gaussian-affinity-total-variation/tree/9d53e33cba84ededcd38e4277453eb3958b51ccf",
+    "subject": "analysis",
+    "summary": "We determine the range of total variation for Gaussian laws at fixed Hellinger affinity, the maximizing covariance ranks for equal means and the optimal constants in the relative covariance comparison of Devroye, Mehrabian and Reddad. The same proof yields sharp first absolute moments for Gaussian quadratics and answers Eriksson’s question for gamma shapes below one half.",
+    "title": "Sharp total variation bounds at fixed Gaussian affinity and first moments of quadratic polynomials",
+    "url": "https://ghoulrabbit.github.io/gaussian-affinity-total-variation/",
+    "version": "v1.0",
+    "zh": "给定 Hellinger 亲和度时高斯分布的全变差锐界与二次多项式的一阶绝对矩",
+    "display": "205"
+  },
+  {
+    "author": "Nie, Zirun",
     "commit": "5dfd4501162bc48ceaf7b26fa76be1d6d226516a",
     "date": "2026-12-31",
     "id": "204",

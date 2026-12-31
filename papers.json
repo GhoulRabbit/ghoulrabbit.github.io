@@ -2809,29 +2809,29 @@
     }
   },
   {
-    "id": "85",
-    "title": "Sharp cuts and a power saving for Yang's eigenvalue conjecture",
-    "zh": "杨振宁特征值猜想的精确阶数与比例区间的幂次改进",
-    "subject": "physics",
     "author": "Nie, Zirun",
-    "version": "v6.0",
+    "commit": "fc171135d789be60c5f4b543912fc37567785201",
     "date": "2026-12-17",
-    "revision": "2026-12-27",
-    "summary": "For Yang's fermionic eigenvalue conjecture at proportional cuts, the loss over the paired value decreases from order M^(1/2) to O(M^(49/200)) in all parities. The seventh and eighth cuts are sharp for even N and M at all sufficiently large M.",
-    "url": "https://ghoulrabbit.github.io/yang-pairing-fixed-order/",
+    "id": "85",
+    "lean": "https://github.com/GhoulRabbit/yang-pairing-fixed-order/blob/fc171135d789be60c5f4b543912fc37567785201/lean/README.md",
     "pdf": "https://ghoulrabbit.github.io/yang-pairing-fixed-order/paper.pdf",
     "repository": "https://github.com/GhoulRabbit/yang-pairing-fixed-order",
-    "commit": "1ab353b8d39fc35e27b6a8d73d2d4aae59e5e1ca",
-    "source": "https://github.com/GhoulRabbit/yang-pairing-fixed-order/tree/1ab353b8d39fc35e27b6a8d73d2d4aae59e5e1ca",
-    "lean": "https://github.com/GhoulRabbit/yang-pairing-fixed-order/blob/1ab353b8d39fc35e27b6a8d73d2d4aae59e5e1ca/README.md",
-    "sha256": "47b5629ecc8d32fdcda962c83add16ac5e852a41ab04992e2479aecfc48fba89",
+    "revision": "2026-12-31",
+    "sha256": "31f3d1209ed722d0ccbed287bbf3f71de3eb883dbec451c908c593b79787f41b",
+    "source": "https://github.com/GhoulRabbit/yang-pairing-fixed-order/tree/fc171135d789be60c5f4b543912fc37567785201",
+    "subject": "physics",
+    "summary": "For every nontrivial even cut, Yang’s formula holds once the even particle and hole counts are sufficiently large. The full set of maximizers consists of pure pairing states. We remove the growth restriction in the argument of Zhao and Yu by controlling normalized mixed creation and annihilation operators.",
+    "title": "Yang's eigenvalue conjecture for even cuts with unrestricted degree ratios",
+    "url": "https://ghoulrabbit.github.io/yang-pairing-fixed-order/",
+    "version": "v7.0",
+    "zh": "无次数比例限制的费米子偶数切分与杨振宁最大特征值猜想",
     "display": "85",
     "leanRelease": {
       "tag": "lean-v4.37.1",
       "commit": "4ece08a46c35581eef1a54de09f5b86ccdadc497",
       "tagUrl": "https://github.com/GhoulRabbit/yang-pairing-fixed-order/tree/lean-v4.37.1",
       "guide": "https://github.com/GhoulRabbit/yang-pairing-fixed-order/blob/4ece08a46c35581eef1a54de09f5b86ccdadc497/lean/README.md",
-      "paperCommit": "1ab353b8d39fc35e27b6a8d73d2d4aae59e5e1ca"
+      "paperCommit": "fc171135d789be60c5f4b543912fc37567785201"
     }
   },
   {

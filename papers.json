@@ -1,6 +1,25 @@
 [
   {
     "author": "Nie, Zirun",
+    "commit": "eca916899bdc69e319ddbada16619d06d550a263",
+    "date": "2026-12-31",
+    "id": "213",
+    "lean": null,
+    "pdf": "https://ghoulrabbit.github.io/plancherel-information-fluctuations/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/plancherel-information-fluctuations",
+    "revision": "2026-12-31",
+    "sha256": "71317f4e2dc72f0c935a22cee168d52ca88ab86d978e0ce4fab77bfac1ea446d",
+    "source": "https://github.com/GhoulRabbit/plancherel-information-fluctuations/tree/eca916899bdc69e319ddbada16619d06d550a263",
+    "subject": "groups",
+    "summary": "We answer Nwabuisi’s central limit question for the information of a Plancherel random partition. At fixed rank n the fluctuation scale is n^(1/4). The limiting variance is within 10^(-17) of 0.373850305510421636.",
+    "title": "Gaussian fluctuations of Plancherel information",
+    "url": "https://ghoulrabbit.github.io/plancherel-information-fluctuations/",
+    "version": "v1.0",
+    "zh": "普朗歇雷尔信息量的高斯涨落",
+    "display": "213"
+  },
+  {
+    "author": "Nie, Zirun",
     "commit": "6f2eff53b4ee41839a9dd89f11865d9dcbfb12fb",
     "date": "2026-12-31",
     "id": "212",

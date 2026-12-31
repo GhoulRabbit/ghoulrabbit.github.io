@@ -1,6 +1,25 @@
 [
   {
     "author": "Nie, Zirun",
+    "commit": "437d20a202160ae14e33971d2e74c3cac92f4c07",
+    "date": "2026-12-31",
+    "id": "191",
+    "lean": null,
+    "pdf": "https://ghoulrabbit.github.io/galton-watson-speed-nonanalyticity/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/galton-watson-speed-nonanalyticity",
+    "revision": "2026-12-31",
+    "sha256": "6979ed3da01e4fe313be084e186a11837bf0a634ebbaa6e515516413dd962afe",
+    "source": "https://github.com/GhoulRabbit/galton-watson-speed-nonanalyticity/tree/437d20a202160ae14e33971d2e74c3cac92f4c07",
+    "subject": "analysis",
+    "summary": "We answer Question 2.2 of Lyons, Pemantle and Peres in the negative. Even with bounded offspring and no leaves, the speed of biased random walk and the dimension of harmonic measure can both have Taylor radius zero at simple random walk.",
+    "title": "Nonanalyticity of speed and harmonic dimension on Galton–Watson trees",
+    "url": "https://ghoulrabbit.github.io/galton-watson-speed-nonanalyticity/",
+    "version": "v1.0",
+    "zh": "Galton–Watson 树上游走速度与调和测度维数的非解析性",
+    "display": "191"
+  },
+  {
+    "author": "Nie, Zirun",
     "commit": "0d2fca91517d0a2cee4cede132afb2f317225af4",
     "date": "2026-12-31",
     "id": "190",

@@ -2835,29 +2835,29 @@
     }
   },
   {
-    "id": "84",
-    "title": "Wigner negativity near coherent states and a three-mode counterexample",
-    "zh": "相干态附近的维格纳负性与三模反例",
-    "subject": "physics",
     "author": "Nie, Zirun",
-    "version": "v1.0",
+    "commit": "b9f353ea6fc3bb8d655c07397b47046e53d482b5",
     "date": "2026-12-17",
-    "revision": "2026-12-22",
-    "summary": "Wigner negativity and order-one-half Husimi entropy. Trace-norm stability in one mode, a sharp cross-Wigner estimate and three-mode counterexamples to the proposed multimode bound. Partial Lean verification.",
-    "url": "https://ghoulrabbit.github.io/wigner-husimi-local/",
+    "id": "84",
+    "lean": "https://github.com/GhoulRabbit/wigner-husimi-local/blob/b9f353ea6fc3bb8d655c07397b47046e53d482b5/lean/README.md",
     "pdf": "https://ghoulrabbit.github.io/wigner-husimi-local/paper.pdf",
     "repository": "https://github.com/GhoulRabbit/wigner-husimi-local",
-    "commit": "2388c95095a6b09f942d5648fa351491533f6113",
-    "source": "https://github.com/GhoulRabbit/wigner-husimi-local/tree/2388c95095a6b09f942d5648fa351491533f6113",
-    "lean": "https://github.com/GhoulRabbit/wigner-husimi-local/blob/2388c95095a6b09f942d5648fa351491533f6113/lean/README.md",
-    "sha256": "84ac8698b39958cb3d5506fdc955fb93201f1194318599ea97a3be2dd7c8e4cf",
+    "revision": "2026-12-31",
+    "sha256": "e7d8ac389ac408483b96d57168852f8a8de07488fe2eabf14f085af14a5dbc15",
+    "source": "https://github.com/GhoulRabbit/wigner-husimi-local/tree/b9f353ea6fc3bb8d655c07397b47046e53d482b5",
+    "subject": "physics",
+    "summary": "We prove one-mode trace-norm stability near coherent states for mixed states without an energy cutoff. We obtain pure attainment and compactness modulo displacements for normalized pure maximizing sequences. Version 1.1 corrects the attribution of prior bounds and examples.",
+    "title": "Local stability and compactness for the Wigner–Husimi inequality",
+    "url": "https://ghoulrabbit.github.io/wigner-husimi-local/",
+    "version": "v1.1",
+    "zh": "维格纳与 Husimi 不等式的局部稳定性和紧致性",
     "display": "84",
     "leanRelease": {
       "tag": "lean-v4.37.1",
       "commit": "48b330e8942e4b258ba6d02793a571d993d19b97",
       "tagUrl": "https://github.com/GhoulRabbit/wigner-husimi-local/tree/lean-v4.37.1",
       "guide": "https://github.com/GhoulRabbit/wigner-husimi-local/blob/48b330e8942e4b258ba6d02793a571d993d19b97/lean/README.md",
-      "paperCommit": "2388c95095a6b09f942d5648fa351491533f6113"
+      "paperCommit": "b9f353ea6fc3bb8d655c07397b47046e53d482b5"
     }
   },
   {

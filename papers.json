@@ -1,6 +1,25 @@
 [
   {
     "author": "Nie, Zirun",
+    "commit": "6f2eff53b4ee41839a9dd89f11865d9dcbfb12fb",
+    "date": "2026-12-31",
+    "id": "212",
+    "lean": null,
+    "pdf": "https://ghoulrabbit.github.io/tree-retracts-sidorenko-smoothness/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/tree-retracts-sidorenko-smoothness",
+    "revision": "2026-12-31",
+    "sha256": "7e2611029ba4e62c4658fb81e3c559dc3e2473801b16bef43edde10ca76163c5",
+    "source": "https://github.com/GhoulRabbit/tree-retracts-sidorenko-smoothness/tree/6f2eff53b4ee41839a9dd89f11865d9dcbfb12fb",
+    "subject": "groups",
+    "summary": "A counterexample to Li and Szegedy's Conjecture 4.3 on eight vertices and a complete classification of the bipartite generalized theta graphs in which every tree retract is smooth.",
+    "title": "Tree retracts and smoothness in Sidorenko graphs",
+    "url": "https://ghoulrabbit.github.io/tree-retracts-sidorenko-smoothness/",
+    "version": "v1.0",
+    "zh": "Sidorenko 图中树的收缩与光滑性",
+    "display": "212"
+  },
+  {
+    "author": "Nie, Zirun",
     "commit": "23c6f64f23ea0056176bfb199be3d3dc8483511b",
     "date": "2026-12-31",
     "id": "211",

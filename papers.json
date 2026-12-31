@@ -1,6 +1,25 @@
 [
   {
     "author": "Nie, Zirun",
+    "commit": "89895703cb8f80c2602192ebeb5efb96c187afb8",
+    "date": "2026-12-31",
+    "id": "200",
+    "lean": null,
+    "pdf": "https://ghoulrabbit.github.io/random-braids-alexander-zeros/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/random-braids-alexander-zeros",
+    "revision": "2026-12-31",
+    "sha256": "4dbe523447fe52633efa62f15a4e1ef71b0b1d71ffaa2e604f458dff162e03a5",
+    "source": "https://github.com/GhoulRabbit/random-braids-alexander-zeros/tree/89895703cb8f80c2602192ebeb5efb96c187afb8",
+    "subject": "geometry",
+    "summary": "Dunfield and Tiozzo’s weak convergence and right-arc predictions hold. Their left-arc and circle masses are strict underestimates. We determine a periodic asymptotic and Poisson statistics near −1, and prove a limiting Alexander zero law for signed walks on every braid group with at least three strands.",
+    "title": "Alexander zeros of random braids on any number of strands",
+    "url": "https://ghoulrabbit.github.io/random-braids-alexander-zeros/",
+    "version": "v1.0",
+    "zh": "任意股数随机辫子的 Alexander 零点",
+    "display": "200"
+  },
+  {
+    "author": "Nie, Zirun",
     "commit": "8f500c0e244961f7e1fd5eb791710e6b7a0361ec",
     "date": "2026-12-31",
     "id": "199",

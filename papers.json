@@ -1,6 +1,25 @@
 [
   {
     "author": "Nie, Zirun",
+    "commit": "89de8095876d83f46fa1f9e9c7e3a4743301f196",
+    "date": "2026-12-31",
+    "id": "192",
+    "lean": null,
+    "pdf": "https://ghoulrabbit.github.io/plancherel-tensor-squares/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/plancherel-tensor-squares",
+    "revision": "2026-12-31",
+    "sha256": "5035385be0b9d82a41865c18d8e73ffc45701d7829cd7441f14441fed9381c8b",
+    "source": "https://github.com/GhoulRabbit/plancherel-tensor-squares/tree/89de8095876d83f46fa1f9e9c7e3a4743301f196",
+    "subject": "groups",
+    "summary": "For an independent Plancherel source and target of size n, the target is missing from the tensor square with probability exp(−n log log n + O(n)). The same rate holds for failure of simultaneous large multiplicities in the symmetric and exterior squares.",
+    "title": "Vanishing in Plancherel tensor squares",
+    "url": "https://ghoulrabbit.github.io/plancherel-tensor-squares/",
+    "version": "v1.0",
+    "zh": "普朗歇雷尔分布下张量平方中重数为零的概率",
+    "display": "192"
+  },
+  {
+    "author": "Nie, Zirun",
     "commit": "437d20a202160ae14e33971d2e74c3cac92f4c07",
     "date": "2026-12-31",
     "id": "191",

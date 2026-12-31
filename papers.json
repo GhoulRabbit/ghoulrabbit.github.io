@@ -1,6 +1,25 @@
 [
   {
     "author": "Nie, Zirun",
+    "commit": "0a1dafc34331d8e679b4d42b4730e2f8a24cffb3",
+    "date": "2026-12-31",
+    "id": "190",
+    "lean": null,
+    "pdf": "https://ghoulrabbit.github.io/spherical-polars-constant-width/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/spherical-polars-constant-width",
+    "revision": "2026-12-30",
+    "sha256": "d6637ef511edf4d1a00bd6ed7ef850b14e885ddfa26dd684e2fb35908b123c09",
+    "source": "https://github.com/GhoulRabbit/spherical-polars-constant-width/tree/0a1dafc34331d8e679b4d42b4730e2f8a24cffb3",
+    "subject": "geometry",
+    "summary": "For Schramm’s Problem 2 the lower bound on the limiting minimum volume radius for width two rises from 0.85607 to 0.86328840. The upper bound on the exponential base for illumination drops from 1.18468 to 1.17741089.",
+    "title": "Spherical polars and the volume of bodies of constant width",
+    "url": "https://ghoulrabbit.github.io/spherical-polars-constant-width/",
+    "version": "v1.0",
+    "zh": "球面极体与等宽凸体的体积",
+    "display": "190"
+  },
+  {
+    "author": "Nie, Zirun",
     "commit": "6ff3af9f067e380f965f34ee3d57a52573063a20",
     "date": "2026-12-30",
     "id": "189",

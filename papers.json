@@ -1,6 +1,25 @@
 [
   {
     "author": "Nie, Zirun",
+    "commit": "14b8ef38542c154e8efbef25066a23a9c8cff820",
+    "date": "2026-12-31",
+    "id": "195",
+    "lean": null,
+    "pdf": "https://ghoulrabbit.github.io/affine-quermassintegrals-borel-stability/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/affine-quermassintegrals-borel-stability",
+    "revision": "2026-12-31",
+    "sha256": "7d184e9a8afd06fad78ba6ee746d8150d6295d5e31b79f3cf5bcb9af3338386e",
+    "source": "https://github.com/GhoulRabbit/affine-quermassintegrals-borel-stability/tree/14b8ef38542c154e8efbef25066a23a9c8cff820",
+    "subject": "geometry",
+    "summary": "The optimal stability exponent is 1/2 both in Abas’s question on Petty’s projection inequality for Borel sets and in Nguyen’s conjecture for the affine Sobolev inequality on BV. The geometric theorem covers every projection dimension.",
+    "title": "Sharp stability for affine quermassintegrals of Borel sets and the affine BV inequality",
+    "url": "https://ghoulrabbit.github.io/affine-quermassintegrals-borel-stability/",
+    "version": "v1.0",
+    "zh": "Borel 集仿射投影不等式与仿射 BV 不等式的锐稳定性",
+    "display": "195"
+  },
+  {
+    "author": "Nie, Zirun",
     "commit": "fde8639ff0054c48b260e83154f6beb317ce020d",
     "date": "2026-12-31",
     "id": "194",

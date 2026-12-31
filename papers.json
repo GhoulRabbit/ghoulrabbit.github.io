@@ -1,6 +1,25 @@
 [
   {
     "author": "Nie, Zirun",
+    "commit": "d568c01a5690c3c887d68674f24c38fe597c33d7",
+    "date": "2026-12-31",
+    "id": "209",
+    "lean": null,
+    "pdf": "https://ghoulrabbit.github.io/chen-multilinear-sharp-inequalities/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/chen-multilinear-sharp-inequalities",
+    "revision": "2026-12-31",
+    "sha256": "39b60ce5d9fb4453f371fbe7c762bf8ce8978131273e7fc20e12f83fda2abef3",
+    "source": "https://github.com/GhoulRabbit/chen-multilinear-sharp-inequalities/tree/d568c01a5690c3c887d68674f24c38fe597c33d7",
+    "subject": "analysis",
+    "summary": "The Cauchy profiles in the limiting Gressman inequality are optimal precisely when every normalized exponent is at most twice the dimension. We compute the exponentially small loss just above this threshold, including its prefactor. A simplex formula gives the sharp constant and all extremizers for arbitrary admissible exponents. The proof classifies joint mixability with sum one for beta laws with a common second parameter. For the trilinear distance product, finite polytopes recover the sharp constant and all nonnegative extremizers by limits.",
+    "title": "Sharp constants in Chen’s multilinear inequalities and couplings of beta laws",
+    "url": "https://ghoulrabbit.github.io/chen-multilinear-sharp-inequalities/",
+    "version": "v1.0",
+    "zh": "Ting Chen 多线性不等式的最优常数与 Beta 分布的耦合",
+    "display": "209"
+  },
+  {
+    "author": "Nie, Zirun",
     "commit": "6b98f17ebefb5cb610f04a627c4609aefbbe751e",
     "date": "2026-12-31",
     "id": "208",

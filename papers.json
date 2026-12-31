@@ -1,6 +1,25 @@
 [
   {
     "author": "Nie, Zirun",
+    "commit": "771cb65025579a5b3b57ede24475f2575697c8bd",
+    "date": "2026-12-31",
+    "id": "198",
+    "lean": null,
+    "pdf": "https://ghoulrabbit.github.io/finite-simple-quotients-surface-bundles/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/finite-simple-quotients-surface-bundles",
+    "revision": "2026-12-31",
+    "sha256": "6bc285eb4d211174a2a4183b259a1b0778ba671d1d25d5e7d729321638574890",
+    "source": "https://github.com/GhoulRabbit/finite-simple-quotients-surface-bundles/tree/771cb65025579a5b3b57ede24475f2575697c8bd",
+    "subject": "groups",
+    "summary": "For every fixed nonabelian finite simple group G, counting quotient kernels is parsimoniously #P-complete on closed hyperbolic surface bundles with the integral homology of S² × S¹. The reduction also preserves the count on a family of cyclic covers of density arbitrarily close to one.",
+    "title": "Counting finite simple quotients of hyperbolic surface bundles",
+    "url": "https://ghoulrabbit.github.io/finite-simple-quotients-surface-bundles/",
+    "version": "v1.0",
+    "zh": "双曲曲面丛的有限单群商计数",
+    "display": "198"
+  },
+  {
+    "author": "Nie, Zirun",
     "commit": "488a2104d14ae930da8fe5b5388f38cd32cd9753",
     "date": "2026-12-31",
     "id": "197",

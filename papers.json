@@ -1,6 +1,25 @@
 [
   {
     "author": "Nie, Zirun",
+    "commit": "085a4ca0db4ec0038bf9eab8c44d2857ec10efe1",
+    "date": "2026-12-31",
+    "id": "201",
+    "lean": null,
+    "pdf": "https://ghoulrabbit.github.io/grassmannian-shadow-stability/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/grassmannian-shadow-stability",
+    "revision": "2026-12-31",
+    "sha256": "afc1cf70925943984efa30ae304cd98dbe4dab27d8d2132c93817a5cb5ac7d1e",
+    "source": "https://github.com/GhoulRabbit/grassmannian-shadow-stability/tree/085a4ca0db4ec0038bf9eab8c44d2857ec10efe1",
+    "subject": "geometry",
+    "summary": "The optimal stability exponent for Grassmannian shadows is 1/2 over the real, complex and quaternionic fields, uniformly down to vanishing mass. Affine equality holds precisely for families of planes meeting one common ball, modulo null sets.",
+    "title": "Sharp stability for shadows of linear and affine subspaces",
+    "url": "https://ghoulrabbit.github.io/grassmannian-shadow-stability/",
+    "version": "v1.0",
+    "zh": "线性与仿射子空间影子的最优稳定性",
+    "display": "201"
+  },
+  {
+    "author": "Nie, Zirun",
     "commit": "89895703cb8f80c2602192ebeb5efb96c187afb8",
     "date": "2026-12-31",
     "id": "200",

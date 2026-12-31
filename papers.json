@@ -1,6 +1,25 @@
 [
   {
     "author": "Nie, Zirun",
+    "commit": "78076a3866d3222ce19e3cddd2684f453a29ddc7",
+    "date": "2026-12-31",
+    "id": "214",
+    "lean": null,
+    "pdf": "https://ghoulrabbit.github.io/distinct-character-degrees-upper-edge/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/distinct-character-degrees-upper-edge",
+    "revision": "2026-12-31",
+    "sha256": "3fbef5d43e4edfc815f0323d6c6aaa2e22045c69577d7e2db21a2f48e19956eb",
+    "source": "https://github.com/GhoulRabbit/distinct-character-degrees-upper-edge/tree/78076a3866d3222ce19e3cddd2684f453a29ddc7",
+    "subject": "groups",
+    "summary": "Near the largest irreducible degree of the symmetric group, passing from characters to distinct values preserves the leading logarithmic count. We determine the common constant and the first large-power correction to Vershik’s free energy. The free energy coefficient is four times the mean lattice pressure, which we also determine asymptotically near the cusp.",
+    "title": "Distinct character degrees at the upper edge",
+    "url": "https://ghoulrabbit.github.io/distinct-character-degrees-upper-edge/",
+    "version": "v1.0",
+    "zh": "极大值附近的相异特征标度数",
+    "display": "214"
+  },
+  {
+    "author": "Nie, Zirun",
     "commit": "eca916899bdc69e319ddbada16619d06d550a263",
     "date": "2026-12-31",
     "id": "213",

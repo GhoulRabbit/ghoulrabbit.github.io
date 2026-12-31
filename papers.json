@@ -1,6 +1,25 @@
 [
   {
     "author": "Nie, Zirun",
+    "commit": "9185e39beefedc5b2e68e9ea47db36b32b693063",
+    "date": "2026-12-31",
+    "id": "207",
+    "lean": null,
+    "pdf": "https://ghoulrabbit.github.io/four-point-periodic-schrodinger-maximal/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/four-point-periodic-schrodinger-maximal",
+    "revision": "2026-12-31",
+    "sha256": "d3d918f8c9b2160a4960d7a7096631cf02c475dad321e8f7a5d6a1f6893e76e3",
+    "source": "https://github.com/GhoulRabbit/four-point-periodic-schrodinger-maximal/tree/9185e39beefedc5b2e68e9ea47db36b32b693063",
+    "subject": "analysis",
+    "summary": "For the periodic Schrödinger maximal function on the circle, we improve the L⁴ exponent from 5/16 to 7/24 and lower the threshold for the optimal fourth-power level set estimate from N^(9/28) to N^(5/16), up to arbitrarily small losses. The optimal power holds for every p ≥ 24/5.",
+    "title": "Four-point incidence estimates for the periodic Schrödinger maximal function",
+    "url": "https://ghoulrabbit.github.io/four-point-periodic-schrodinger-maximal/",
+    "version": "v1.0",
+    "zh": "一维周期薛定谔极大函数的四点关联估计",
+    "display": "207"
+  },
+  {
+    "author": "Nie, Zirun",
     "commit": "ccac3c93f9312f6b8f9b168204bf740e449d3d99",
     "date": "2026-12-31",
     "id": "206",

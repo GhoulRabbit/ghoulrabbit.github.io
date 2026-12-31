@@ -2810,28 +2810,28 @@
   },
   {
     "author": "Nie, Zirun",
-    "commit": "fc171135d789be60c5f4b543912fc37567785201",
+    "commit": "85efae919870fb17f4fbb9781ff29a2560c413a7",
     "date": "2026-12-17",
     "id": "85",
-    "lean": "https://github.com/GhoulRabbit/yang-pairing-fixed-order/blob/fc171135d789be60c5f4b543912fc37567785201/lean/README.md",
+    "lean": "https://github.com/GhoulRabbit/yang-pairing-fixed-order/blob/85efae919870fb17f4fbb9781ff29a2560c413a7/lean/README.md",
     "pdf": "https://ghoulrabbit.github.io/yang-pairing-fixed-order/paper.pdf",
     "repository": "https://github.com/GhoulRabbit/yang-pairing-fixed-order",
     "revision": "2026-12-31",
-    "sha256": "31f3d1209ed722d0ccbed287bbf3f71de3eb883dbec451c908c593b79787f41b",
-    "source": "https://github.com/GhoulRabbit/yang-pairing-fixed-order/tree/fc171135d789be60c5f4b543912fc37567785201",
+    "sha256": "35a9ee8b4ebe5f1a30799004003fce92a3ce0bdc65349d1ca06b6f97fd82fecd",
+    "source": "https://github.com/GhoulRabbit/yang-pairing-fixed-order/tree/85efae919870fb17f4fbb9781ff29a2560c413a7",
     "subject": "physics",
-    "summary": "For every nontrivial even cut, Yang’s formula holds once the even particle and hole counts are sufficiently large. The full set of maximizers consists of pure pairing states. We remove the growth restriction in the argument of Zhao and Yu by controlling normalized mixed creation and annihilation operators.",
-    "title": "Yang's eigenvalue conjecture for even cuts with unrestricted degree ratios",
+    "summary": "We prove Yang’s formula at every nontrivial even cut for sufficiently large even particle and hole counts. For odd cuts we obtain the exact maximum and all maximizers near infinitely many proportions, including equal thirds. The ranges extend beyond the square-root scale.",
+    "title": "Yang's eigenvalue conjecture for even cuts and families of odd cuts",
     "url": "https://ghoulrabbit.github.io/yang-pairing-fixed-order/",
-    "version": "v7.0",
-    "zh": "无次数比例限制的费米子偶数切分与杨振宁最大特征值猜想",
+    "version": "v8.0",
+    "zh": "杨振宁最大特征值猜想的偶数切分与无穷多族奇数切分",
     "display": "85",
     "leanRelease": {
       "tag": "lean-v4.37.1",
       "commit": "4ece08a46c35581eef1a54de09f5b86ccdadc497",
       "tagUrl": "https://github.com/GhoulRabbit/yang-pairing-fixed-order/tree/lean-v4.37.1",
       "guide": "https://github.com/GhoulRabbit/yang-pairing-fixed-order/blob/4ece08a46c35581eef1a54de09f5b86ccdadc497/lean/README.md",
-      "paperCommit": "fc171135d789be60c5f4b543912fc37567785201"
+      "paperCommit": "85efae919870fb17f4fbb9781ff29a2560c413a7"
     }
   },
   {

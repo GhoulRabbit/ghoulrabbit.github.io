@@ -1,6 +1,25 @@
 [
   {
     "author": "Nie, Zirun",
+    "commit": "5b13c1acb1305a33286ed285af16539d64abf13c",
+    "date": "2026-12-31",
+    "id": "196",
+    "lean": null,
+    "pdf": "https://ghoulrabbit.github.io/left-weak-holder-folds/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/left-weak-holder-folds",
+    "revision": "2026-12-31",
+    "sha256": "b7d5262a3ba2de7ca5f9e2c1cfc6c28c297e64209a4f3e71b92b4d27c37a232a",
+    "source": "https://github.com/GhoulRabbit/left-weak-holder-folds/tree/5b13c1acb1305a33286ed285af16539d64abf13c",
+    "subject": "groups",
+    "summary": "An edge-colored bigraph is left-weakly Hölder exactly when a sequence of color-preserving folds maps the left part to one vertex. For sources without isolated left vertices, an equivalent finite test asks that every bisection of a target's left part retain the original homomorphism density on some half.",
+    "title": "Left weak Hölder inequalities and color-preserving folds",
+    "url": "https://ghoulrabbit.github.io/left-weak-holder-folds/",
+    "version": "v1.0",
+    "zh": "左弱 Hölder 不等式与保色折叠",
+    "display": "196"
+  },
+  {
+    "author": "Nie, Zirun",
     "commit": "14b8ef38542c154e8efbef25066a23a9c8cff820",
     "date": "2026-12-31",
     "id": "195",

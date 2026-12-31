@@ -1,6 +1,25 @@
 [
   {
     "author": "Nie, Zirun",
+    "commit": "ccac3c93f9312f6b8f9b168204bf740e449d3d99",
+    "date": "2026-12-31",
+    "id": "206",
+    "lean": null,
+    "pdf": "https://ghoulrabbit.github.io/cayley-targets-induced-sidorenko/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/cayley-targets-induced-sidorenko",
+    "revision": "2026-12-31",
+    "sha256": "3194df09f12d65bd4ce12750893400ece0d858517b243df6b38cd478ba925ad3",
+    "source": "https://github.com/GhoulRabbit/cayley-targets-induced-sidorenko/tree/ccac3c93f9312f6b8f9b168204bf740e449d3d99",
+    "subject": "groups",
+    "summary": "Cubelike targets distinguish the cycle matroid of a source and vertex-transitive targets distinguish the edge count and cyclic blocks. For induced-Sidorenko bigraphs, the paper gives a finite-target test, a classification through cycle rank two, decision procedures at unbounded cycle rank, and a classification at theta terminals.",
+    "title": "Cayley targets and induced-Sidorenko bigraphs",
+    "url": "https://ghoulrabbit.github.io/cayley-targets-induced-sidorenko/",
+    "version": "v1.0",
+    "zh": "凯莱靶图与诱导 Sidorenko 二部图",
+    "display": "206"
+  },
+  {
+    "author": "Nie, Zirun",
     "commit": "9d53e33cba84ededcd38e4277453eb3958b51ccf",
     "date": "2026-12-31",
     "id": "205",

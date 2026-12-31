@@ -1,6 +1,25 @@
 [
   {
     "author": "Nie, Zirun",
+    "commit": "fde8639ff0054c48b260e83154f6beb317ce020d",
+    "date": "2026-12-31",
+    "id": "194",
+    "lean": null,
+    "pdf": "https://ghoulrabbit.github.io/sharp-riesz-maximum-principle/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/sharp-riesz-maximum-principle",
+    "revision": "2026-12-31",
+    "sha256": "ed8eb4cb1862857a0f82718b25adf710e13569eb42f0ca6ef54146ff80189c95",
+    "source": "https://github.com/GhoulRabbit/sharp-riesz-maximum-principle/tree/fde8639ff0054c48b260e83154f6beb317ce020d",
+    "subject": "analysis",
+    "summary": "In dimension three the optimal Eiderman–Nazarov maximum-principle constant is asymptotic to 1/(2−s) as s approaches two from below. We determine the coefficient in every fixed dimension at codimension one, and at order one uniformly in all dimensions and norms. A single formula describes every radial truncation to leading order.",
+    "title": "Sharp growth in the maximum principle for Riesz transforms",
+    "url": "https://ghoulrabbit.github.io/sharp-riesz-maximum-principle/",
+    "version": "v1.0",
+    "zh": "里斯变换最大值原理中的锐增长率",
+    "display": "194"
+  },
+  {
+    "author": "Nie, Zirun",
     "commit": "09864ad5e069641fbd5c73860de85bf2684e1566",
     "date": "2026-12-31",
     "id": "193",

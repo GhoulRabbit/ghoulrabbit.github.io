@@ -1,6 +1,25 @@
 [
   {
     "author": "Nie, Zirun",
+    "commit": "09864ad5e069641fbd5c73860de85bf2684e1566",
+    "date": "2026-12-31",
+    "id": "193",
+    "lean": null,
+    "pdf": "https://ghoulrabbit.github.io/positive-three-braids-alexander-conway/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/positive-three-braids-alexander-conway",
+    "revision": "2026-12-31",
+    "sha256": "198cb329134c2464add857278c8a6d4274d78974e977074f817a4a6725c69eac",
+    "source": "https://github.com/GhoulRabbit/positive-three-braids-alexander-conway/tree/09864ad5e069641fbd5c73860de85bf2684e1566",
+    "subject": "geometry",
+    "summary": "Dunfield and Tiozzo’s Conjecture 7.10 holds for every positive three-braid knot. An angular bound on the off-circle Alexander zeros gives Stoimenow’s strict log-concavity conjecture for every nonsplit positive three-braid closure, with positivity of all admissible Toeplitz minors through order eight.",
+    "title": "Alexander zeros and Conway coefficients of positive three-braids",
+    "url": "https://ghoulrabbit.github.io/positive-three-braids-alexander-conway/",
+    "version": "v1.0",
+    "zh": "正三股辫的 Alexander 零点与 Conway 系数",
+    "display": "193"
+  },
+  {
+    "author": "Nie, Zirun",
     "commit": "89de8095876d83f46fa1f9e9c7e3a4743301f196",
     "date": "2026-12-31",
     "id": "192",

@@ -1,6 +1,25 @@
 [
   {
     "author": "Nie, Zirun",
+    "commit": "7b8d69b0689b035e33cadfdd565fce45e01d86df",
+    "date": "2026-12-31",
+    "id": "203",
+    "lean": null,
+    "pdf": "https://ghoulrabbit.github.io/semidefinite-intrinsic-volumes-rank/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/semidefinite-intrinsic-volumes-rank",
+    "revision": "2026-12-31",
+    "sha256": "99276f3f989d90601d438ba5821f77f007f1d38179f42114264e28eca4e883b3",
+    "source": "https://github.com/GhoulRabbit/semidefinite-intrinsic-volumes-rank/tree/7b8d69b0689b035e33cadfdd565fce45e01d86df",
+    "subject": "geometry",
+    "summary": "Amelunxen’s 2018 prediction for Leigh’s curve holds. The proposed converse rank formula fails for every fitted constant. An explicit angle gives the true limiting rank and normalized spectrum of a Gaussian affine semidefinite optimizer.",
+    "title": "Intrinsic volumes of semidefinite cones and the spectrum of a random optimizer",
+    "url": "https://ghoulrabbit.github.io/semidefinite-intrinsic-volumes-rank/",
+    "version": "v1.0",
+    "zh": "半正定锥的内蕴体积与随机优化解的谱",
+    "display": "203"
+  },
+  {
+    "author": "Nie, Zirun",
     "commit": "2b4b15364de9ee13c4195e3f61c46fab8fee36ae",
     "date": "2026-12-31",
     "id": "202",

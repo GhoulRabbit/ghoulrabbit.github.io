@@ -1,6 +1,25 @@
 [
   {
     "author": "Nie, Zirun",
+    "commit": "6b98f17ebefb5cb610f04a627c4609aefbbe751e",
+    "date": "2026-12-31",
+    "id": "208",
+    "lean": null,
+    "pdf": "https://ghoulrabbit.github.io/minimal-hypersurface-curvature-gaps/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/minimal-hypersurface-curvature-gaps",
+    "revision": "2026-12-31",
+    "sha256": "b9de8e4f274663d49bf7c5913aa8ed993bc4370276a4d2afb16f12b0b2c33cc4",
+    "source": "https://github.com/GhoulRabbit/minimal-hypersurface-curvature-gaps/tree/6b98f17ebefb5cb610f04a627c4609aefbbe751e",
+    "subject": "geometry",
+    "summary": "For complete connected minimal hypersurfaces of the unit sphere with constant S = |A|² > n and stable rank sufficiently large at one point or at least 192 everywhere, S ≥ (2 + c)n for an absolute c > 0. For all closed connected minimal hypersurfaces with constant S > n, write χ for the volume average of tr(A⁴)/S². Then S ≥ (3 − Cχ)n. If S ≤ Ln, the distance from S/n to the integers starting at three is at most C_L χ.",
+    "title": "Curvature gaps and asymptotic quantization for minimal hypersurfaces in spheres",
+    "url": "https://ghoulrabbit.github.io/minimal-hypersurface-curvature-gaps/",
+    "version": "v1.0",
+    "zh": "球面极小超曲面的曲率间隙与渐近量子化",
+    "display": "208"
+  },
+  {
+    "author": "Nie, Zirun",
     "commit": "9185e39beefedc5b2e68e9ea47db36b32b693063",
     "date": "2026-12-31",
     "id": "207",

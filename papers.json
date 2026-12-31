@@ -1,6 +1,25 @@
 [
   {
     "author": "Nie, Zirun",
+    "commit": "5dfd4501162bc48ceaf7b26fa76be1d6d226516a",
+    "date": "2026-12-31",
+    "id": "204",
+    "lean": null,
+    "pdf": "https://ghoulrabbit.github.io/weighted-riesz-maximum-principle/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/weighted-riesz-maximum-principle",
+    "revision": "2026-12-31",
+    "sha256": "a93eaabfe3d439882d4d0a9b63d496b55d5c04e0a0ee48f1f8b52a0959599867",
+    "source": "https://github.com/GhoulRabbit/weighted-riesz-maximum-principle/tree/5dfd4501162bc48ceaf7b26fa76be1d6d226516a",
+    "subject": "analysis",
+    "summary": "We prove the Eiderman–Nazarov maximum principle for the remaining integer orders in dimensions 12 through 15 and for order six in dimension 16. For all seventeen pairs the bound holds uniformly on a right neighborhood of the integer. In the open right neighborhoods we also exclude nonzero reflectionless measures of the corresponding growth.",
+    "title": "The Riesz maximum principle through dimension fifteen and weighted null forms",
+    "url": "https://ghoulrabbit.github.io/weighted-riesz-maximum-principle/",
+    "version": "v1.0",
+    "zh": "十五维及以下的里斯变换最大值原理与加权零形式",
+    "display": "204"
+  },
+  {
+    "author": "Nie, Zirun",
     "commit": "7b8d69b0689b035e33cadfdd565fce45e01d86df",
     "date": "2026-12-31",
     "id": "203",

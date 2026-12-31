@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://ghoulrabbit.github.io/</loc></url>
   <url><loc>https://ghoulrabbit.github.io/zh/</loc></url>
+  <url><loc>https://ghoulrabbit.github.io/weighted-riesz-maximum-principle/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://ghoulrabbit.github.io/semidefinite-intrinsic-volumes-rank/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://ghoulrabbit.github.io/chen-supremal-stability/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://ghoulrabbit.github.io/grassmannian-shadow-stability/</loc><lastmod>2026-12-31</lastmod></url>

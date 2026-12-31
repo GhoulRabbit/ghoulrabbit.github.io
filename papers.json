@@ -1,6 +1,25 @@
 [
   {
     "author": "Nie, Zirun",
+    "commit": "2b4b15364de9ee13c4195e3f61c46fab8fee36ae",
+    "date": "2026-12-31",
+    "id": "202",
+    "lean": null,
+    "pdf": "https://ghoulrabbit.github.io/chen-supremal-stability/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/chen-supremal-stability",
+    "revision": "2026-12-31",
+    "sha256": "305fe986c82e9d4230715bd811e356445e9a1735afd2247f85ee62cd30a8a513",
+    "source": "https://github.com/GhoulRabbit/chen-supremal-stability/tree/2b4b15364de9ee13c4195e3f61c46fab8fee36ae",
+    "subject": "analysis",
+    "summary": "For all positive exponents in Chen's bilinear supremal inequality on Euclidean space, the largest joint L¹ error of the two mass densities at prescribed deficit δ is asymptotic to a sharp variational coefficient times √δ. The same weighted spherical operator gives the sharp stability constant for the associated logarithmic transport problem.",
+    "title": "Sharp stability for Chen’s supremal inequality and logarithmic transport",
+    "url": "https://ghoulrabbit.github.io/chen-supremal-stability/",
+    "version": "v1.0",
+    "zh": "Ting Chen 上确界不等式与对数代价最优传输的锐稳定性",
+    "display": "202"
+  },
+  {
+    "author": "Nie, Zirun",
     "commit": "085a4ca0db4ec0038bf9eab8c44d2857ec10efe1",
     "date": "2026-12-31",
     "id": "201",

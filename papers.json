@@ -1,6 +1,25 @@
 [
   {
     "author": "Nie, Zirun",
+    "commit": "d04428dda3b1eaa6458c812f6ec639c1f64d752f",
+    "date": "2027-01-02",
+    "id": "217",
+    "lean": null,
+    "pdf": "https://ghoulrabbit.github.io/local-converse-finite-images/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/local-converse-finite-images",
+    "revision": "2027-01-01",
+    "sha256": "0958285f1e50943389a556c9815b1873693c192c4b6abb34fd024d541b222e07",
+    "source": "https://github.com/GhoulRabbit/local-converse-finite-images/tree/d04428dda3b1eaa6458c812f6ec639c1f64d752f",
+    "subject": "groups",
+    "summary": "Over every nonarchimedean local field, a split group has the full local converse property for generic parameters exactly when its dual is acceptable. We also classify the Chern subring up to F-isomorphism for all compact connected Lie groups at every odd prime.",
+    "title": "The local converse problem for split groups and conjugacy of finite images",
+    "url": "https://ghoulrabbit.github.io/local-converse-finite-images/",
+    "version": "v1.0",
+    "zh": "分裂群的局部逆问题与有限像的共轭",
+    "display": "217"
+  },
+  {
+    "author": "Nie, Zirun",
     "commit": "eaf16069b6d00a41be645ac97f2098e52a686b66",
     "date": "2027-01-02",
     "id": "216",

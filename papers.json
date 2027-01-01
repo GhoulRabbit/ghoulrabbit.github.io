@@ -1,6 +1,25 @@
 [
   {
     "author": "Nie, Zirun",
+    "commit": "290a399c94f7124788d5c66ae7a5daaa5e1f7bae",
+    "date": "2027-01-02",
+    "id": "219",
+    "lean": null,
+    "pdf": "https://ghoulrabbit.github.io/zero-cycles-and-triple-products/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/zero-cycles-and-triple-products",
+    "revision": "2027-01-01",
+    "sha256": "734a3489a253942b39be70c6cc0072e1ea8a0644bcbb7c7796f355b5bacd44be",
+    "source": "https://github.com/GhoulRabbit/zero-cycles-and-triple-products/tree/290a399c94f7124788d5c66ae7a5daaa5e1f7bae",
+    "subject": "geometry",
+    "summary": "Conditional on the stated arithmetic tensor curve results, two elliptic factors over a common odd-degree totally real field suffice for integral vanishing of all triple products of degree-zero zero-cycles over the algebraic numbers. The third variety is arbitrary, smooth, projective and connected.",
+    "title": "Zero-cycles over totally real fields and triple products over the algebraic numbers",
+    "url": "https://ghoulrabbit.github.io/zero-cycles-and-triple-products/",
+    "version": "v1.0",
+    "zh": "全实域上的零维周与代数数域上的三重外积",
+    "display": "219"
+  },
+  {
+    "author": "Nie, Zirun",
     "commit": "ebc3d59c4a159cb1fa573a11d95be054cbf8587d",
     "date": "2027-01-02",
     "id": "218",

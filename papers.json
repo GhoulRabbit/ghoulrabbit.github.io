@@ -1,6 +1,25 @@
 [
   {
     "author": "Nie, Zirun",
+    "commit": "ebc3d59c4a159cb1fa573a11d95be054cbf8587d",
+    "date": "2027-01-02",
+    "id": "218",
+    "lean": null,
+    "pdf": "https://ghoulrabbit.github.io/sharp-conjugacy-discrepancy/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/sharp-conjugacy-discrepancy",
+    "revision": "2027-01-01",
+    "sha256": "de386b5ff07cf2184d1b91cf7f946cda10af1116d1b72b1cb8d4f9793ff89c92",
+    "source": "https://github.com/GhoulRabbit/sharp-conjugacy-discrepancy/tree/ebc3d59c4a159cb1fa573a11d95be054cbf8587d",
+    "subject": "analysis",
+    "summary": "For USp(2g), the optimal discrepancy of ordered eigenangle boxes from normalized character moments of size B is of order B^(1/(2g)). We determine both powers and logarithms for polyhedral events, sharp local bounds for balls and trace disks, and joint laws at all places above one prime.",
+    "title": "Sharp discrepancy for conjugacy classes and joint Frobenius distributions",
+    "url": "https://ghoulrabbit.github.io/sharp-conjugacy-discrepancy/",
+    "version": "v1.0",
+    "zh": "共轭类偏差的锐界与弗罗贝尼乌斯联合分布",
+    "display": "218"
+  },
+  {
+    "author": "Nie, Zirun",
     "commit": "d04428dda3b1eaa6458c812f6ec639c1f64d752f",
     "date": "2027-01-02",
     "id": "217",

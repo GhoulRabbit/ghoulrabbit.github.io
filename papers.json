@@ -1,6 +1,25 @@
 [
   {
     "author": "Nie, Zirun",
+    "commit": "6da695007f80c627d292a7c021a925ad0296924d",
+    "date": "2027-01-02",
+    "id": "215",
+    "lean": null,
+    "pdf": "https://ghoulrabbit.github.io/seam-cycles-artin-zeros/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/seam-cycles-artin-zeros",
+    "revision": "2027-01-01",
+    "sha256": "694825d954703217c21130f187b69f1fe919d161f6f11bead389bc50b445c851",
+    "source": "https://github.com/GhoulRabbit/seam-cycles-artin-zeros/tree/6da695007f80c627d292a7c021a925ad0296924d",
+    "subject": "analysis",
+    "summary": "We answer He and Jian’s second question on the joint range of cycle weights with fixed edge energies in synthetic arithmetic cohomology. A finite system of quaternionic matrices gives the exact range over all finite levels.",
+    "title": "Simultaneous cycle weights and simple central zeros of Artin L-functions",
+    "url": "https://ghoulrabbit.github.io/seam-cycles-artin-zeros/",
+    "version": "v1.0",
+    "zh": "环权的同时实现与阿廷 L 函数的中心单零点",
+    "display": "215"
+  },
+  {
+    "author": "Nie, Zirun",
     "commit": "8a9e29ed9170ef285614d9267d80ab11eff1e253",
     "date": "2026-12-31",
     "id": "214",

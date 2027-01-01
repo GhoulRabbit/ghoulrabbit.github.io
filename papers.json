@@ -1107,25 +1107,18 @@
     "zh": "算术张量几何方形检验的几何界与融合方法",
     "subject": "geometry",
     "author": "Nie, Zirun",
-    "version": "v1.2",
+    "version": "v2.0",
     "date": "2026-12-27",
-    "revision": "2026-12-27",
-    "summary": "For the ternary square test we raise the universal lower bound from 2.90912466 log 3 to 3.45701708 log 3. Involutive and Hecke braid families attain the full value in every dimension.",
+    "revision": "2027-01-01",
+    "summary": "For the ternary square test we raise the universal lower bound from 2.90912466 log 3 to 3.45701708 log 3. At quadratic precision the supremal deficit retains at least one eighth of the initial deficit.",
     "url": "https://ghoulrabbit.github.io/arithmetic-tensor-square-test/",
     "pdf": "https://ghoulrabbit.github.io/arithmetic-tensor-square-test/paper.pdf",
     "repository": "https://github.com/GhoulRabbit/arithmetic-tensor-square-test",
-    "commit": "08dc66aadec5d273dcab9a9cf437753081952ed2",
-    "source": "https://github.com/GhoulRabbit/arithmetic-tensor-square-test/tree/08dc66aadec5d273dcab9a9cf437753081952ed2",
-    "lean": "https://github.com/GhoulRabbit/arithmetic-tensor-square-test/blob/08dc66aadec5d273dcab9a9cf437753081952ed2/README.md",
-    "sha256": "e2499b601c0611a01c4ee32dcd55ef7c17ef8829b1fd1cef632c7ac8fa93d9e8",
-    "display": "156",
-    "leanRelease": {
-      "tag": "lean-v4.37.1",
-      "commit": "96d48ed3f9c6062653687dc22b1a2151a468df2b",
-      "tagUrl": "https://github.com/GhoulRabbit/arithmetic-tensor-square-test/tree/lean-v4.37.1",
-      "guide": "https://github.com/GhoulRabbit/arithmetic-tensor-square-test/blob/96d48ed3f9c6062653687dc22b1a2151a468df2b/lean/README.md",
-      "paperCommit": "08dc66aadec5d273dcab9a9cf437753081952ed2"
-    }
+    "commit": "0139e00c93d7bf46e66253d7b858f6ea0386f446",
+    "source": "https://github.com/GhoulRabbit/arithmetic-tensor-square-test/tree/0139e00c93d7bf46e66253d7b858f6ea0386f446",
+    "lean": "https://github.com/GhoulRabbit/arithmetic-tensor-square-test/blob/0139e00c93d7bf46e66253d7b858f6ea0386f446/lean/README.md",
+    "sha256": "2436dfc984013f447205855ee73f93506e57e4da92115a791b764eabdb8f031d",
+    "display": "156"
   },
   {
     "id": "155",

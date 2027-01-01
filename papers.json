@@ -1,6 +1,25 @@
 [
   {
     "author": "Nie, Zirun",
+    "commit": "eaf16069b6d00a41be645ac97f2098e52a686b66",
+    "date": "2027-01-02",
+    "id": "216",
+    "lean": null,
+    "pdf": "https://ghoulrabbit.github.io/arithmetic-tensor-curve-local-comparison/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/arithmetic-tensor-curve-local-comparison",
+    "revision": "2027-01-01",
+    "sha256": "ad064e4841ea99c6bca1e427edf175c397dbe7e3f76fe6cc5d30d44f56acc84e",
+    "source": "https://github.com/GhoulRabbit/arithmetic-tensor-curve-local-comparison/tree/eaf16069b6d00a41be645ac97f2098e52a686b66",
+    "subject": "groups",
+    "summary": "For marked towers with pure comparison, one element of the Weil kernel at each finite place identifies both entire local maps on all factors detected by algebraic coefficients. This verifies the hypothesis of Paper X, Corollary 10.8, of The arithmetic tensor curve for these towers.",
+    "title": "Simultaneous local comparison on the arithmetic tensor curve",
+    "url": "https://ghoulrabbit.github.io/arithmetic-tensor-curve-local-comparison/",
+    "version": "v1.0",
+    "zh": "算术张量曲线上的同时局部比较",
+    "display": "216"
+  },
+  {
+    "author": "Nie, Zirun",
     "commit": "6da695007f80c627d292a7c021a925ad0296924d",
     "date": "2027-01-02",
     "id": "215",

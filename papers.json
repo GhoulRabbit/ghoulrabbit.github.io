@@ -1,6 +1,25 @@
 [
   {
     "author": "Nie, Zirun",
+    "commit": "2d52cebfd15a35c049beb884d7a868b7a13bb0c2",
+    "date": "2027-01-02",
+    "id": "220",
+    "lean": null,
+    "pdf": "https://ghoulrabbit.github.io/rational-distances-primitive-clusters/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/rational-distances-primitive-clusters",
+    "revision": "2027-01-02",
+    "sha256": "af1085b5fa7cd7174514caa6c4a097a2462d57354a67e1fdb8e295cc0fd6ec88",
+    "source": "https://github.com/GhoulRabbit/rational-distances-primitive-clusters/tree/2d52cebfd15a35c049beb884d7a868b7a13bb0c2",
+    "subject": "geometry",
+    "summary": "For every dimension d ≥ 3 and every n ≥ 3 there are infinitely many non-similar primitive lattice n-point configurations in general position with integral distances. One infinite rational distance set per dimension gives every finite subset at the primitive scale.",
+    "title": "Rational distances and primitive lattice clusters in every dimension above two",
+    "url": "https://ghoulrabbit.github.io/rational-distances-primitive-clusters/",
+    "version": "v1.0",
+    "zh": "三维及以上的有理距离点集与本原格点构型",
+    "display": "220"
+  },
+  {
+    "author": "Nie, Zirun",
     "commit": "290a399c94f7124788d5c66ae7a5daaa5e1f7bae",
     "date": "2027-01-02",
     "id": "219",

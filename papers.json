@@ -1,6 +1,25 @@
 [
   {
     "author": "Nie, Zirun",
+    "commit": "371c798dbf15733d2839dcfd0cdaca4c13914906",
+    "date": "2027-01-02",
+    "id": "221",
+    "lean": null,
+    "pdf": "https://ghoulrabbit.github.io/rankin-selberg-integral-regulators/paper.pdf",
+    "repository": "https://github.com/GhoulRabbit/rankin-selberg-integral-regulators",
+    "revision": "2027-01-02",
+    "sha256": "c706248db04781f8c4659168de477af99a02f0de500bf5c18522b9c314ea706a",
+    "source": "https://github.com/GhoulRabbit/rankin-selberg-integral-regulators/tree/371c798dbf15733d2839dcfd0cdaca4c13914906",
+    "subject": "geometry",
+    "summary": "We prove integral existence in the weak Beilinson conjecture for Rankin–Selberg products of holomorphic newforms of weights at least two, at every level throughout the simple archimedean zero range. We also give the extended regulator at the pole and applications to second cohomology.",
+    "title": "Integral regulators for Rankin–Selberg products of modular forms",
+    "url": "https://ghoulrabbit.github.io/rankin-selberg-integral-regulators/",
+    "version": "v1.0",
+    "zh": "模形式朗金–塞尔伯格乘积的整调节子",
+    "display": "221"
+  },
+  {
+    "author": "Nie, Zirun",
     "commit": "2d52cebfd15a35c049beb884d7a868b7a13bb0c2",
     "date": "2027-01-02",
     "id": "220",
